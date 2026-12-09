@@ -1,0 +1,127 @@
+{
+  "title": "MF 7250 DI Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "MASSEY FERGUSON TRACTOR"
+    }
+  ],
+  "descriptionIntro": "Massey Ferguson- MF 7250 DI Tractor equipped with 3 Cylinders, 2700cc powerful engine, which produces 46HP Power. It has Additional features such as “J” bonnet, Adjustable seat, Push type clutch, Bull gear and pinion reduction, Front “Z” type bumper, and brake pedals.7250 DI is performing well with rotavator, cultivator, spraying, haulage, sowing, reaper, threshing and across multiple crops like grapes, groundnut, cotton, castor etc.",
+  "specSections": [
+    {
+      "name": "Specifications",
+      "fields": [
+        {
+          "key": "HP Range",
+          "value": "46"
+        },
+        {
+          "key": "Make",
+          "value": "–"
+        },
+        {
+          "key": "Cylinders",
+          "value": "3"
+        },
+        {
+          "key": "Cubic Capacity (cc)",
+          "value": "2700"
+        },
+        {
+          "key": "Fuel injection pump",
+          "value": "Inline"
+        },
+        {
+          "key": "Clutch Type",
+          "value": "Dual"
+        },
+        {
+          "key": "Transmission Type",
+          "value": "Constant mesh"
+        },
+        {
+          "key": "Number of speeds",
+          "value": "8 Forward + 2 Reverse"
+        },
+        {
+          "key": "Tyre Dimensions",
+          "value": "6 x 16 Front, 13.6 x 28 / 14.9 x 28 Rear"
+        },
+        {
+          "key": "Forward speed @ rated RPM",
+          "value": "2.7 to 32.5 kmph"
+        },
+        {
+          "key": "Minimum turning circle radius with brakes (mm)",
+          "value": "–"
+        },
+        {
+          "key": "PTO Type",
+          "value": "Live PTO"
+        },
+        {
+          "key": "PTO Speed",
+          "value": "540 @ 1735"
+        },
+        {
+          "key": "Lifting capacity (Lower links at horizontal position)",
+          "value": "2300 kgf"
+        },
+        {
+          "key": "Three point linkage and controls",
+          "value": "CAT I, Top link sensing"
+        },
+        {
+          "key": "Brake Type",
+          "value": "Oil Immersed brakes"
+        },
+        {
+          "key": "Steering Type",
+          "value": "Manual Steering"
+        },
+        {
+          "key": "Electricals",
+          "value": "12 V 80 Ah Battery"
+        },
+        {
+          "key": "Overall length (mm)",
+          "value": "3200"
+        },
+        {
+          "key": "Overall width (mm)",
+          "value": "1700"
+        },
+        {
+          "key": "Overall height (mm)",
+          "value": "1530"
+        },
+        {
+          "key": "Wheel base (mm)",
+          "value": "1930"
+        },
+        {
+          "key": "Ground clearance (mm)",
+          "value": "430"
+        },
+        {
+          "key": "Total weight (kg)",
+          "value": "1975"
+        },
+        {
+          "key": "Fuel tank capacity (L)",
+          "value": "55"
+        },
+        {
+          "key": "Additional features",
+          "value": "“J” bonnet, Bull gear and pinion reduction, Front “Z” type bumper, Adjustable seat, Push type clutch and brake pedals"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/mfdfbv01ug4yxxedmnic"
+  ],
+  "specPdfKey": null
+}

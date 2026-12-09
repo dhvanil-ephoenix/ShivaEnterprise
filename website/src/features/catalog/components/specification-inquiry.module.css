@@ -1,0 +1,262 @@
+.specInquiry {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: end;
+  gap: 18px;
+  padding: clamp(20px, 2.6vw, 30px);
+  background: var(--product-paper);
+  border: 1px solid #e2e5d9;
+  border-radius: var(--radius-panel, 24px);
+}
+.specInquiryHeader {
+  grid-column: 1 / -1;
+}
+.specInquiryPickerField,
+.specInquiryQuestion {
+  grid-column: 1 / -1;
+}
+.specInquiryHeader h3 {
+  font-family: 'Outfit', sans-serif;
+  font-size: var(--type-subheading-size);
+  font-weight: var(--type-subheading-weight);
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+}
+.specInquiryHeader p {
+  margin-top: 7px !important;
+  color: var(--product-muted);
+}
+.specInquiryField {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 7px;
+  color: #59604f;
+  font-size: 12px;
+  font-weight: 600;
+}
+.specInquiryField :is(input, textarea) {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid #dfe3d5;
+  border-radius: var(--radius-control, 12px);
+  background: #fafbf7;
+  color: var(--product-ink);
+  font: inherit;
+  font-size: 13px;
+  line-height: 1.55;
+  padding: 11px 13px;
+}
+.specInquiryField textarea {
+  min-height: 68px;
+  resize: vertical;
+}
+.specInquiryField :is(input, textarea):focus-visible {
+  outline: 2px solid var(--shiva-control-focus);
+  outline-offset: 2px;
+}
+.specPicker {
+  position: relative;
+  z-index: 1;
+}
+.specPicker:has(.specPickerMenu) {
+  z-index: 20;
+}
+.specPickerTrigger {
+  display: flex;
+  width: 100%;
+  min-height: 47px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 11px 13px;
+  border: 1px solid #dfe3d5;
+  border-radius: var(--radius-control, 12px);
+  background: #fafbf7;
+  color: var(--product-ink);
+  font: inherit;
+  font-size: 13px;
+  line-height: 1.55;
+  text-align: left;
+}
+.specPickerTrigger > span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.specPickerTrigger > svg {
+  flex: 0 0 auto;
+  transition: transform 0.18s;
+}
+.specPickerTrigger[aria-expanded='true'] > svg {
+  transform: rotate(180deg);
+}
+.specPickerTrigger:focus-visible,
+.specPickerSearch:focus-visible,
+.specPickerOption:focus-visible {
+  outline: 2px solid var(--shiva-control-focus);
+  outline-offset: 2px;
+}
+.specPickerMenu {
+  position: absolute;
+  z-index: 30;
+  top: calc(100% + 8px);
+  left: 0;
+  width: 100%;
+  max-height: min(48vh, 340px);
+  max-height: min(48dvh, 340px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #b8b6aa transparent;
+  padding: 8px;
+  border: 1px solid #dfe3d5;
+  border-radius: var(--radius-control, 12px);
+  background: var(--shiva-white);
+  box-shadow: 0 18px 45px rgb(23 27 21 / 16%);
+}
+.specPicker[data-placement='top'] .specPickerMenu {
+  top: auto;
+  bottom: calc(100% + 8px);
+}
+.specPickerSearch {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  width: 100%;
+  min-height: 42px;
+  margin-bottom: 6px;
+  padding: 9px 11px;
+  border: 1px solid #e2e5d9;
+  border-radius: var(--radius-control, 12px);
+  background: #fafbf7;
+  color: var(--product-ink);
+  font: inherit;
+  font-size: 13px;
+}
+.specPickerOption {
+  position: relative;
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  padding: 10px 36px 10px 10px;
+  border: 0;
+  border-radius: var(--radius-control, 12px);
+  background: transparent;
+  color: var(--product-ink);
+  font: inherit;
+  font-size: 13px;
+  line-height: 1.45;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.specPickerOption:hover,
+.specPickerOption[aria-selected='true'] {
+  background: #f1f3e9;
+}
+.specPickerOption small {
+  color: var(--product-muted);
+  font-size: 12px;
+}
+.specPickerCheck {
+  position: absolute;
+  top: 50%;
+  right: 11px;
+  display: grid;
+  width: 18px;
+  height: 18px;
+  place-items: center;
+  color: var(--shiva-control-focus);
+  transform: translateY(-50%);
+}
+.selectedSpecList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 9px;
+}
+.selectedSpecChip {
+  display: inline-flex;
+  max-width: 100%;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 6px 5px 10px;
+  border: 1px solid #e7dfc8;
+  border-radius: var(--radius-pill, 9999px);
+  background: #f6f3e9;
+  color: var(--product-ink);
+  font-size: 12px;
+  line-height: 1.4;
+}
+.selectedSpecChip > span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.selectedSpecChip button {
+  display: grid;
+  width: 23px;
+  height: 23px;
+  flex: 0 0 auto;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--product-muted);
+  cursor: pointer;
+}
+.selectedSpecChip button:hover {
+  background: #e9e1cc;
+  color: var(--product-ink);
+}
+.selectedSpecChip button:focus-visible {
+  outline: 2px solid var(--shiva-control-focus);
+  outline-offset: 1px;
+}
+.specPickerEmpty {
+  padding: 12px 10px;
+  color: var(--product-muted);
+  font-size: 13px;
+}
+.specInquirySubmit {
+  display: inline-flex;
+  min-height: 47px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 8px 15px;
+  border: 0;
+  border-radius: var(--radius-pill, 9999px);
+  background: var(--shiva-black);
+  color: white;
+  font-size: var(--type-button-size, 14px) !important;
+  font-weight: 700;
+  white-space: nowrap;
+  grid-column: 2;
+  justify-self: end;
+  transition: background 0.2s, transform 0.2s;
+}
+.specInquirySubmit:hover {
+  background: var(--shiva-ink);
+  transform: translateY(-1px);
+}
+.specInquirySubmit:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+  transform: none;
+}
+@media (max-width: 600px) {
+  .specInquiry {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    padding: 20px;
+  }
+  .specInquirySubmit {
+    grid-column: auto;
+    justify-self: stretch;
+    width: 100%;
+    white-space: normal;
+    text-align: center;
+  }
+}

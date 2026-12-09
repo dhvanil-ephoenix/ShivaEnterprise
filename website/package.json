@@ -1,0 +1,40 @@
+{
+  "name": "web",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "npm@10.9.8",
+  "scripts": {
+    "test": "node --test tests/catalog.test.cjs tests/catalog-navigation.test.cjs tests/products-catalog.test.cjs tests/filter-menu-position.test.cjs tests/i18n.test.cjs tests/media-policy.test.cjs tests/inquiry-services.test.cjs tests/ui-components.test.cjs tests/contact-inquiry.test.cjs tests/home-template.test.cjs tests/llms-txt.test.cjs tests/seo-metadata.test.cjs tests/blog-live.test.cjs",
+    "audit:catalog": "node scripts/audit-catalog.mjs",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck && npm test",
+    "dev": "next dev -H 0.0.0.0 -p 3002",
+    "build": "next build",
+    "start": "next start -p 3002"
+  },
+  "dependencies": {
+    "@tabler/icons-react": "^3.50.0",
+    "framer-motion": "^14.9.0",
+    "gsap": "^3.15.0",
+    "jspdf": "^4.2.1",
+    "jspdf-autotable": "^5.0.9",
+    "lenis": "^1.3.27",
+    "next": "^16.2.12",
+    "nodemailer": "^10.2.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "server-only": "^0.0.1",
+    "sharp": "^0.35.5",
+    "styled-jsx": "^5.1.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.3",
+    "@types/node": "^22.10.2",
+    "@types/nodemailer": "^8.0.2",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "postcss": "^8.5.32",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^6.0.3"
+  }
+}

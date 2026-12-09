@@ -1,0 +1,203 @@
+{
+  "title": "DI 60 RX (4 Cylinders) Sonalika Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "RX Series"
+    }
+  ],
+  "descriptionIntro": "Sonalika DI 60 Rx is all purpose tractor. Sonalika DI 60 RX engine capacity is 3707 cc and has 4 cylinders generating 2200 engine rated RPM.Sonalika DI 60 RX has dual clutch, which provides smooth and easy functioning. Sonalika DI 60 RX steering type is Manual/Power (optional) Steering from that tractor get easy to control and fast response. It is very helpful to agriculture use for some kind applications like rotavation, cultivation, sowing, threshing and spraying.",
+  "specSections": [
+    {
+      "name": "Salient Feature",
+      "fields": [
+        {
+          "key": "Attractive bonnet assembly",
+          "value": ""
+        },
+        {
+          "key": "Bonnet lock with Key",
+          "value": ""
+        },
+        {
+          "key": "Dry air cleaner with clogging sensor",
+          "value": ""
+        },
+        {
+          "key": "Heavy duty front weight",
+          "value": ""
+        },
+        {
+          "key": "Attractive graphics",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "name": "Engine",
+      "fields": [
+        {
+          "key": "HP series",
+          "value": "60"
+        },
+        {
+          "key": "No. of Cylinders",
+          "value": "4"
+        },
+        {
+          "key": "Engine CC",
+          "value": "3707"
+        },
+        {
+          "key": "Rated RPM",
+          "value": "2200"
+        }
+      ]
+    },
+    {
+      "name": "Air Cleaner",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Dry Air Cleaner"
+        }
+      ]
+    },
+    {
+      "name": "Clutch",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Dual Clutch"
+        },
+        {
+          "key": "Clutch Size (mm)",
+          "value": "280 mm"
+        }
+      ]
+    },
+    {
+      "name": "Transmission",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Constant Mesh"
+        },
+        {
+          "key": "Steering (Standard/Optional)",
+          "value": "Power Steering"
+        }
+      ]
+    },
+    {
+      "name": "PTO",
+      "fields": [
+        {
+          "key": "RPM",
+          "value": "540"
+        },
+        {
+          "key": "Splines",
+          "value": "6"
+        }
+      ]
+    },
+    {
+      "name": "Hydraulics",
+      "fields": [
+        {
+          "key": "Hyd Lift cap",
+          "value": "1600 Kg"
+        }
+      ]
+    },
+    {
+      "name": "Mobile Charger",
+      "fields": [
+        {
+          "key": "Mobile charger",
+          "value": "Yes"
+        }
+      ]
+    },
+    {
+      "name": "Weight (Kg.)",
+      "fields": [
+        {
+          "key": "Front Weight",
+          "value": "950 Kg"
+        },
+        {
+          "key": "Rear Weight",
+          "value": "1500 Kg"
+        },
+        {
+          "key": "Total Weight",
+          "value": "2450 Kg"
+        }
+      ]
+    },
+    {
+      "name": "Capacity & Dimensions",
+      "fields": [
+        {
+          "key": "Wheel Base",
+          "value": "2210mm"
+        },
+        {
+          "key": "Ground Clearance",
+          "value": "370mm"
+        },
+        {
+          "key": "Fuel Tank Cap",
+          "value": "65 Ltrs."
+        },
+        {
+          "key": "Type",
+          "value": "Oil Immersed Brakes"
+        }
+      ]
+    },
+    {
+      "name": "Speed (Km/hr)",
+      "fields": [
+        {
+          "key": "Forward Low/High",
+          "value": "2.83 / 35.48"
+        },
+        {
+          "key": "Reverse Low/High",
+          "value": "3.85 / 15.43"
+        }
+      ]
+    },
+    {
+      "name": "Tyre Size",
+      "fields": [
+        {
+          "key": "Front (inch)",
+          "value": "7.5 x 16"
+        },
+        {
+          "key": "Rear (inch)",
+          "value": "16.9 x 28"
+        }
+      ]
+    },
+    {
+      "name": "Electricals",
+      "fields": [
+        {
+          "key": "Battery",
+          "value": "12V, 88 Ah"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/rhvtghxbg9p5cpfjd4bk"
+  ],
+  "specPdfKey": null
+}

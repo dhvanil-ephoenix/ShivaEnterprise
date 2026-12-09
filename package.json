@@ -1,0 +1,14 @@
+{
+  "name": "shivaenterprise",
+  "private": true,
+  "scripts": {
+    "dev:backend": "pnpm --filter backend start:dev",
+    "dev:admin": "pnpm --filter shiva-enterprise-admin dev",
+    "build:backend": "pnpm --filter backend build",
+    "build:admin": "pnpm --filter shiva-enterprise-admin build",
+    "seed": "pnpm --filter backend run db:seed"
+  },
+  "devDependencies": {
+    "playwright": "^1.64.0"
+  }
+}

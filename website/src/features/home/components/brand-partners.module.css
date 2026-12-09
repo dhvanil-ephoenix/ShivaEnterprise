@@ -1,0 +1,66 @@
+.section:global(#brands) {
+  padding-block: clamp(18px, 2vw, 30px);
+  scroll-margin-block-start: 6rem;
+  background: #282828;
+}
+
+.viewport {
+  container-type: inline-size;
+  overflow-x: auto;
+}
+
+.track {
+  display: flex;
+  inline-size: max-content;
+  direction: ltr;
+}
+
+.group {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(clamp(8.25rem, 17vw, 15.5rem), 1fr);
+  justify-items: center;
+  align-items: center;
+  min-inline-size: 100cqi;
+  padding-block: 4px;
+}
+
+.brand {
+  position: relative;
+  display: grid;
+  inline-size: clamp(6.5rem, 11.5vw, 10rem);
+  block-size: clamp(2.75rem, 4.5vw, 3.75rem);
+  border-radius: 6px;
+  background: #fff;
+}
+
+.brand:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.logo { padding: clamp(5px, .5vw, 8px); object-fit: contain; }
+.brand :global(.no-image-placeholder) { display: none; }
+
+@media (hover: hover) {
+  .viewport:hover { --brand-scroll-state: paused; }
+
+  .brand:hover { box-shadow: inset 0 0 0 2px #c9a75c; }
+}
+
+.viewport [data-copy] { display: none; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .viewport:not(:has(:focus-visible)) { overflow: clip; }
+  .viewport:not(:has(:focus-visible)) [data-copy] { display: grid; }
+  .viewport:not(:has(:focus-visible)) .track {
+    animation-name: scroll-left;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-play-state: paused;
+  }
+  .viewport:not(:has(:focus-visible)) .track[data-running='true'] {
+    animation-play-state: var(--brand-scroll-state, running);
+  }
+}
+
+@keyframes scroll-left {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}

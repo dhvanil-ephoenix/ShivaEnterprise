@@ -1,0 +1,101 @@
+.stackCard {
+  inline-size: min(84%, 24rem);
+  backface-visibility: hidden;
+}
+
+.stackMedia {
+  flex: 0 1 46%;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.surface {
+  background: var(--shiva-ivory, #f5f1e8);
+  border: 1px solid var(--shiva-line, #e7eade);
+  border-radius: var(--radius-panel, 24px);
+  transition: border-color 0.25s ease;
+}
+
+.details {
+  --details-inset: clamp(14px, 4.5cqw, 20px);
+  padding: var(--details-inset);
+  padding-block-end: var(--view-corner-height);
+  background: var(--shiva-ivory, #f5f1e8);
+  display: flex;
+  flex-direction: column;
+  flex: 1 0 auto;
+}
+
+.cardEyebrow {
+  color: #89927c;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  font-size: 11px;
+  background: #f0f3e8;
+  border-radius: var(--radius-pill, 9999px);
+  color: #6e7b5a;
+  padding: 3px 9px;
+  font-weight: 600;
+}
+
+.description {
+  color: #78816c;
+  --type-compact-description-size: clamp(14px, 4.2cqw, 16px);
+  line-height: 1.55;
+  margin-top: 10px !important;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.viewButton {
+  position: absolute;
+  right: var(--view-button-inset, 0.25rem);
+  bottom: var(--view-button-inset, 0.25rem);
+  pointer-events: none;
+  width: var(--home-arrow-size, 44px);
+  height: var(--home-arrow-size, 44px);
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--shiva-ink, #171b15);
+  color: var(--shiva-white, #ffffff);
+}
+
+.stackCard .viewButton svg {
+  transform: rotate(var(--stack-arrow-angle, 0deg));
+  transform-origin: center;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .stackMedia[data-promoted]::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(110deg, transparent 30%, rgb(244 215 153 / 23%) 48%, transparent 64%);
+    animation: brassReflection 620ms ease-out both;
+  }
+  @keyframes brassReflection {
+    from { transform: translateX(-100%); }
+    to { transform: translateX(100%); }
+  }
+  .stackCard .viewButton svg { transition: transform 220ms ease; }
+}
+
+@media (hover: hover) {
+  .stackCard:hover { --stack-arrow-angle: 45deg; }
+}
+
+.stackCard:has(:focus-visible) { --stack-arrow-angle: 45deg; }
+
+@media (min-width: 64rem) {
+  .stackCard {
+    inline-size: 36.5%;
+  }
+}

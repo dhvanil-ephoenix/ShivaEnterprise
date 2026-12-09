@@ -1,0 +1,188 @@
+{
+  "title": "DI 35 Rx Sonalika Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "RX Series"
+    }
+  ],
+  "descriptionIntro": "Sonalika DI 35 Rx Tractor has 8 Forward + 2 Reverse Gear Box. It has a lifting capacity of 1800 KG which can easily elevate heavy implements. Sonalika DI 35 Rx has options like Dry type with aire cleaner with precleaner, Dry Disc Breaks / Oil Immersed Breaks.",
+  "specSections": [
+    {
+      "name": "Engine",
+      "fields": [
+        {
+          "key": "HP Series",
+          "value": "39"
+        },
+        {
+          "key": "No Of Cylinders",
+          "value": "3"
+        },
+        {
+          "key": "Engine CC",
+          "value": "2780"
+        },
+        {
+          "key": "Rated Engine Speed ( RPM)",
+          "value": "2000"
+        },
+        {
+          "key": "Emission Compliance",
+          "value": "Trem III A"
+        }
+      ]
+    },
+    {
+      "name": "Air Cleaner",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Dry A/c with Pre cleaner & Clogging Sensor"
+        }
+      ]
+    },
+    {
+      "name": "Clutch",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "SC/DC"
+        },
+        {
+          "key": "Clutch Size (mm)",
+          "value": "280 / 280mm"
+        }
+      ]
+    },
+    {
+      "name": "Transmission",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Constant Mesh Gear Box"
+        },
+        {
+          "key": "Steering ( Standard/Optional)",
+          "value": "Mechanical/Power Steering"
+        }
+      ]
+    },
+    {
+      "name": "PTO",
+      "fields": [
+        {
+          "key": "RPM",
+          "value": "540"
+        },
+        {
+          "key": "Splines",
+          "value": "6"
+        }
+      ]
+    },
+    {
+      "name": "Hydraulics",
+      "fields": [
+        {
+          "key": "Hyd Lift Cap.",
+          "value": "1200"
+        }
+      ]
+    },
+    {
+      "name": "Mobile Charger",
+      "fields": [
+        {
+          "key": "Mobile Charger",
+          "value": "yes"
+        }
+      ]
+    },
+    {
+      "name": "Weight ( Kg)",
+      "fields": [
+        {
+          "key": "Front Weight",
+          "value": "880"
+        },
+        {
+          "key": "Rear Weight",
+          "value": "1180"
+        },
+        {
+          "key": "Total Weight",
+          "value": "2060"
+        }
+      ]
+    },
+    {
+      "name": "Capacity & Dimensions",
+      "fields": [
+        {
+          "key": "Wheel Base",
+          "value": "1964"
+        },
+        {
+          "key": "Ground Clearance (mm)",
+          "value": "425"
+        },
+        {
+          "key": "Fuel Tank Cap",
+          "value": "55 ltrs."
+        }
+      ]
+    },
+    {
+      "name": "Brakes",
+      "fields": [
+        {
+          "key": "Type ( Std./ Opt.)",
+          "value": "Dry Disc Brakes/OIB"
+        },
+        {
+          "key": "Speed ( km/ Hr)",
+          "value": ""
+        },
+        {
+          "key": "Forward Low/ High",
+          "value": "2.24 / 31.67"
+        },
+        {
+          "key": "Reverse Low/ High",
+          "value": "2.47/9.92"
+        }
+      ]
+    },
+    {
+      "name": "Tyre Size",
+      "fields": [
+        {
+          "key": "Front ( Inch)",
+          "value": "6.0×16"
+        },
+        {
+          "key": "Rear( Inch)",
+          "value": "13.6×28"
+        }
+      ]
+    },
+    {
+      "name": "Electricals",
+      "fields": [
+        {
+          "key": "Battery",
+          "value": "88 Ah, 12 V"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/uphyfq9majidtrzjz17h",
+    "shiva-catalog/cexo8g5ejbttkagkwnxf",
+    "shiva-catalog/izlzprypghn7voycffp7"
+  ],
+  "specPdfKey": null
+}

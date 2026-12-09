@@ -1,0 +1,203 @@
+{
+  "title": "DI 60 RX Turbo Sonalika Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "RX Series"
+    }
+  ],
+  "descriptionIntro": "Sonalika DI-60 RX Turbo is 60 HP range tractor powered by 3 cylinders diesel engine of 2780CC which produces rpm of 2100. It is used for farming works like sowing, threshing, cultivation, spraying operations as well as haulage operations. The tractor is great ideal for orchard like Mango, Orange and Apple. It has lifting capacity of 1600kg weight.",
+  "specSections": [
+    {
+      "name": "Salient Feature",
+      "fields": [
+        {
+          "key": "High fuel Economy",
+          "value": ""
+        },
+        {
+          "key": "High Torque Back-up",
+          "value": ""
+        },
+        {
+          "key": "Good Lugging power",
+          "value": ""
+        },
+        {
+          "key": "Very low lubricant oil consumption",
+          "value": ""
+        },
+        {
+          "key": "Aesthetically Appealing",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "name": "Engine",
+      "fields": [
+        {
+          "key": "HP series",
+          "value": "60"
+        },
+        {
+          "key": "No. of Cylinders",
+          "value": "3"
+        },
+        {
+          "key": "Engine CC",
+          "value": "2780"
+        },
+        {
+          "key": "Rated RPM",
+          "value": "2100"
+        }
+      ]
+    },
+    {
+      "name": "Air Cleaner",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Dry Air Cleaner"
+        }
+      ]
+    },
+    {
+      "name": "Clutch",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Dual Clutch"
+        },
+        {
+          "key": "Clutch Size (mm)",
+          "value": "280mm"
+        }
+      ]
+    },
+    {
+      "name": "Transmission",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Constant Mesh"
+        },
+        {
+          "key": "Steering (Standard/Optional)",
+          "value": "Power Steering"
+        }
+      ]
+    },
+    {
+      "name": "PTO",
+      "fields": [
+        {
+          "key": "RPM",
+          "value": "540"
+        },
+        {
+          "key": "Splines",
+          "value": "6"
+        }
+      ]
+    },
+    {
+      "name": "Hydraulics",
+      "fields": [
+        {
+          "key": "Hyd Lift cap",
+          "value": "1600  Kg"
+        }
+      ]
+    },
+    {
+      "name": "Mobile Charger",
+      "fields": [
+        {
+          "key": "Mobile charger",
+          "value": "Yes"
+        }
+      ]
+    },
+    {
+      "name": "Weight (Kg.)",
+      "fields": [
+        {
+          "key": "Front Weight",
+          "value": "850 Kg"
+        },
+        {
+          "key": "Rear Weight",
+          "value": "1450 Kg"
+        },
+        {
+          "key": "Total Weight",
+          "value": "2300 Kg"
+        }
+      ]
+    },
+    {
+      "name": "Capacity & Dimensions",
+      "fields": [
+        {
+          "key": "Wheel Base",
+          "value": "2080mm"
+        },
+        {
+          "key": "Ground Clearance",
+          "value": "370mm"
+        },
+        {
+          "key": "Fuel Tank Cap",
+          "value": "65 Ltrs."
+        },
+        {
+          "key": "Type",
+          "value": "Oil Immersed Brakes"
+        }
+      ]
+    },
+    {
+      "name": "Speed (Km/hr)",
+      "fields": [
+        {
+          "key": "Forward Low/High",
+          "value": "2.7 / 33.87"
+        },
+        {
+          "key": "Reverse Low/High",
+          "value": "3.68 / 14.73"
+        }
+      ]
+    },
+    {
+      "name": "Tyre Size",
+      "fields": [
+        {
+          "key": "Front (inch)",
+          "value": "7.5 x 16"
+        },
+        {
+          "key": "Rear (inch)",
+          "value": "16.9 x 28"
+        }
+      ]
+    },
+    {
+      "name": "Electricals",
+      "fields": [
+        {
+          "key": "Battery",
+          "value": "12V, 88 Ah"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/weuro2ymtfwhegr7wuoy"
+  ],
+  "specPdfKey": null
+}

@@ -1,0 +1,175 @@
+{
+  "title": "Kubota Tractor – MU4501",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "KUBOTA Tractor"
+    }
+  ],
+  "descriptionIntro": "MU4501 Kubota Tractor is equipped with Kubota Quad 4 Piston (KQ4P) engine, a extremely powerful, high fuel efficient 4 Cylinder engine with a narrow piston ring which reduces friction and ultimately improves fuel efficiency.",
+  "specSections": [
+    {
+      "name": "ENGINE",
+      "fields": [
+        {
+          "key": "HP Category",
+          "value": "45 HP"
+        },
+        {
+          "key": "Engine Capacity",
+          "value": "2434 cc"
+        },
+        {
+          "key": "Engine Rated RPM",
+          "value": "2500 RPM"
+        },
+        {
+          "key": "No of Cylinder",
+          "value": "4"
+        },
+        {
+          "key": "Air Filter",
+          "value": "Dry type, Dual element"
+        },
+        {
+          "key": "Cooling System",
+          "value": "Liquid cooled"
+        }
+      ]
+    },
+    {
+      "name": "TRANSMISSION",
+      "fields": [
+        {
+          "key": "Clutch type",
+          "value": "Dual"
+        },
+        {
+          "key": "Transmission type",
+          "value": "Synchromesh"
+        },
+        {
+          "key": "Speed min-max",
+          "value": "3 – 30.8 kmph"
+        },
+        {
+          "key": "Reverse speed min – max",
+          "value": "3.9 – 13.8 kmph"
+        },
+        {
+          "key": "Forward Gears",
+          "value": "8"
+        },
+        {
+          "key": "Reverse Gears",
+          "value": "4"
+        }
+      ]
+    },
+    {
+      "name": "BRAKES",
+      "fields": [
+        {
+          "key": "Brake Type",
+          "value": "Oil Immersed"
+        },
+        {
+          "key": "Turning radius with brake",
+          "value": "2900 mm"
+        }
+      ]
+    },
+    {
+      "name": "STEERING",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Power Steering"
+        },
+        {
+          "key": "Steering Adjustment",
+          "value": "NO"
+        }
+      ]
+    },
+    {
+      "name": "POWER TAKE OFF",
+      "fields": [
+        {
+          "key": "PTO type",
+          "value": "6 Spline"
+        },
+        {
+          "key": "PTO RPM",
+          "value": "540, 750"
+        },
+        {
+          "key": "PTO POWER",
+          "value": "38 HP"
+        },
+        {
+          "key": "FUEL TANK",
+          "value": ""
+        },
+        {
+          "key": "Capacity",
+          "value": "60 litres"
+        }
+      ]
+    },
+    {
+      "name": "DIMENSION AND WEIGHT",
+      "fields": [
+        {
+          "key": "Weight",
+          "value": "1,970 kg"
+        },
+        {
+          "key": "Wheelbase",
+          "value": "1,990 mm"
+        },
+        {
+          "key": "Overall Length",
+          "value": "3,110 mm"
+        }
+      ]
+    },
+    {
+      "name": "HYDRAULICS",
+      "fields": [
+        {
+          "key": "Lift capacity in kg",
+          "value": "1640 kg"
+        }
+      ]
+    },
+    {
+      "name": "TYRE SIZE",
+      "fields": [
+        {
+          "key": "Front",
+          "value": "6 X 16 / 7.5 X 16 / 8 X 18"
+        },
+        {
+          "key": "Rear",
+          "value": "13.6 X 28 / 14.9 X 28"
+        }
+      ]
+    },
+    {
+      "name": "ADDITIONAL FEATURES",
+      "fields": [
+        {
+          "key": "Drive type",
+          "value": "2WD / 4WD"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/ddtmi8ff14ewrygu9yjv"
+  ],
+  "specPdfKey": null
+}

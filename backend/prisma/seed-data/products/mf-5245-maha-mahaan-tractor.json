@@ -1,0 +1,123 @@
+{
+  "title": "MF 5245 Maha Mahaan Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "MASSEY FERGUSON TRACTOR"
+    }
+  ],
+  "descriptionIntro": "The Massey Ferguson 5245 DI Maha Mahaan is a 50 hp range, 2700 CC Tractor with the “SIMPSONS SJ327 TIII A” engine. Massey Ferguson 5245 DI Maha Mahaan is designed with a planetary drive system that gives high torque to the rear tyres which are powerful for any heavy equipment.",
+  "specSections": [
+    {
+      "name": "Specifications",
+      "fields": [
+        {
+          "key": "HP Range",
+          "value": "50"
+        },
+        {
+          "key": "Make",
+          "value": "SIMPSONS SJ327 TIII A"
+        },
+        {
+          "key": "Cylinders",
+          "value": "3"
+        },
+        {
+          "key": "Cubic Capacity (cc)",
+          "value": "2700"
+        },
+        {
+          "key": "Fuel injection pump",
+          "value": "Inline"
+        },
+        {
+          "key": "Clutch Type",
+          "value": "Dual dry"
+        },
+        {
+          "key": "Transmission Type",
+          "value": "Partial constant mesh"
+        },
+        {
+          "key": "Number of speeds",
+          "value": "8 Forward + 2 Reverse"
+        },
+        {
+          "key": "Tyre Dimensions",
+          "value": "6.00 x 16 Front, 14.9 x 28 Rear"
+        },
+        {
+          "key": "Forward speed @ rated RPM",
+          "value": "36.0 kmph"
+        },
+        {
+          "key": "Minimum turning circle radius with brakes",
+          "value": "2950"
+        },
+        {
+          "key": "PTO Type",
+          "value": "GSPTO, six splined shaft type"
+        },
+        {
+          "key": "PTO Speed",
+          "value": "540 RPM @ 1790 ERPM"
+        },
+        {
+          "key": "Lifting capacity",
+          "value": "1700 kgf"
+        },
+        {
+          "key": "Three-point linkage and controls",
+          "value": "Draft, position and response control. Links fitted with Cat 1 and Cat 2 balls"
+        },
+        {
+          "key": "Brake Type",
+          "value": "Sealed dry disc brakes"
+        },
+        {
+          "key": "Steering Type",
+          "value": "Manual steering"
+        },
+        {
+          "key": "Electricals",
+          "value": "12 V 75 Ah Battery, 12 V 36 A Alternator"
+        },
+        {
+          "key": "Overall length",
+          "value": "3400"
+        },
+        {
+          "key": "Overall width",
+          "value": "1740"
+        },
+        {
+          "key": "Overall height",
+          "value": "2255"
+        },
+        {
+          "key": "Wheelbase",
+          "value": "1920"
+        },
+        {
+          "key": "Ground clearance",
+          "value": "385"
+        },
+        {
+          "key": "The total weight",
+          "value": "2020"
+        },
+        {
+          "key": "Fuel tank capacity",
+          "value": "47"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/ep5wsikevllz2zpcdj4b"
+  ],
+  "specPdfKey": null
+}

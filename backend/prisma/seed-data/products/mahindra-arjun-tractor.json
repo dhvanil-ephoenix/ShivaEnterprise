@@ -1,0 +1,74 @@
+{
+  "title": "MAHINDRA Arjun Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "MAHINDRA Tractor"
+    }
+  ],
+  "descriptionIntro": "Mahindra 8085 is high performance tractor of Arjun Series that give excellent performance in farming works and very suitable for many type of applications like harvesting, reaping, cultivator and haulage. Mahindra Arjun 8085 is powerful tractor that comes with 3329cc engine with RPM rated of 2300 and fitted with 4 cylinder.This Tractor has lifting capacity of 2500 kg weight.",
+  "specSections": [
+    {
+      "name": "ENGINE",
+      "fields": [
+        {
+          "key": "No of Cylinder",
+          "value": "4"
+        },
+        {
+          "key": "Capacity, CC",
+          "value": "3329"
+        },
+        {
+          "key": "Engine Rated RPM",
+          "value": "2300"
+        },
+        {
+          "key": "Fuel Tank Capacity, LIT",
+          "value": "60 lit"
+        }
+      ]
+    },
+    {
+      "name": "TRANSMISSION",
+      "fields": [
+        {
+          "key": "Transmission Type",
+          "value": "Full synchromesh"
+        },
+        {
+          "key": "No of Gears",
+          "value": "12 Forward +12Reverse"
+        },
+        {
+          "key": "Brake Type",
+          "value": "Oil immersed brakes"
+        },
+        {
+          "key": "Main Clutch Type & Size",
+          "value": "Dual clutch"
+        },
+        {
+          "key": "Steering Type",
+          "value": "Power steering"
+        }
+      ]
+    },
+    {
+      "name": "HYDRAULIC SYSTEM",
+      "fields": [
+        {
+          "key": "Lift Capacity at Hitch, KG",
+          "value": "2500 kg"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/nf25f0qpynctg98dtzi6",
+    "shiva-catalog/vw6rybz3hyryx2dybxoy"
+  ],
+  "specPdfKey": null
+}

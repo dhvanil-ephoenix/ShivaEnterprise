@@ -1,0 +1,76 @@
+# ============================================================
+# Root / shared
+# ============================================================
+node_modules/
+
+# env files (secrets/credentials) — never commit
+.env
+.env.*
+!.env.example
+
+# OS junk
+.DS_Store
+Thumbs.db
+__MACOSX/
+._*
+
+# editors
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# misc
+*.tsbuildinfo
+.turbo/
+.vercel/
+*.pem
+
+# local Claude Code session state (not project source)
+/.claude/
+
+# example/reference spreadsheet — not for the public repo
+Data for Creating Admin Panel.xlsx
+
+# Root and temporary screenshots
+/*.png
+/*.jpg
+/*.jpeg
+
+# ============================================================
+# Admin (Next.js)
+# ============================================================
+admin/.next/
+admin/out/
+admin/build/
+admin/coverage/
+admin/next-env.d.ts
+admin/.clerk/
+admin/.vercel/
+admin/.env.sentry-build-plugin
+
+# ============================================================
+# Backend (NestJS / Prisma)
+# ============================================================
+backend/dist/
+backend/coverage/
+backend/src/generated/
+backend/pg_data/
+pg_data/
+**/pg_data/
+
+# downloaded copies of live-site images, used by the seed script and re-uploaded
+# to Cloudinary — regeneratable, not something to commit
+backend/prisma/seed-data/images/
+# backend/prisma/seed-data/products/
+
+# Customer inquiries backups
+*.backup*.json

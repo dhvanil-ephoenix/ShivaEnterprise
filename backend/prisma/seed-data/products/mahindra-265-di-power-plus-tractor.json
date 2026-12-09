@@ -1,0 +1,75 @@
+{
+  "title": "MAHINDRA 265 DI Power plus Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "MAHINDRA Tractor"
+    }
+  ],
+  "descriptionIntro": "Mahindra 265 DI Power Plus is a 26.1 kW (35 HP) tractor with powerful engine to drive heavy implements like gyrovator, cultivator and plough. This Mahindra Tractor widely used for Disc Plough,Single Axle Trailer, Harrow, Tipping Trailer, Half Cage Wheel, Seed Drill, Thresher, Cultivator and Gyrovator Applications. It is Potato Special tractor with 1500 kg hydraulic capacity. The horsepower of this tractor is 35HP with a powerful engine to drive heavy implements.",
+  "specSections": [
+    {
+      "name": "Specifications",
+      "fields": [
+        {
+          "key": "Engine",
+          "value": "2044 cc. 3 cylinder 1900 rpm"
+        },
+        {
+          "key": "Gear (transmission)",
+          "value": "PCM type, 8Fwd +2 Rev gears"
+        },
+        {
+          "key": "Clutch",
+          "value": "Single dry"
+        },
+        {
+          "key": "Brakes",
+          "value": "Oil brakes"
+        },
+        {
+          "key": "Tyre (front)",
+          "value": "6.00-16"
+        },
+        {
+          "key": "Tyre (Rear)",
+          "value": "12.4-28"
+        },
+        {
+          "key": "Length x width x height in mm",
+          "value": "NA"
+        },
+        {
+          "key": "Wheelbase in mm",
+          "value": "1875"
+        },
+        {
+          "key": "Steering",
+          "value": "hydraulic power steer"
+        },
+        {
+          "key": "Fuel tank capacity",
+          "value": "49 liters"
+        },
+        {
+          "key": "Extra Features",
+          "value": "Lift capacity of 1175 kg at hitch"
+        },
+        {
+          "key": "Tyre Size, Front + Rear",
+          "value": "5.20 X 14.8PR + 8.00 X 18.6PR"
+        },
+        {
+          "key": "Turning Radius with Breaks",
+          "value": "Live, ADDC"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/qo5ftyfqulf4d1urz0pk"
+  ],
+  "specPdfKey": null
+}

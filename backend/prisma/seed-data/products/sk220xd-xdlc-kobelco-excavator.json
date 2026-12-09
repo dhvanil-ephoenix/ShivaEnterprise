@@ -1,0 +1,214 @@
+{
+  "title": "SK220XD/XDLC KOBELCO Excavator",
+  "categoryPath": [
+    {
+      "title": "Excavator"
+    },
+    {
+      "title": "KOBELCO"
+    }
+  ],
+  "descriptionIntro": "Shiva Enterprise is Exporters of KOBELCO brand Excavators. SK220XD/XDLC Kobelco Excavator built using Japanese technologies. This Model of Excavator designed and developed to deliver superior fuel efficiency, low noise operation and advanced hydraulics for high performance.",
+  "specSections": [
+    {
+      "name": "Specifications",
+      "fields": [
+        {
+          "key": "MODEL",
+          "value": "SK220XD/XDLC"
+        }
+      ]
+    },
+    {
+      "name": "PERFORMANCE",
+      "fields": [
+        {
+          "key": "Bucket capacityISO heaped m3",
+          "value": "0.93 – 1.2"
+        },
+        {
+          "key": "Swing Speedmin-1{rpm}",
+          "value": "13.3"
+        },
+        {
+          "key": "Travel Speedkm/h",
+          "value": "6.0/3.6"
+        },
+        {
+          "key": "Gradeability% {º}",
+          "value": "70 {35}"
+        }
+      ]
+    },
+    {
+      "name": "Bucket Digging forcekN",
+      "fields": [
+        {
+          "key": "143 {2.4m}",
+          "value": ""
+        },
+        {
+          "key": "143 {2.94m}",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "name": "Bucket Digging force – With Power BoostkN",
+      "fields": [
+        {
+          "key": "157 {2.4m}",
+          "value": ""
+        },
+        {
+          "key": "157 {2.94m}",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "name": "Arm Crowding ForcekN",
+      "fields": [
+        {
+          "key": "121 {2.4m}",
+          "value": ""
+        },
+        {
+          "key": "102 {2.94m}",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "name": "Arm Crowding Force – With Power BoostkN",
+      "fields": [
+        {
+          "key": "133 {2.4m}",
+          "value": ""
+        },
+        {
+          "key": "112 {2.94m}",
+          "value": ""
+        },
+        {
+          "key": "Drawbar Pulling Force – SK220XDLCkN",
+          "value": "227 (ISO 7464)"
+        },
+        {
+          "key": "Drawbar Pulling Force – SK220XDkN",
+          "value": "228 (ISO 7464)"
+        }
+      ]
+    },
+    {
+      "name": "WEIGHT",
+      "fields": [
+        {
+          "key": "Operating Weight – SK220XDLCKg",
+          "value": "22,200/22,800"
+        },
+        {
+          "key": "Operating Weight – SK220XDKg",
+          "value": "21,800/22,300"
+        },
+        {
+          "key": "Ground Pressure – SK220XDLCkPa",
+          "value": "46, 36"
+        },
+        {
+          "key": "Ground Pressure – SK220XDkPa",
+          "value": "49, 38"
+        },
+        {
+          "key": "Shoe Widthmm",
+          "value": "600,800"
+        }
+      ]
+    },
+    {
+      "name": "ENGINE",
+      "fields": [
+        {
+          "key": "Model",
+          "value": "J05ETA"
+        }
+      ]
+    },
+    {
+      "name": "Type",
+      "fields": [
+        {
+          "key": "Direct injection, water-cooled, 4-cycle",
+          "value": ""
+        },
+        {
+          "key": "diesel engine with turbocharger, intercooler",
+          "value": ""
+        },
+        {
+          "key": "(Tier3-compliant engine)",
+          "value": ""
+        },
+        {
+          "key": "Rated Power OutputHP (KW)/min-1",
+          "value": "158 (118)/2,000 (ISO 14396)"
+        },
+        {
+          "key": "Max. torqueN.m/min-1",
+          "value": "592 /1,600 (ISO 14396)"
+        },
+        {
+          "key": "Fuel TankL",
+          "value": "320"
+        }
+      ]
+    },
+    {
+      "name": "HYDRAULIC SYSTEM",
+      "fields": [
+        {
+          "key": "Pump Type",
+          "value": "Two variable displacement pumps + One gear pump"
+        },
+        {
+          "key": "Pump Max.Discharge FlowL/min",
+          "value": "2×220, 1×20"
+        },
+        {
+          "key": "Relief Valve Setting – Boom, arm and bucketMPa{kgf/cm2}",
+          "value": "34.3{350}"
+        },
+        {
+          "key": "Relief Valve Setting – Power BoostMPa{kgf/cm2}",
+          "value": "37.8{385}"
+        },
+        {
+          "key": "Swing Motor",
+          "value": "Axial – Piston motor"
+        },
+        {
+          "key": "Travel Motors",
+          "value": "2 x Axial – Piston, Two step motors"
+        }
+      ]
+    },
+    {
+      "name": "Hydraulic Oil TankL",
+      "fields": [
+        {
+          "key": "140 Tank oil level",
+          "value": ""
+        },
+        {
+          "key": "244 Hydraulic system",
+          "value": ""
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/ximczn2ykva9a7dhjkzv",
+    "shiva-catalog/splksmzi5fbn2ihskuoq"
+  ],
+  "specPdfKey": "shiva-catalog/tvnzd3vnxi0hchgkkcaq"
+}

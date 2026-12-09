@@ -1,0 +1,321 @@
+{
+  "title": "424 B CAT Backhoe Loader",
+  "categoryPath": [
+    {
+      "title": "Backhoe Loader"
+    },
+    {
+      "title": "CAT"
+    }
+  ],
+  "descriptionIntro": "424B CAT is industry-leading Backhoe Loader with excellent visibility, low effort controls, spaciousness and comfort cab Features. 424B CAT Backhoe Loaders are very common in urban engineering and small construction projects. This Backhoe Loader also known as loader backhoe or digger. 424B CAT Backhoe loaders are used for heavy-duty construction tasks. Small demolitions, light transportation of building materials, powering building equipment, digging holes/excavation, landscaping, breaking asphalt, and paving roads.",
+  "specSections": [
+    {
+      "name": "Engine",
+      "fields": [
+        {
+          "key": "Power – Net",
+          "value": "67.0hp"
+        },
+        {
+          "key": "Engine Model",
+          "value": "KOEL /4R – 1040 T Turbo Charged"
+        },
+        {
+          "key": "Engine Displacement",
+          "value": "244.09in3"
+        },
+        {
+          "key": "Gross Power",
+          "value": "76.0hp"
+        },
+        {
+          "key": "Bore",
+          "value": "4.13in"
+        },
+        {
+          "key": "Stroke",
+          "value": "4.72in"
+        }
+      ]
+    },
+    {
+      "name": "Weights",
+      "fields": [
+        {
+          "key": "Operating Weight – Nominal",
+          "value": "16953.53lb"
+        },
+        {
+          "key": "Operating Weight – Maximum",
+          "value": "16953.53lb"
+        }
+      ]
+    },
+    {
+      "name": "Operating Specifications – Backhoe",
+      "fields": [
+        {
+          "key": "Dig Depth – Standard",
+          "value": "15.93ft"
+        },
+        {
+          "key": "Bucket Dig Force – Standard",
+          "value": "11712.54lb"
+        },
+        {
+          "key": "Stick Dig Force – Standard",
+          "value": "7845.83lb"
+        },
+        {
+          "key": "Reach from Swing Pivot",
+          "value": "18.49ft"
+        },
+        {
+          "key": "Loading Height",
+          "value": "12.18ft"
+        },
+        {
+          "key": "Loading Reach",
+          "value": "5.72ft"
+        },
+        {
+          "key": "Bucket Capacity – Standard",
+          "value": "0.3yd3"
+        },
+        {
+          "key": "Bucket Width – Standard",
+          "value": "30.0in"
+        }
+      ]
+    },
+    {
+      "name": "Hydraulic System",
+      "fields": [
+        {
+          "key": "Hydraulic Pump Capacity",
+          "value": "36.72gal/min"
+        },
+        {
+          "key": "Hydraulic System Pressure",
+          "value": "3002.28psi"
+        },
+        {
+          "key": "Type",
+          "value": "Closed-Center"
+        },
+        {
+          "key": "Pump Type",
+          "value": "Variable Flow Axial-Piston"
+        }
+      ]
+    },
+    {
+      "name": "Operating Specifications – Loader",
+      "fields": [
+        {
+          "key": "Lift Capacity @ Full Height",
+          "value": "5326.36lb"
+        },
+        {
+          "key": "Dump Height @ 45 degrees",
+          "value": "8.64ft"
+        },
+        {
+          "key": "Dig Depth",
+          "value": "3.07in"
+        },
+        {
+          "key": "Bucket Capacity – General Purpose",
+          "value": "1.31yd3"
+        },
+        {
+          "key": "Bucket Breakout Force – General Purpose",
+          "value": "8745.07lb"
+        }
+      ]
+    },
+    {
+      "name": "Turning Circle: Wall-to-wall",
+      "fields": [
+        {
+          "key": "Outside Front Wheels",
+          "value": "26.57ft"
+        },
+        {
+          "key": "Outside Widest Loader Bucket",
+          "value": "35.43ft"
+        }
+      ]
+    },
+    {
+      "name": "Steering",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Front Wheel"
+        },
+        {
+          "key": "Power Steering",
+          "value": "Hydrostatic"
+        },
+        {
+          "key": "Cylinder Bore",
+          "value": "2.17in"
+        },
+        {
+          "key": "Cylinder Stroke",
+          "value": "9.65in"
+        },
+        {
+          "key": "Cylinder Rod Diameter",
+          "value": "1.18in"
+        }
+      ]
+    },
+    {
+      "name": "Transmission",
+      "fields": [
+        {
+          "key": "Forward – 1st",
+          "value": "3.6mph"
+        },
+        {
+          "key": "Forward – 2nd",
+          "value": "5.78mph"
+        },
+        {
+          "key": "Forward – 3rd",
+          "value": "11.99mph"
+        },
+        {
+          "key": "Forward – 4th",
+          "value": "20.13mph"
+        },
+        {
+          "key": "Reverse – 1st",
+          "value": "3.6mph"
+        },
+        {
+          "key": "Reverse – 2nd",
+          "value": "5.78mph"
+        },
+        {
+          "key": "Reverse – 3rd",
+          "value": "11.99mph"
+        },
+        {
+          "key": "Reverse – 4th",
+          "value": "20.13mph"
+        }
+      ]
+    },
+    {
+      "name": "Service Refills",
+      "fields": [
+        {
+          "key": "Hydraulic System",
+          "value": "18.76gal"
+        },
+        {
+          "key": "Cooling System",
+          "value": "6.55gal"
+        },
+        {
+          "key": "Fuel Tank",
+          "value": "33.81gal"
+        },
+        {
+          "key": "Engine with Oil Filter",
+          "value": "2.64gal"
+        },
+        {
+          "key": "Transmission",
+          "value": "5.02gal"
+        },
+        {
+          "key": "Rear Axle (includes planetary)",
+          "value": "4.76gal"
+        },
+        {
+          "key": "Hydraulic Tank",
+          "value": "10.04gal"
+        }
+      ]
+    },
+    {
+      "name": "Tires",
+      "fields": [
+        {
+          "key": "Standard Front",
+          "value": "Tubed, 9 x 16 – 16 PR"
+        },
+        {
+          "key": "Standard Rear",
+          "value": "Tubed, 16.9 x 28 – 12 PR"
+        },
+        {
+          "key": "Optional Rear (Heavy Duty)",
+          "value": "Tubed, 14 x 25 – 20 PR"
+        }
+      ]
+    },
+    {
+      "name": "Dimensions",
+      "fields": [
+        {
+          "key": "Overall Transport Length",
+          "value": "226.77in"
+        },
+        {
+          "key": "Overall Length (loader on ground)",
+          "value": "224.8in"
+        },
+        {
+          "key": "Overall Transport Height",
+          "value": "147.24in"
+        },
+        {
+          "key": "Overall Width",
+          "value": "94.33in"
+        },
+        {
+          "key": "Height to Top of Cab",
+          "value": "114.17in"
+        },
+        {
+          "key": "Height to Top of Exhaust Stack",
+          "value": "106.3in"
+        },
+        {
+          "key": "Height to Loader Hinge Pin",
+          "value": "20.08in"
+        },
+        {
+          "key": "Ground Clearance",
+          "value": "12.6in"
+        },
+        {
+          "key": "Rear Axle Centerline to Front Grill",
+          "value": "102.87in"
+        },
+        {
+          "key": "Front Wheel Tread Gauge",
+          "value": "70.08in"
+        },
+        {
+          "key": "Rear Wheel Tread Gauge",
+          "value": "67.48in"
+        },
+        {
+          "key": "Wheel Base",
+          "value": "82.68in"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/vwryej3vszmpy17ykyl0"
+  ],
+  "specPdfKey": null
+}

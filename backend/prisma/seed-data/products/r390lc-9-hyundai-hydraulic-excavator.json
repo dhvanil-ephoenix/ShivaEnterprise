@@ -1,0 +1,71 @@
+{
+  "title": "R390LC-9 HYUNDAI Hydraulic Excavator",
+  "categoryPath": [
+    {
+      "title": "Excavator"
+    },
+    {
+      "title": "HYUNDAI Hydraulic Excavator"
+    }
+  ],
+  "descriptionIntro": "Hyundai Hydraulic Excavator R390LC-9 gives best performance in toughest construction and digging applications.Innovative hydraulic system technologies makes the 9 series Excavator fast , smooth and easy to control. R390LC-9 Excavator is fully customizable which operator can customize as per the requirements of digging , construction, grading, Material handling and Demolition Applications.",
+  "specSections": [
+    {
+      "name": "Specifications",
+      "fields": [
+        {
+          "key": "Equipment — UNIT",
+          "value": "R390LC-9"
+        },
+        {
+          "key": "Engine Model",
+          "value": "Hyundai D6AC-C"
+        },
+        {
+          "key": "Gross Power (HP) — HP @ rpm",
+          "value": "276 @ 1900"
+        },
+        {
+          "key": "Operating Weight — Kgs",
+          "value": "38995"
+        },
+        {
+          "key": "Bucket Range — cu.m",
+          "value": "1.44- 2.1"
+        },
+        {
+          "key": "Swing speed — rpm",
+          "value": "9.7"
+        },
+        {
+          "key": "Travel speed, high/ low — km/hr",
+          "value": "5.0/ 3.1"
+        },
+        {
+          "key": "Max. digging reach on ground — mm",
+          "value": "10780"
+        },
+        {
+          "key": "Max. digging Depth — mm",
+          "value": "7220"
+        },
+        {
+          "key": "Tail swing radius — mm",
+          "value": "3415"
+        },
+        {
+          "key": "Bucket digging force — kgf.",
+          "value": "25420"
+        },
+        {
+          "key": "Arm crowd force — kgf.",
+          "value": "18980"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/ge3xui8g1wewdrzrcm7a"
+  ],
+  "specPdfKey": "shiva-catalog/cjlnezylfz8eigp5kguq"
+}

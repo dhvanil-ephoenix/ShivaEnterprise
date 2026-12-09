@@ -1,0 +1,206 @@
+{
+  "title": "DI 47 Rx (South Special) Sonalika Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "RX Series"
+    }
+  ],
+  "descriptionIntro": "Sonalika DI 47 Rx South Special is 47 HP range tractor powered by 3 cylinders diesel engine of 2893CC. It has got power steering for easy controlling of the vehicle and also comes with oil immersed heavy duty brakes for added safety. It is a multi-purpose tractor with lifting capacity of 1200 KG.",
+  "specSections": [
+    {
+      "name": "Salient Feature",
+      "fields": [
+        {
+          "key": "Diesel saver unit",
+          "value": ""
+        },
+        {
+          "key": "Attractive bonnet assembly",
+          "value": ""
+        },
+        {
+          "key": "Bonnet lock with Key",
+          "value": ""
+        },
+        {
+          "key": "Dry air cleaner with clogging sensor",
+          "value": ""
+        },
+        {
+          "key": "Heavy duty front weight",
+          "value": ""
+        },
+        {
+          "key": "Attractive graphics",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "name": "Engine",
+      "fields": [
+        {
+          "key": "HP series",
+          "value": "47"
+        },
+        {
+          "key": "No. of Cylinders",
+          "value": "3"
+        },
+        {
+          "key": "Engine CC",
+          "value": "2893"
+        },
+        {
+          "key": "Rated RPM",
+          "value": "2100"
+        }
+      ]
+    },
+    {
+      "name": "Air Cleaner",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Dry A / c"
+        },
+        {
+          "key": "Clutch",
+          "value": ""
+        },
+        {
+          "key": "Type",
+          "value": "SC / DC (optional)"
+        },
+        {
+          "key": "Clutch Size (mm)",
+          "value": "310mm"
+        }
+      ]
+    },
+    {
+      "name": "Transmission",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Constant Mesh"
+        },
+        {
+          "key": "Steering (Standard/Optional)",
+          "value": "Mechanical/Power Steering"
+        }
+      ]
+    },
+    {
+      "name": "PTO",
+      "fields": [
+        {
+          "key": "RPM",
+          "value": "540"
+        },
+        {
+          "key": "Splines",
+          "value": "6"
+        }
+      ]
+    },
+    {
+      "name": "Hydraulics",
+      "fields": [
+        {
+          "key": "Hyd Lift cap",
+          "value": "1200 Kg"
+        }
+      ]
+    },
+    {
+      "name": "Mobile Charger",
+      "fields": [
+        {
+          "key": "Mobile charger",
+          "value": "–"
+        }
+      ]
+    },
+    {
+      "name": "Weight (Kg.)",
+      "fields": [
+        {
+          "key": "Front Weight",
+          "value": "880 Kg"
+        },
+        {
+          "key": "Rear Weight",
+          "value": "1180 Kg"
+        },
+        {
+          "key": "Total Weight",
+          "value": "2060 Kg"
+        }
+      ]
+    },
+    {
+      "name": "Capacity & Dimensions",
+      "fields": [
+        {
+          "key": "Wheel Base",
+          "value": "1964mm"
+        },
+        {
+          "key": "Ground Clearance",
+          "value": "425mm"
+        },
+        {
+          "key": "Fuel Tank Cap",
+          "value": "55 Ltrs."
+        },
+        {
+          "key": "Type",
+          "value": "Dry Disc Brakes / Oil Immersed Brakes"
+        }
+      ]
+    },
+    {
+      "name": "Speed (Km/hr)",
+      "fields": [
+        {
+          "key": "Forward Low/High",
+          "value": "2.16 / 30.92"
+        },
+        {
+          "key": "Reverse Low/High",
+          "value": "2.77 / 11.10"
+        }
+      ]
+    },
+    {
+      "name": "Tyre Size",
+      "fields": [
+        {
+          "key": "Front (inch)",
+          "value": "6.0 x 16"
+        },
+        {
+          "key": "Rear (inch)",
+          "value": "13.6 x 28"
+        }
+      ]
+    },
+    {
+      "name": "Electricals",
+      "fields": [
+        {
+          "key": "Battery",
+          "value": "12V, 75Ah"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/yieb0psntxgct3mmdkyr"
+  ],
+  "specPdfKey": null
+}

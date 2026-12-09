@@ -1,0 +1,128 @@
+{
+  "title": "MF 9500 Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "MASSEY FERGUSON TRACTOR"
+    }
+  ],
+  "descriptionIntro": "Massey Ferguson 9500 is a 3-cylinder 58 HP tractor from the TAFE company. It features an adjustable axle design with provisions for loader and dozer fitments. This tractor comes with a metal bonnet with a ventilation grill. The Simpson engine is fuel efficient and productive. Massey Ferguson 9500 is also equipped with mobile charger, bottle holder, and tool box for the use of the operator. It is equipped with a lift capacity of 2050 kg which is one of the best in this class. The diesel tank is 60 litres which is large enough for a full day of work. The flat platform and deluxe adjustable seat provides comfort to the operator.",
+  "specSections": [
+    {
+      "name": "Specifications",
+      "fields": [
+        {
+          "key": "hp Range",
+          "value": "58"
+        },
+        {
+          "key": "Make",
+          "value": "SIMPSONS TSJ 327 TIII A, Turbo charger"
+        },
+        {
+          "key": "Cylinders",
+          "value": "3"
+        },
+        {
+          "key": "Cubic Capacity (cc)",
+          "value": "2700"
+        },
+        {
+          "key": "Fuel injection pump",
+          "value": "Rotary"
+        },
+        {
+          "key": "Clutch Type",
+          "value": "Dual"
+        },
+        {
+          "key": "Transmission Type",
+          "value": "Comfimesh"
+        },
+        {
+          "key": "Number of speeds",
+          "value": "8 Forward + 2 Reverse"
+        },
+        {
+          "key": "Tyre Dimensions",
+          "value": "7.50 x 16 Front, 16.9 x 28 Rear"
+        },
+        {
+          "key": "Forward speed @ rated RPM",
+          "value": "35.8 kmph"
+        },
+        {
+          "key": "Minimum turning circle radius with brakes (mm)",
+          "value": "3250"
+        },
+        {
+          "key": "PTO Type",
+          "value": "RPTO"
+        },
+        {
+          "key": "PTO Speed",
+          "value": "540 RPM @ 1790 ERPM"
+        },
+        {
+          "key": "Lifting capacity (Lower links at horizontal position)",
+          "value": "2050 kgf"
+        },
+        {
+          "key": "Three point linkage and controls",
+          "value": "Draft, position and response control. Links fitted with Cat 1 and Cat 2 balls (Combi Ball)"
+        },
+        {
+          "key": "Brake Type",
+          "value": "Oil immersed brake"
+        },
+        {
+          "key": "Steering Type",
+          "value": "Power steering"
+        },
+        {
+          "key": "Electricals",
+          "value": "12 V 75 Ah Battery, 12 V 36 A Alternator"
+        },
+        {
+          "key": "Overall length (mm)",
+          "value": "3745"
+        },
+        {
+          "key": "Overall width (mm)",
+          "value": "1878"
+        },
+        {
+          "key": "Overall height (mm)",
+          "value": "2316"
+        },
+        {
+          "key": "Wheel base (mm)",
+          "value": "1980"
+        },
+        {
+          "key": "Ground clearance (mm)",
+          "value": "420"
+        },
+        {
+          "key": "Total weight (kg)",
+          "value": "2255"
+        },
+        {
+          "key": "Fuel tank capacity (L)",
+          "value": "60"
+        },
+        {
+          "key": "Additional features",
+          "value": "Asli side shift, Adjustable front axle, Front end weights, Full platform, Optional: Auxiliary hydraulics with spool valve"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/zhhlbqumtg1yrp7kmdkx",
+    "shiva-catalog/ufbf5g0hdrm1ykjtjqpu"
+  ],
+  "specPdfKey": null
+}

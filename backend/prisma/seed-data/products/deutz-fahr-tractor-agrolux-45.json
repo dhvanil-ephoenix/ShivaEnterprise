@@ -1,0 +1,184 @@
+{
+  "title": "Agrolux 45",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "DEUTZ FAHR Tractor"
+    }
+  ],
+  "descriptionIntro": "Deutz-Fahr Agrolux 45 is equipped with a 3-cylinder powerful engine which generates 45 HP. Its key features are Fully constant mesh / Synchromesh Transmission, Oil immersed Brakes and Mechanical / Power Steering. Deutz-Fahr Agrolux 45 is easy to operate and can be used in more than 30 applications including haulage. Deutz-Fahr Agrolux 45 is versatile and durable and is commonly used in crops like wheat, rice, sugarcane, and others. It has a lift capacity of 1900 kg which is suitable for a variety of implements such as a cultivator, rotavator, plough, planter, and others.",
+  "specSections": [
+    {
+      "name": "Engine",
+      "fields": [
+        {
+          "key": "No. Of Cylinder",
+          "value": "3"
+        },
+        {
+          "key": "HP Category",
+          "value": "45 HP"
+        },
+        {
+          "key": "Capacity CC",
+          "value": "3300 CC"
+        },
+        {
+          "key": "Engine Rated RPM",
+          "value": "2200"
+        },
+        {
+          "key": "Cooling",
+          "value": "N/A"
+        },
+        {
+          "key": "Air Filter",
+          "value": "N/A"
+        },
+        {
+          "key": "PTO HP",
+          "value": "N/A"
+        },
+        {
+          "key": "Fuel Pump",
+          "value": "N/A"
+        }
+      ]
+    },
+    {
+      "name": "Transmission",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Fully Constant Mesh / Synchromesh, helical gears"
+        },
+        {
+          "key": "Clutch",
+          "value": "Single / Double Clutch with independent PTO clutch lever"
+        },
+        {
+          "key": "Gear Box",
+          "value": "8 Forward + 2 Reverse"
+        },
+        {
+          "key": "Battery",
+          "value": "N/A"
+        },
+        {
+          "key": "Alternator",
+          "value": "N/A"
+        },
+        {
+          "key": "Forward Speed",
+          "value": "N/A"
+        },
+        {
+          "key": "Reverse Speed",
+          "value": "N/A"
+        },
+        {
+          "key": "Brakes",
+          "value": "Multi Disk Oil Immersed Breaks"
+        }
+      ]
+    },
+    {
+      "name": "Steering",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Manual / Power Steering"
+        },
+        {
+          "key": "Steering Column",
+          "value": ""
+        },
+        {
+          "key": "Power Take Off",
+          "value": ""
+        },
+        {
+          "key": "Type",
+          "value": "N/A"
+        },
+        {
+          "key": "RPM",
+          "value": "540"
+        }
+      ]
+    },
+    {
+      "name": "Fuel Tank",
+      "fields": [
+        {
+          "key": "Capacity",
+          "value": "N/A"
+        },
+        {
+          "key": "Dimensions And Weight Of Tractor",
+          "value": ""
+        },
+        {
+          "key": "Total Weight",
+          "value": "N/A"
+        },
+        {
+          "key": "Wheel Base",
+          "value": "N/A"
+        },
+        {
+          "key": "Overall Length",
+          "value": "N/A"
+        },
+        {
+          "key": "Overall Width",
+          "value": "N/A"
+        },
+        {
+          "key": "Ground Clearance",
+          "value": "N/A"
+        },
+        {
+          "key": "Turning Radius With Brakes",
+          "value": "N/A"
+        }
+      ]
+    },
+    {
+      "name": "Hydraulics",
+      "fields": [
+        {
+          "key": "Lifting Capacity",
+          "value": "1900"
+        },
+        {
+          "key": "3 point Linkage",
+          "value": "Live, Automatic Depth & Draft Control & four top link position"
+        }
+      ]
+    },
+    {
+      "name": "Wheels And Tyres",
+      "fields": [
+        {
+          "key": "Wheel drive",
+          "value": "2 WD"
+        },
+        {
+          "key": "Front",
+          "value": "6.00 x 16"
+        },
+        {
+          "key": "Rear",
+          "value": "13.6 x 28"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/sqnhbh2nyszymlxdf59w"
+  ],
+  "specPdfKey": null
+}

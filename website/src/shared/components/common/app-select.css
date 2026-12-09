@@ -1,0 +1,310 @@
+
+        .app-select-root {
+          position: relative;
+          width: 100%;
+          box-sizing: border-box;
+          font-family: inherit;
+        }
+
+        /* Trigger Button */
+        .app-select-trigger {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          width: 100%;
+          border-radius: var(--radius-control, 12px);
+          background: var(--shiva-white);
+          border: 1.5px solid #cbd5e1;
+          color: #0f172a;
+          cursor: pointer;
+          outline: none;
+          box-sizing: border-box;
+          transition: all 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+          text-align: left;
+          user-select: none;
+          gap: 8px;
+        }
+
+        .size-sm .app-select-trigger {
+          height: 38px;
+          padding: 6px 12px;
+          font-size: var(--type-button-compact-size, 13px);
+        }
+
+        .size-md .app-select-trigger {
+          height: 48px;
+          padding: 10px 14px;
+          font-size: var(--type-button-size, 14px);
+        }
+
+        .size-lg .app-select-trigger {
+          height: 54px;
+          padding: 12px 18px;
+          font-size: var(--type-button-size, 14px);
+        }
+
+        /* Hover & Focus */
+        .app-select-trigger:hover:not(:disabled) {
+          border-color: #94a3b8;
+          background: #f8fafc;
+        }
+
+        .app-select-root.is-open .app-select-trigger,
+        .app-select-trigger:focus-visible {
+          border-color: var(--shiva-paper);
+          background: var(--shiva-white);
+          box-shadow: 0 0 0 3px rgba(250, 250, 247, 0.18);
+        }
+
+        /* Highlight variant (classic contact form style) */
+        .variant-highlight .app-select-trigger {
+          border-color: #F0F0EB;
+          background: #fffefb;
+        }
+
+        .variant-highlight.is-open .app-select-trigger {
+          border-color: #F0F0EB;
+          box-shadow: 0 0 0 3px rgba(250, 250, 247, 0.2);
+        }
+
+        /* Country Code Variant (compact for alongside phone input) */
+        .variant-country-code {
+          width: auto;
+          flex-shrink: 0;
+        }
+
+        .variant-country-code .app-select-trigger {
+          height: 48px;
+          padding: 8px 12px;
+          border-radius: var(--radius-control, 12px);
+          background: #f8fafc;
+          border-color: #cbd5e1;
+          font-weight: 700;
+          font-size: var(--type-button-compact-size, 13px);
+          color: #1e293b;
+        }
+
+        .variant-country-code.size-sm .app-select-trigger {
+          height: 40px;
+          padding: 6px 10px;
+          font-size: var(--type-button-compact-size, 13px);
+        }
+
+        /* Disabled State */
+        .app-select-root.is-disabled .app-select-trigger {
+          opacity: 0.6;
+          cursor: not-allowed;
+          background: #f1f5f9;
+          border-color: #e2e8f0;
+        }
+
+        /* Display Content */
+        .app-select-display {
+          display: flex;
+          align-items: center;
+          flex: 1;
+          min-width: 0;
+          overflow: hidden;
+        }
+
+        .app-select-val-row {
+          display: inline-flex;
+          align-items: center;
+          gap: 8px;
+          min-width: 0;
+          overflow: hidden;
+          text-overflow: ellipsis;
+          white-space: nowrap;
+        }
+
+        .app-select-flag {
+          font-size: 1.15em;
+          line-height: 1;
+          display: inline-flex;
+          align-items: center;
+          flex-shrink: 0;
+        }
+
+        .app-select-icon {
+          display: inline-flex;
+          align-items: center;
+          flex-shrink: 0;
+          color: #52524B;
+        }
+
+        .app-select-label-text {
+          overflow: hidden;
+          text-overflow: ellipsis;
+          white-space: nowrap;
+          font-weight: 600;
+        }
+
+        .app-select-placeholder {
+          color: #94a3b8;
+          font-weight: 400;
+          overflow: hidden;
+          text-overflow: ellipsis;
+          white-space: nowrap;
+        }
+
+        /* Chevron Icon */
+        .app-select-chevron-box {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          flex-shrink: 0;
+          color: #64748b;
+          transition: transform 0.2s ease, color 0.15s ease;
+        }
+
+        .app-select-root.is-open .app-select-chevron-box {
+          color: #52524B;
+        }
+
+        .app-select-chevron {
+          transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .app-select-chevron.rotate-open {
+          transform: rotate(180deg);
+        }
+
+        /* Dropdown Popover */
+        .app-select-dropdown {
+          position: absolute;
+          top: calc(100% + 6px);
+          z-index: 9999;
+          background: var(--shiva-white);
+          border: 1.5px solid #e2e8f0;
+          border-radius: var(--radius-tile, 16px);
+          box-shadow: 0 20px 48px -8px rgba(15, 23, 42, 0.18),
+            0 8px 18px -4px rgba(15, 23, 42, 0.08);
+          overflow-y: auto;
+          overflow-x: hidden;
+          overscroll-behavior: contain;
+          overscroll-behavior-y: contain;
+          padding: 6px;
+          box-sizing: border-box;
+          animation: appSelectPopIn 0.18s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+          scrollbar-width: thin;
+          scrollbar-color: #cbd5e1 transparent;
+        }
+
+        .app-select-dropdown::-webkit-scrollbar {
+          width: 6px;
+        }
+
+        .app-select-dropdown::-webkit-scrollbar-thumb {
+          background-color: #cbd5e1;
+          border-radius: var(--radius-pill, 9999px);
+        }
+
+        .align-left {
+          left: 0;
+          width: 100%;
+          min-width: 220px;
+        }
+
+        .align-right {
+          right: 0;
+          width: 100%;
+          min-width: 220px;
+        }
+
+        .variant-country-code .app-select-dropdown {
+          width: 280px;
+          min-width: 260px;
+        }
+
+        @keyframes appSelectPopIn {
+          from {
+            opacity: 0;
+            transform: translateY(-8px) scale(0.97);
+          }
+          to {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+          }
+        }
+
+        .app-select-options-wrap {
+          display: flex;
+          flex-direction: column;
+          gap: 2px;
+        }
+
+        /* Option Item */
+        .app-select-item {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          padding: 9px 12px;
+          border-radius: var(--radius-control, 12px);
+          cursor: pointer;
+          transition: all 0.12s ease;
+          gap: 10px;
+          user-select: none;
+          box-sizing: border-box;
+        }
+
+        .app-select-item:hover,
+        .app-select-item.is-highlighted {
+          background: #f8fafc;
+          color: #0f172a;
+        }
+
+        .app-select-item.is-selected {
+          background: var(--shiva-paper);
+          color: #52524B;
+        }
+
+        .app-select-item.is-selected .app-select-item-label {
+          font-weight: 750;
+          color: #52524B;
+        }
+
+        .app-select-item.is-disabled {
+          opacity: 0.45;
+          cursor: not-allowed;
+          pointer-events: none;
+        }
+
+        .app-select-item-left {
+          display: flex;
+          align-items: center;
+          gap: 10px;
+          min-width: 0;
+          flex: 1;
+        }
+
+        .app-select-item-text-group {
+          display: flex;
+          flex-direction: column;
+          min-width: 0;
+        }
+
+        .app-select-item-label {
+          font-size: 0.88rem;
+          font-weight: 550;
+          color: #1e293b;
+          white-space: nowrap;
+          overflow: hidden;
+          text-overflow: ellipsis;
+        }
+
+        .app-select-item-sublabel {
+          font-size: 0.76rem;
+          color: #64748b;
+          white-space: nowrap;
+          overflow: hidden;
+          text-overflow: ellipsis;
+        }
+
+        .app-select-item-check {
+          color: #52524B;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          flex-shrink: 0;
+        }
+      

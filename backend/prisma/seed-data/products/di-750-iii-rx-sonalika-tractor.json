@@ -1,0 +1,208 @@
+{
+  "title": "DI 750 III RX Sonalika Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "RX Series"
+    }
+  ],
+  "descriptionIntro": "The Sonalika DI 750 III RX is a 55 HP Tractor. The tractor has 4 Cylinders, which make the tractor highly dependable. Sonalika DI 750 III RX has 8 Forward + 2 Reverse Gear Box. It has a lifting capacity of 2000Kg KG which can easily elevate heavy implements. It has options like Dry type, Oil Immersed Brakes, 43.58 PTO HP. This Tractor used for potato Cultivation, Threshing, Spraying, Haulage, Ploughing, Cultivation, Rotavator and Sowing.",
+  "specSections": [
+    {
+      "name": "Salient Features",
+      "fields": [
+        {
+          "key": "Most Powerful and High Torque Back-up",
+          "value": ""
+        },
+        {
+          "key": "Most Economical",
+          "value": ""
+        },
+        {
+          "key": "Most Stable and Balanced Tractors",
+          "value": ""
+        },
+        {
+          "key": "No.1 in Commercial and Field operations",
+          "value": ""
+        },
+        {
+          "key": "Best combination of technology and Comfort",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "name": "Engine",
+      "fields": [
+        {
+          "key": "HP series",
+          "value": "55"
+        },
+        {
+          "key": "No. of Cylinders",
+          "value": "4"
+        },
+        {
+          "key": "Engine CC",
+          "value": "3707"
+        },
+        {
+          "key": "Rated RPM",
+          "value": "2200"
+        }
+      ]
+    },
+    {
+      "name": "Air Cleaner",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Dry Air Cleaner"
+        }
+      ]
+    },
+    {
+      "name": "Clutch",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "SC / DC (optional)"
+        },
+        {
+          "key": "Clutch Size (mm)",
+          "value": "280mm"
+        }
+      ]
+    },
+    {
+      "name": "Transmission",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Constant Mesh"
+        },
+        {
+          "key": "Steering (Standard/Optional)",
+          "value": "Mechanical/Power Steering"
+        }
+      ]
+    },
+    {
+      "name": "PTO",
+      "fields": [
+        {
+          "key": "RPM",
+          "value": "540"
+        },
+        {
+          "key": "Splines",
+          "value": "6"
+        }
+      ]
+    },
+    {
+      "name": "Hydraulics",
+      "fields": [
+        {
+          "key": "Hyd Lift cap",
+          "value": "1600 Kg"
+        }
+      ]
+    },
+    {
+      "name": "Mobile Charger",
+      "fields": [
+        {
+          "key": "Mobile Charger",
+          "value": "Yes"
+        }
+      ]
+    },
+    {
+      "name": "Weight (Kg)",
+      "fields": [
+        {
+          "key": "Front Weight",
+          "value": "925 Kg"
+        },
+        {
+          "key": "Rear Weight",
+          "value": "1480 Kg"
+        },
+        {
+          "key": "Total Weight",
+          "value": "2405 Kg"
+        }
+      ]
+    },
+    {
+      "name": "Capacity & Dimensions",
+      "fields": [
+        {
+          "key": "Wheel Base",
+          "value": "2210mm"
+        },
+        {
+          "key": "Ground Clearance",
+          "value": "370mm"
+        },
+        {
+          "key": "Fuel Tank Cap",
+          "value": "65 Ltrs."
+        }
+      ]
+    },
+    {
+      "name": "Brakes",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Oil Immersed Brakes"
+        }
+      ]
+    },
+    {
+      "name": "Speed (Km/hr)",
+      "fields": [
+        {
+          "key": "Forward Low/High",
+          "value": "2.73 / 33.42"
+        },
+        {
+          "key": "Reverse Low/High",
+          "value": "3.63 / 14.54"
+        }
+      ]
+    },
+    {
+      "name": "Tyre Size",
+      "fields": [
+        {
+          "key": "Front (inch)",
+          "value": "7.5 x 16"
+        },
+        {
+          "key": "Rear (inch)",
+          "value": "14.9 x 28"
+        }
+      ]
+    },
+    {
+      "name": "Electricals",
+      "fields": [
+        {
+          "key": "Battery",
+          "value": "12V, 88 Ah"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/dzthebb4eaafl3xcdoyw"
+  ],
+  "specPdfKey": null
+}

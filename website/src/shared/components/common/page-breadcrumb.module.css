@@ -1,0 +1,55 @@
+.nav {
+  padding-block: calc(var(--site-inner-header-height) + 16px) 16px;
+  color: var(--shiva-ink);
+}
+
+.trail {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow-x: auto;
+  scrollbar-width: none;
+  font: 600 13px/1.7 var(--font-body);
+}
+
+.item {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.separator {
+  flex: none;
+  color: var(--shiva-olive-dark);
+}
+
+.trail a {
+  color: var(--shiva-olive-dark);
+  text-decoration: none;
+}
+
+.trail [aria-current] {
+  font-weight: 700;
+}
+
+.trail a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.trail:focus-visible,
+.trail a:focus-visible {
+  outline: 2px solid var(--shiva-control-focus);
+  outline-offset: -2px;
+}
+
+@media (max-width: 767px) {
+  .trail { flex-wrap: wrap; overflow: visible; }
+  .item { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
+  .item > :is(a, span) { min-width: 0; }
+}

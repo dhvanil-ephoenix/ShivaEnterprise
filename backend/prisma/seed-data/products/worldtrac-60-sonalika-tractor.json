@@ -1,0 +1,97 @@
+{
+  "title": "Worldtrac 60 Sonalika Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "WORLD TRAC Series"
+    }
+  ],
+  "descriptionIntro": "The Sonalika Worldtrac 60 RX Tractor is 60 HP Tractor with 4 Cylinders. This tractor has a powerful engine to increase the power of the tractor, the tractor has a 3707 CC Engine. This Tractor’s Dual Clutch provide smooth functioning and longer life. The tractor has Power Steering increasing the control over your tractor. It comes with power steering, oil immersed brakes, deluxe seat, digital instrument cluster for operator comfort. This Tractor has a lifting capacity of 2500 kg which can operate even the heaviest implements with ease.",
+  "specSections": [
+    {
+      "name": "Engine",
+      "fields": [
+        {
+          "key": "HP Category",
+          "value": "60 HP Category"
+        },
+        {
+          "key": "PTO HP",
+          "value": ""
+        },
+        {
+          "key": "No. of Cylinders",
+          "value": "4"
+        },
+        {
+          "key": "Rated rpm",
+          "value": "2200"
+        },
+        {
+          "key": "Aircleaner",
+          "value": "Dry Type with Pre Cleaner"
+        }
+      ]
+    },
+    {
+      "name": "Transmission",
+      "fields": [
+        {
+          "key": "Clutch",
+          "value": "Double Clutch"
+        },
+        {
+          "key": "Transmission type",
+          "value": "Synchromesh"
+        },
+        {
+          "key": "No. of Gears",
+          "value": "12F+12R"
+        },
+        {
+          "key": "PTO",
+          "value": "540 @ 1904 & 540E @ 1644"
+        }
+      ]
+    },
+    {
+      "name": "Hydraulics",
+      "fields": [
+        {
+          "key": "Lift Capacity",
+          "value": "2500 Kg"
+        },
+        {
+          "key": "Brakes",
+          "value": "OIB"
+        },
+        {
+          "key": "Steering",
+          "value": "Mechanical (Optnl: PS)"
+        },
+        {
+          "key": "Fuel tank Capacity",
+          "value": "55 Ltr"
+        },
+        {
+          "key": "Front tyres",
+          "value": "7.5 x 16"
+        },
+        {
+          "key": "Styling",
+          "value": "Wide mesh front grill with hadlamps inside the bonnet"
+        },
+        {
+          "key": "Rear tyres",
+          "value": "16.9 x 28"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/jxth2nxjedlfwlx9z9si"
+  ],
+  "specPdfKey": null
+}

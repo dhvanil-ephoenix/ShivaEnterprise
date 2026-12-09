@@ -1,0 +1,189 @@
+{
+  "title": "KUBOTA DC-68G Harvestor",
+  "categoryPath": [
+    {
+      "title": "Harvestor"
+    },
+    {
+      "title": "KUBOTA"
+    }
+  ],
+  "descriptionIntro": "Harvester designed to efficiently harvest a variety of grain crops. Kubota DC-68G Harvester has 68HP HORSE POWER and 1,250L GRAIN / Tank Capacity for faster harvesting. Kubota Harvester is ideal choice in Indian farmers because it makes work effective and efficient.",
+  "specSections": [
+    {
+      "name": "Specifications",
+      "fields": [
+        {
+          "key": "MODEL",
+          "value": "DC-68G-HK"
+        }
+      ]
+    },
+    {
+      "name": "ENGINE",
+      "fields": [
+        {
+          "key": "Model",
+          "value": "V2403-M-DI-TE-CS1T"
+        },
+        {
+          "key": "Type",
+          "value": "Water-Cooled 4-Cycle 4-Cylinder Vertical Diesel Engine[WithTurbocharger]"
+        },
+        {
+          "key": "Displacement (cc)",
+          "value": "2,434"
+        },
+        {
+          "key": "Output (kW{PS}/rpm)",
+          "value": "49.2(68.0) / 2700"
+        },
+        {
+          "key": "Fuel Tank Capacity (L)",
+          "value": "60"
+        }
+      ]
+    },
+    {
+      "name": "DIMENSIONS",
+      "fields": [
+        {
+          "key": "Length (mm)",
+          "value": "4,800"
+        },
+        {
+          "key": "Width (mm)",
+          "value": "2,245"
+        },
+        {
+          "key": "Height (With Canopy Stored) (mm)",
+          "value": "2,800"
+        },
+        {
+          "key": "WEIGHT (KG)",
+          "value": "3,200"
+        }
+      ]
+    },
+    {
+      "name": "DRIVE SYSTEM",
+      "fields": [
+        {
+          "key": "Crawlers — Width x Ground Contact Length (mm)",
+          "value": "500 x 1800"
+        },
+        {
+          "key": "Crawlers — Average Ground Contact Pressure (kPa)",
+          "value": "17.4"
+        },
+        {
+          "key": "Crawlers — Ground Clearance (mm)",
+          "value": "325"
+        },
+        {
+          "key": "Transmission — Traveling Speed (m/s) F/R",
+          "value": "Medium:0-1.23 High:0-1.75"
+        },
+        {
+          "key": "Transmission — Harvesting Speed m/s",
+          "value": "1.23"
+        },
+        {
+          "key": "Steering",
+          "value": "Clutch and Brake"
+        }
+      ]
+    },
+    {
+      "name": "CUTTING",
+      "fields": [
+        {
+          "key": "Pickup Reel Diameter x Width (mm)",
+          "value": "900 x 1903"
+        },
+        {
+          "key": "Height Adjustment",
+          "value": "Hydraulics"
+        },
+        {
+          "key": "Gathering length (mm)",
+          "value": "2,075"
+        },
+        {
+          "key": "Cutter Bar length (mm)",
+          "value": "1,980"
+        },
+        {
+          "key": "Cutting Height Range (mm)",
+          "value": "-819"
+        }
+      ]
+    },
+    {
+      "name": "THRESHING / SEPARATING",
+      "fields": [
+        {
+          "key": "Threshing System (mm)",
+          "value": "Spiked Tooth Axial Flow"
+        },
+        {
+          "key": "Threshing Cylinder — Diameter x Length (mm)",
+          "value": "620 x 1650"
+        },
+        {
+          "key": "Threshing Cylinder — Revolutions (rpm)",
+          "value": "560"
+        },
+        {
+          "key": "Threshing Cylinder — Concave Area (㎡)",
+          "value": "0.9"
+        },
+        {
+          "key": "Threshing Cylinder — SieveCase Length x Width (mm)",
+          "value": "1375 x 840"
+        },
+        {
+          "key": "CLEANING",
+          "value": "Oscilating / 3 Way Air Stream Cleaning System"
+        }
+      ]
+    },
+    {
+      "name": "GRAIN TANK",
+      "fields": [
+        {
+          "key": "Capacity (L)",
+          "value": "1,250"
+        },
+        {
+          "key": "Grain Discharge Height Range (m)",
+          "value": "1.1-4.5"
+        },
+        {
+          "key": "Length of Grain Unloader (m)",
+          "value": "3.66"
+        },
+        {
+          "key": "Turning Angle of Grain Unloader (degree)",
+          "value": "235"
+        },
+        {
+          "key": "Average Grain Discharge Time",
+          "value": "Around 90 Seconds"
+        },
+        {
+          "key": "ELECTRICAL SYSTEM",
+          "value": "12 Volts Battery Starting, Lighting Equipment, Alarms (Coolant Temperature, Battery Charge, Engine Oil, Grain Tank Full,and Tailings Clogging)"
+        },
+        {
+          "key": "HARVESTING CAPACITY* (ACRE / DAY)",
+          "value": "5.75-10"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/br2zuyndwoun5yugvaog"
+  ],
+  "specPdfKey": "shiva-catalog/wxwwfxbfoffpm0xdfxe0"
+}

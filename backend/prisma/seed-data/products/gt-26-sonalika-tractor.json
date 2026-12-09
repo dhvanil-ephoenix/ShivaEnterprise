@@ -1,0 +1,99 @@
+{
+  "title": "GT 26 Sonalika Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "GT Series"
+    }
+  ],
+  "descriptionIntro": "Sonalika GT 26 is a mini tractor equipped with a 3-cylinder powerful engine which generates 26 HP. Compact Sonalika GT 26 Rx is proficient in managing wide garden and yard activities like light weight-material handling, mowing, grass-cutting etc.It has a lift capacity of 850 kg which is suitable for a variety of implements such as cultivator, rotavator, plough and planter. Its key features are Sliding mesh Transmission, Oil immersed Brakes, and Power Steering.",
+  "specSections": [
+    {
+      "name": "Engine",
+      "fields": [
+        {
+          "key": "Make",
+          "value": "Mitsubishi"
+        },
+        {
+          "key": "HP Category",
+          "value": "26"
+        },
+        {
+          "key": "No. of Cylinders",
+          "value": "3"
+        },
+        {
+          "key": "Rated rpm",
+          "value": "2700"
+        },
+        {
+          "key": "Aircleaner",
+          "value": "Dry with Clogging Sensor"
+        }
+      ]
+    },
+    {
+      "name": "TRANSMISSION",
+      "fields": [
+        {
+          "key": "Clutch",
+          "value": "Single Clutch"
+        },
+        {
+          "key": "Transmission type",
+          "value": "Sliding Mesh"
+        },
+        {
+          "key": "No. of Gears",
+          "value": "6F+2R"
+        },
+        {
+          "key": "PTO",
+          "value": "MS-540&540E"
+        }
+      ]
+    },
+    {
+      "name": "HYDRAULICS",
+      "fields": [
+        {
+          "key": "Lift Capacity",
+          "value": "850"
+        },
+        {
+          "key": "Brakes",
+          "value": "OIB"
+        },
+        {
+          "key": "Steering",
+          "value": "Power"
+        }
+      ]
+    },
+    {
+      "name": "FUEL TANK/TOWER",
+      "fields": [
+        {
+          "key": "Fuel tank capacity",
+          "value": "30"
+        },
+        {
+          "key": "Front tyres",
+          "value": "6.0×12"
+        },
+        {
+          "key": "Rear tyres",
+          "value": "8.3×20"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/a0pxdf2wmczunwplzw58",
+    "shiva-catalog/mdatbtzrih6qtyyy2grp"
+  ],
+  "specPdfKey": null
+}

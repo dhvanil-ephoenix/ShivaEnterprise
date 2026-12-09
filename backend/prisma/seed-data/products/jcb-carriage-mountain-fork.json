@@ -1,0 +1,39 @@
+{
+  "title": "JCB Carriage Mountain Fork",
+  "categoryPath": [
+    {
+      "title": "Implement"
+    },
+    {
+      "title": "JCB implements"
+    }
+  ],
+  "descriptionIntro": "JCB Carriage Mountain Fork is Most Suitable for palletized goods at construction sites or in plants to keep goods in healthy condition. It has Working load capacity of 1016 kg. JCB Carriage Mountain Fork’s self leveling mechanism keeps the forks horizontal. Gap of Fork is adjustbale to handle different size of loads. JCB Carriage Mountain Fork mainly used for Constructions and Industrial Sites. JCB Carriage Mountain Fork is mainly used with 3DX, 3DX Super, 3DX Xtra, 4DX Model Tractors.",
+  "specSections": [
+    {
+      "name": "Specifications",
+      "fields": [
+        {
+          "key": "LIFT CAPACITY",
+          "value": "1016 KGS"
+        },
+        {
+          "key": "FORK LENGTH",
+          "value": "1071 MM"
+        },
+        {
+          "key": "WEIGHT",
+          "value": "326 KGS"
+        },
+        {
+          "key": "WIDTH",
+          "value": "1500 MM (TOP MEMBER)"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/pndosyggzncrjukbj4yh"
+  ],
+  "specPdfKey": null
+}

@@ -1,0 +1,191 @@
+{
+  "title": "CASE 770 EX Backhoe Loader",
+  "categoryPath": [
+    {
+      "title": "Backhoe Loader"
+    },
+    {
+      "title": "CASE"
+    }
+  ],
+  "descriptionIntro": "CASE 770 EX Backhoe Loader is ideal choice for higher productivity. This backhoe loaders are re-engineered to deliver superior backhoe breakout force, greater loader lift capacity/reach and enhanced cab visibility. The self-leveling mechanism during the lifting phase makes the operator more productive, precise and provides better driving comfort. It is used in wide range of applications which includes light constructions projects, landscaping, tailored made solutions, roads and bridges, agriculture applications and many more.",
+  "specSections": [
+    {
+      "name": "ENGINE",
+      "fields": [
+        {
+          "key": "Engine model code",
+          "value": "FPT S8000"
+        },
+        {
+          "key": "Type",
+          "value": "Turbocharged"
+        },
+        {
+          "key": "Bore x stroke",
+          "value": "104 x 115 mm"
+        },
+        {
+          "key": "Displacement",
+          "value": "3.9 L"
+        },
+        {
+          "key": "Compression ratio",
+          "value": "18.3:1"
+        },
+        {
+          "key": "Horsepower – rated at 2200 RPM",
+          "value": "76 HP"
+        },
+        {
+          "key": "Maximum torque at 1300 RPM",
+          "value": "332 NM"
+        }
+      ]
+    },
+    {
+      "name": "Engine speeds",
+      "fields": [
+        {
+          "key": "Rated speed, full load",
+          "value": "2200 RPM"
+        },
+        {
+          "key": "Low idle speed (at no load)",
+          "value": "950 RPM"
+        }
+      ]
+    },
+    {
+      "name": "HYDRAULIC SYSTEM",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Gear pump"
+        },
+        {
+          "key": "Flow rate",
+          "value": "123 lpm @2200 RPM"
+        },
+        {
+          "key": "Pressure",
+          "value": "190 Bar"
+        }
+      ]
+    },
+    {
+      "name": "STEERING",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Power Steering"
+        },
+        {
+          "key": "System pressure",
+          "value": "140 Bar"
+        },
+        {
+          "key": "Displacement",
+          "value": "125 cc"
+        }
+      ]
+    },
+    {
+      "name": "Turning radius (Outside of the Bucket)",
+      "fields": [
+        {
+          "key": "With Brake",
+          "value": "4.6 m"
+        },
+        {
+          "key": "Without Brake",
+          "value": "5.6 m"
+        }
+      ]
+    },
+    {
+      "name": "Tread width",
+      "fields": [
+        {
+          "key": "Front",
+          "value": "1.9 m"
+        },
+        {
+          "key": "Rear",
+          "value": "1.7 m"
+        }
+      ]
+    },
+    {
+      "name": "ELECTRICAL SYSTEM",
+      "fields": [
+        {
+          "key": "Battery",
+          "value": "12 volts, 130 Ah"
+        },
+        {
+          "key": "Alternator Output",
+          "value": "65A"
+        }
+      ]
+    },
+    {
+      "name": "SERVICE CAPACITIES",
+      "fields": [
+        {
+          "key": "Engine Oil",
+          "value": "9.1 L"
+        },
+        {
+          "key": "Transmission Oil",
+          "value": "16 L"
+        },
+        {
+          "key": "Rear Axle Oil",
+          "value": "18 L"
+        },
+        {
+          "key": "Hydraulic Oil",
+          "value": "110 L"
+        },
+        {
+          "key": "Fuel Tank",
+          "value": "129 L"
+        },
+        {
+          "key": "Coolant",
+          "value": "20 L"
+        }
+      ]
+    },
+    {
+      "name": "TYRE SIZE",
+      "fields": [
+        {
+          "key": "Recommended",
+          "value": "Tyre Size"
+        },
+        {
+          "key": "Standard – Front",
+          "value": "9.0×16 – 16 PR"
+        },
+        {
+          "key": "Standard – Rear",
+          "value": "16.9×28 – 12 PR"
+        },
+        {
+          "key": "Heavyduty – Front",
+          "value": "12.5×18 – 12 PR"
+        },
+        {
+          "key": "Heavyduty – rear",
+          "value": "14×25 – 20 PR"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/lclww7xowaue5etahbzm"
+  ],
+  "specPdfKey": null
+}

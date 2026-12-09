@@ -1,0 +1,75 @@
+{
+  "title": "MAHINDRA Yuvraj 215 NXT Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "MAHINDRA Tractor"
+    }
+  ],
+  "descriptionIntro": "Mahindra Yuvraj 215 NXT is a 11.2 kW (15 HP) compact tractor with solid style and solid performance. This tractor has been specially designed for crops like soybean, cotton, Maze, sugarcane and orchards like Grapes, Mango, oranges, and more. It has 6 forward and 2 reverse gears. It has a lifting capacity of 778 Kg KG which can easily elevate heavy implements.Farmer using this tractor for multiple applications like rotavation, cultivation, sowing, threshing, spraying operations as well as haulage operations.",
+  "specSections": [
+    {
+      "name": "Specifications",
+      "fields": [
+        {
+          "key": "No of Cylinder",
+          "value": "1"
+        },
+        {
+          "key": "Capacity (Displacement)",
+          "value": "863.5 CC"
+        },
+        {
+          "key": "Engine Rated RPM",
+          "value": "2300 RMP"
+        },
+        {
+          "key": "Transmission Type",
+          "value": "Sliding mesh"
+        },
+        {
+          "key": "No. of Gears",
+          "value": "6 Forward + 3 Reverse"
+        },
+        {
+          "key": "Brake Type",
+          "value": "Dry disc brakes"
+        },
+        {
+          "key": "Clutch Type & Size",
+          "value": "Single plate dry clutch"
+        },
+        {
+          "key": "Lift Capacity at Hitch, KG",
+          "value": "778 kg"
+        },
+        {
+          "key": "Fuel Tank",
+          "value": "19 lit"
+        },
+        {
+          "key": "Max Speed",
+          "value": "25.62 kmph"
+        },
+        {
+          "key": "Type",
+          "value": "Live, ADDC"
+        },
+        {
+          "key": "Tyre Size, Front + Rear",
+          "value": "5.20 X 14.8PR + 8.00 X 18.6PR"
+        },
+        {
+          "key": "Turning Radius with Breaks",
+          "value": "Live, ADDC"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/uy4j4ncvvd52dr71ftgx"
+  ],
+  "specPdfKey": null
+}

@@ -1,0 +1,216 @@
+{
+  "title": "DI 42 RX Sonalika Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "RX Series"
+    }
+  ],
+  "descriptionIntro": "Sonalika DI 42 Rx Tractor is equipped with 3-cylinder 42 HP powerful and efficient engine at Rated RPM 2000. It comes with power steering (optional), deluxe seat, digital instrument cluster for operator comfort. It has a lifting capacity of 1600 kg which can operate most implements with ease.  Sonalika 42 RX has 8 Forward + 2 Reverse Gear Box.",
+  "specSections": [
+    {
+      "name": "Salient Features",
+      "fields": [
+        {
+          "key": "Diesel saver unit",
+          "value": ""
+        },
+        {
+          "key": "Attractive bonnet assembly",
+          "value": ""
+        },
+        {
+          "key": "Bonnet lock with key",
+          "value": ""
+        },
+        {
+          "key": "Dry air cleaner with clogging sensor",
+          "value": ""
+        },
+        {
+          "key": "Heavy duty front weight",
+          "value": ""
+        },
+        {
+          "key": "Attractive graphics",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "name": "Engine",
+      "fields": [
+        {
+          "key": "HP series",
+          "value": "45"
+        },
+        {
+          "key": "No. of Cylinders",
+          "value": "3"
+        },
+        {
+          "key": "Engine CC",
+          "value": "2780"
+        },
+        {
+          "key": "Rated RPM",
+          "value": "2000"
+        },
+        {
+          "key": "Emission Compliance",
+          "value": "Trem IIIA"
+        }
+      ]
+    },
+    {
+      "name": "Air Cleaner",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Dry A / c"
+        }
+      ]
+    },
+    {
+      "name": "Clutch",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "SC / DC (optional)"
+        },
+        {
+          "key": "Clutch Size (mm)",
+          "value": "310 / 280mm"
+        }
+      ]
+    },
+    {
+      "name": "Transmission",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Constant Mesh"
+        },
+        {
+          "key": "Steering (Standard/Optional)",
+          "value": "Mechanical/Power Steering"
+        }
+      ]
+    },
+    {
+      "name": "PTO",
+      "fields": [
+        {
+          "key": "RPM",
+          "value": "540"
+        },
+        {
+          "key": "Splines",
+          "value": "6"
+        }
+      ]
+    },
+    {
+      "name": "Hydraulics",
+      "fields": [
+        {
+          "key": "Hyd Lift cap",
+          "value": "1200 Kg"
+        }
+      ]
+    },
+    {
+      "name": "Mobile Charger",
+      "fields": [
+        {
+          "key": "Mobile Charger",
+          "value": "Yes"
+        }
+      ]
+    },
+    {
+      "name": "Weight (Kg)",
+      "fields": [
+        {
+          "key": "Front Weight",
+          "value": "880 Kg"
+        },
+        {
+          "key": "Rear Weight",
+          "value": "1180 Kg"
+        },
+        {
+          "key": "Total Weight",
+          "value": "2060 Kg"
+        }
+      ]
+    },
+    {
+      "name": "Capacity & Dimensions",
+      "fields": [
+        {
+          "key": "Wheel Base",
+          "value": "1964mm"
+        },
+        {
+          "key": "Ground Clearance",
+          "value": "425mm"
+        },
+        {
+          "key": "Fuel Tank Cap",
+          "value": "55 Ltrs."
+        }
+      ]
+    },
+    {
+      "name": "Brakes",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Dry Disc Brakes / Oil Immersed Brakes"
+        }
+      ]
+    },
+    {
+      "name": "Speed (Km/hr)",
+      "fields": [
+        {
+          "key": "Forward Low/High",
+          "value": "2.49 / 29.45"
+        },
+        {
+          "key": "Reverse Low/High",
+          "value": "3.2 / 12.81"
+        }
+      ]
+    },
+    {
+      "name": "Tyre Size",
+      "fields": [
+        {
+          "key": "Front (inch)",
+          "value": "6.0 x 16"
+        },
+        {
+          "key": "Rear (inch)",
+          "value": "13.6 x 28"
+        }
+      ]
+    },
+    {
+      "name": "Electricals",
+      "fields": [
+        {
+          "key": "Battery",
+          "value": "12V, 75Ah"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/xig7jso2zpc9cklmkrd3"
+  ],
+  "specPdfKey": null
+}

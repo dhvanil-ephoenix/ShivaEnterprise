@@ -1,0 +1,75 @@
+{
+  "title": "MAHINDRA 575 DI Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "MAHINDRA Tractor"
+    }
+  ],
+  "descriptionIntro": "Mahindra 575 DI comes with 4 Cylinder, 2730cc Diesel Engine with a power output of 45HP at 1900 Engine rated RPM. Mahindra 575 DI Tractor’s Design comes with a comfortable seat which allows longer working hours with reduced fatigue. Mahindra 575 DI is a big brother version of Mahindra 275 DI with higher lifting capacity and a more powerful engine. Mahindra 575 DI Tractor Designed for the Application like Harrow, Half cage wheel, disc plough, Cultivator, Gyrovator, Seed drill, Thresher, Water Pump, Single Axle Trailer and Tipping Trailer. The advanced hydraulics of this tractor allow usage of modern equipment such as rotavators, threshers, MB plough etc.",
+  "specSections": [
+    {
+      "name": "Specifications",
+      "fields": [
+        {
+          "key": "Engine",
+          "value": "4 Cyl, 2730 cc @ 1900 rpm"
+        },
+        {
+          "key": "Gear (transmission)",
+          "value": "PCM type 8 Fwd + 2 Rev"
+        },
+        {
+          "key": "Clutch",
+          "value": "Dual"
+        },
+        {
+          "key": "Brakes",
+          "value": "Oil brakes"
+        },
+        {
+          "key": "Tyre (front)",
+          "value": "6.00-16"
+        },
+        {
+          "key": "Tyre (Rear)",
+          "value": "13.6-28"
+        },
+        {
+          "key": "Length x width x height in mm",
+          "value": "NA"
+        },
+        {
+          "key": "Wheel base",
+          "value": "1945 mm"
+        },
+        {
+          "key": "Steering",
+          "value": "Power steering"
+        },
+        {
+          "key": "Fuel tank capacity",
+          "value": "47.5 liters"
+        },
+        {
+          "key": "Extra Features",
+          "value": "1600 kg lifting capacity at hitch"
+        },
+        {
+          "key": "Tyre Size, Front + Rear",
+          "value": "5.20 X 14.8PR + 8.00 X 18.6PR"
+        },
+        {
+          "key": "Turning Radius with Breaks",
+          "value": "Live, ADDC"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/y3w0oendhybpavdpv8rh"
+  ],
+  "specPdfKey": null
+}

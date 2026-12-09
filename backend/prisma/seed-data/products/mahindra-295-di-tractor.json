@@ -1,0 +1,180 @@
+{
+  "title": "MAHINDRA 295 DI Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "MAHINDRA Tractor"
+    }
+  ],
+  "descriptionIntro": "Mahindra 295 DI is an amazing tractor that is driven by a 39 hp 3 cylinder engine. Mahindra 295 DI tractor comes with 8 forward and 2 reverse gears that provide different speed options to this tractor. It has a lifting capacity of 1200 KG which can easily elevate heavy implements. Mahindra 295 DI tractor application is Seed drill, Potato planter, Gyrovator, Cultivator, Scrapper, Post hole digger, Tipping Trailer and Single axle trailer.",
+  "specSections": [
+    {
+      "name": "Engine",
+      "fields": [
+        {
+          "key": "No. Of Cylinder",
+          "value": "3"
+        },
+        {
+          "key": "HP Category",
+          "value": "39 HP"
+        },
+        {
+          "key": "Capacity CC",
+          "value": "2048 CC"
+        },
+        {
+          "key": "Engine Rated RPM",
+          "value": "1900"
+        },
+        {
+          "key": "Cooling",
+          "value": "Water Cooled"
+        },
+        {
+          "key": "Air Filter",
+          "value": "Dry Air Cleaner"
+        }
+      ]
+    },
+    {
+      "name": "Transmission",
+      "fields": [
+        {
+          "key": "Clutch",
+          "value": "Dry Type Single / Dual"
+        },
+        {
+          "key": "Gear Box",
+          "value": "8 Forward + 2 Reverse"
+        },
+        {
+          "key": "Battery",
+          "value": "12 V 75 AH"
+        },
+        {
+          "key": "Alternator",
+          "value": "12 V 36 A"
+        },
+        {
+          "key": "Forward Speed",
+          "value": "30.48 kmph"
+        },
+        {
+          "key": "Reverse Speed",
+          "value": "12.42 kmph"
+        }
+      ]
+    },
+    {
+      "name": "Brakes",
+      "fields": [
+        {
+          "key": "Brakes",
+          "value": "Oil Immersed Breaks"
+        }
+      ]
+    },
+    {
+      "name": "Steering",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Manual / Power Steering"
+        }
+      ]
+    },
+    {
+      "name": "Power Take Off",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "6 Spline"
+        },
+        {
+          "key": "RPM",
+          "value": "540"
+        }
+      ]
+    },
+    {
+      "name": "Fuel Tank",
+      "fields": [
+        {
+          "key": "Capacity",
+          "value": "47 litre"
+        }
+      ]
+    },
+    {
+      "name": "Dimensions And Weight Of Tractor",
+      "fields": [
+        {
+          "key": "Total Weight",
+          "value": "1975 KG"
+        },
+        {
+          "key": "Wheel Base",
+          "value": "1825 MM"
+        },
+        {
+          "key": "Overall Length",
+          "value": "3750 MM"
+        },
+        {
+          "key": "Overall Width",
+          "value": "1350 MM"
+        },
+        {
+          "key": "Ground Clearance",
+          "value": "350 MM"
+        },
+        {
+          "key": "Turning Radius With Brakes",
+          "value": "3260 MM"
+        }
+      ]
+    },
+    {
+      "name": "Hydraulics",
+      "fields": [
+        {
+          "key": "Lifting Capacity",
+          "value": "1200"
+        }
+      ]
+    },
+    {
+      "name": "Wheels And Tyres",
+      "fields": [
+        {
+          "key": "Front",
+          "value": "6.00 x 16"
+        },
+        {
+          "key": "Rear",
+          "value": "13.6 x 28"
+        }
+      ]
+    },
+    {
+      "name": "Others Information",
+      "fields": [
+        {
+          "key": "Accessories",
+          "value": "Top Link, Tools"
+        },
+        {
+          "key": "Warranty",
+          "value": "2000 Hours Or 2 yr"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/ojargyezfrzwqcwxirpi"
+  ],
+  "specPdfKey": null
+}

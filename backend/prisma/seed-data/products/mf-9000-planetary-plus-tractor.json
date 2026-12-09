@@ -1,0 +1,128 @@
+{
+  "title": "MF 9000 Planetary Plus Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "MASSEY FERGUSON TRACTOR"
+    }
+  ],
+  "descriptionIntro": "Massey Ferguson 9000 Planetary Plus is versatile and durable and is commonly used in crops like wheat, rice, sugarcane, and others. It has a lift capacity of 2050 kg (optional auxiliary valve) which is suitable for a variety of implements such as cultivator, rotavator, plough, planter, and others.",
+  "specSections": [
+    {
+      "name": "Specifications",
+      "fields": [
+        {
+          "key": "Hp Range",
+          "value": "50"
+        },
+        {
+          "key": "Make",
+          "value": "SIMPSONS SJ327 TIII A"
+        },
+        {
+          "key": "Cylinders",
+          "value": "3"
+        },
+        {
+          "key": "Cubic Capacity (cc)",
+          "value": "2700"
+        },
+        {
+          "key": "Fuel injection pump",
+          "value": "Inline"
+        },
+        {
+          "key": "Clutch Type",
+          "value": "Dual dry"
+        },
+        {
+          "key": "Transmission Type",
+          "value": "Comfimesh"
+        },
+        {
+          "key": "Number of speeds",
+          "value": "8 Forward + 2 Reverse"
+        },
+        {
+          "key": "Tyre Dimensions",
+          "value": "6.00 x 16 Front, 14.9 x 28 Rear / 7.5 x 16 Front, 16.9 x 28 Rear"
+        },
+        {
+          "key": "Forward speed @ rated RPM",
+          "value": "34.8 kmph"
+        },
+        {
+          "key": "Minimum turning circle radius with brakes (mm)",
+          "value": "3200"
+        },
+        {
+          "key": "PTO Type",
+          "value": "RPTO"
+        },
+        {
+          "key": "PTO Speed",
+          "value": "540 RPM @ 1790 ERPM"
+        },
+        {
+          "key": "Lifting capacity (Lower links at horizontal position)",
+          "value": "2050 kgf"
+        },
+        {
+          "key": "Three point linkage and controls",
+          "value": "Draft, position and response control. Links fitted with Cat 1 and Cat 2 balls (Combi Ball)"
+        },
+        {
+          "key": "Brake Type",
+          "value": "Oil immersed brake"
+        },
+        {
+          "key": "Steering Type",
+          "value": "Power steering"
+        },
+        {
+          "key": "Electricals",
+          "value": "12 V 75 Ah Battery, 12 V 36 A Alternator"
+        },
+        {
+          "key": "Overall length (mm)",
+          "value": "3595"
+        },
+        {
+          "key": "Overall width (mm)",
+          "value": "1800"
+        },
+        {
+          "key": "Overall height (mm)",
+          "value": "2235"
+        },
+        {
+          "key": "Wheel base (mm)",
+          "value": "1980"
+        },
+        {
+          "key": "Ground clearance (mm)",
+          "value": "380"
+        },
+        {
+          "key": "Total weight (kg)",
+          "value": "2140"
+        },
+        {
+          "key": "Fuel tank capacity (L)",
+          "value": "60"
+        },
+        {
+          "key": "Additional features",
+          "value": "Asli side shift Optional: Auxiliary hydraulics"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/o3ltai4no4ewvnwhnotf",
+    "shiva-catalog/n8jcz8fchssj1v86gxaj"
+  ],
+  "specPdfKey": null
+}

@@ -1,0 +1,176 @@
+{
+  "title": "Agrolux 70 Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "DEUTZ FAHR Tractor"
+    }
+  ],
+  "descriptionIntro": "Deutz-Fahr Agrolux 70 comes with 8 / 12 Forward Gears and 2 / 3 Reverse Gears which gives variable speed option.Its key features are Fully constant mesh / Synchromesh Transmission, Oil immersed Brakes, and Mechanical / Power Steering. Deutz-Fahr Agrolux 70 is easy to operate and can be used in more than 30 applications including haulage. Deutz-Fahr Agrolux 70 is easy to operate and can be used in more than 30 applications including haulage. It has a strong robust design to withstand the rigors of farming and commercial activities.",
+  "specSections": [
+    {
+      "name": "ENGINE",
+      "fields": [
+        {
+          "key": "HP Category",
+          "value": "70 HP"
+        },
+        {
+          "key": "Engine Capacity",
+          "value": "3000 cc"
+        },
+        {
+          "key": "Engine Rated RPM",
+          "value": "2200 RPM"
+        },
+        {
+          "key": "No of Cylinder",
+          "value": "3"
+        },
+        {
+          "key": "Air Filter",
+          "value": "Dry type"
+        },
+        {
+          "key": "Cooling System",
+          "value": "Water Cooled"
+        }
+      ]
+    },
+    {
+      "name": "TRANSMISSION",
+      "fields": [
+        {
+          "key": "Clutch type",
+          "value": "Single / Dual"
+        },
+        {
+          "key": "Transmission type",
+          "value": "Fully constant mesh / Synchromesh"
+        },
+        {
+          "key": "Speed min-max",
+          "value": "30 kmph"
+        },
+        {
+          "key": "Reverse speed min – max",
+          "value": "NA"
+        },
+        {
+          "key": "Forward Gears",
+          "value": "8"
+        },
+        {
+          "key": "Reverse Gears",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "name": "BRAKES",
+      "fields": [
+        {
+          "key": "Brake Type",
+          "value": "Oil Immersed"
+        },
+        {
+          "key": "Turning radius with brake",
+          "value": "NA"
+        }
+      ]
+    },
+    {
+      "name": "STEERING",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Mechanical / Power Steering"
+        },
+        {
+          "key": "Steering Adjustment",
+          "value": "NO"
+        }
+      ]
+    },
+    {
+      "name": "POWER TAKE OFF",
+      "fields": [
+        {
+          "key": "PTO type",
+          "value": "6 Spline"
+        },
+        {
+          "key": "PTO RPM",
+          "value": "540 / 750"
+        },
+        {
+          "key": "PTO POWER",
+          "value": "60 HP"
+        }
+      ]
+    },
+    {
+      "name": "FUEL TANK",
+      "fields": [
+        {
+          "key": "Capacity",
+          "value": "60 litres"
+        }
+      ]
+    },
+    {
+      "name": "DIMENSION AND WEIGHT",
+      "fields": [
+        {
+          "key": "Weight",
+          "value": "NA"
+        },
+        {
+          "key": "Wheelbase",
+          "value": "NA"
+        },
+        {
+          "key": "Overall Length",
+          "value": "NA"
+        }
+      ]
+    },
+    {
+      "name": "HYDRAULICS",
+      "fields": [
+        {
+          "key": "Lift capacity in kg",
+          "value": "2250 kg"
+        }
+      ]
+    },
+    {
+      "name": "TYRE SIZE",
+      "fields": [
+        {
+          "key": "Front",
+          "value": "6.5 X 20 / 11.2 X 24"
+        },
+        {
+          "key": "Rear",
+          "value": "16.9 X 28"
+        }
+      ]
+    },
+    {
+      "name": "ADDITIONAL FEATURES",
+      "fields": [
+        {
+          "key": "Drive type",
+          "value": "2WD / 4WD"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/ojdd2iuofbglhss10fbw"
+  ],
+  "specPdfKey": null
+}

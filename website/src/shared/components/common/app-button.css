@@ -1,0 +1,89 @@
+
+        .common-animated-button {
+          --clr: var(--app-button-decor);
+          text-decoration: none;
+          line-height: 1;
+          border-radius: var(--radius-panel, 24px);
+          overflow: hidden;
+          position: relative;
+          width: fit-content;
+          box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+          background-color: var(--app-button-background);
+          color: var(--app-button-text);
+          border: none;
+          cursor: pointer;
+          display: inline-flex;
+          align-items: center;
+        }
+
+        .common-animated-button .button-decor {
+          position: absolute;
+          inset: 0;
+          background-color: var(--clr);
+          transform: translateX(-100%);
+          transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+          z-index: 0;
+        }
+
+        .common-animated-button:hover .button-decor {
+          transform: translateX(0);
+        }
+
+        .common-animated-button .button-content {
+          display: flex;
+          align-items: center;
+          font-weight: 700;
+          position: relative;
+          overflow: hidden;
+          width: 100%;
+          height: 100%;
+          z-index: 1;
+        }
+
+        .common-animated-button .button__icon {
+          display: grid;
+          place-items: center;
+          flex-shrink: 0;
+          margin: 3px;
+          border-radius: 9999px;
+          background-color: var(--app-button-icon-background);
+          color: var(--app-button-icon-text) !important;
+        }
+
+        .common-animated-button .button__icon svg {
+          color: inherit !important;
+          stroke: currentColor !important;
+        }
+
+        .common-animated-button .button-arrow-icon {
+          transition: transform 220ms ease;
+          transform-origin: center;
+        }
+
+        .common-animated-button:hover .button-arrow-icon,
+        .common-animated-button:focus-visible .button-arrow-icon {
+          transform: rotate(45deg);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .common-animated-button .button-arrow-icon { transition-duration: 0.01ms; }
+        }
+
+        .common-animated-button .button__text {
+          display: inline-block;
+          transition: color 0.2s ease;
+          overflow: hidden;
+          white-space: nowrap;
+          text-overflow: ellipsis;
+          font-size: var(--type-button-size, 14px);
+          font-weight: 700;
+        }
+
+        .common-animated-button .button__text--compact {
+          font-size: var(--type-button-compact-size, 13px);
+        }
+
+        .common-animated-button:hover .button__text {
+          color: var(--app-button-hover-text);
+        }
+      

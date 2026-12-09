@@ -1,0 +1,123 @@
+{
+  "title": "MF 5245 Planetary Plus V1 Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "MASSEY FERGUSON TRACTOR"
+    }
+  ],
+  "descriptionIntro": "Massey Ferguson MF 5245 Planetary plus v1 is especially suitable for farming because of robust design with draft, position and response control lever. It has a lift capacity of 1700 kg which is suitable for a variety of implements such as cultivator, rotavator, plough, planter, and others.",
+  "specSections": [
+    {
+      "name": "Specifications",
+      "fields": [
+        {
+          "key": "HP",
+          "value": "50"
+        },
+        {
+          "key": "Make",
+          "value": "SIMPSONS SJ327 TIII A"
+        },
+        {
+          "key": "Cylinder",
+          "value": "3"
+        },
+        {
+          "key": "Cubic Capacity (CC)",
+          "value": "2700"
+        },
+        {
+          "key": "Fuel Injection Pump",
+          "value": "Inline"
+        },
+        {
+          "key": "Clutch Type",
+          "value": "Dual Dry"
+        },
+        {
+          "key": "Transmission Type",
+          "value": "Partial Constant Mesh"
+        },
+        {
+          "key": "Gear Box",
+          "value": "8 forward and 2 reverse"
+        },
+        {
+          "key": "Tyre",
+          "value": "6.00*16 front, 14.9*28 Rear"
+        },
+        {
+          "key": "Max Speed",
+          "value": "34.8 kmph"
+        },
+        {
+          "key": "Turning Radius",
+          "value": "2850 mm"
+        },
+        {
+          "key": "PTO Type",
+          "value": "Live , Six Splined Shaft"
+        },
+        {
+          "key": "PTO Speed",
+          "value": "540 RPM @ 1790  ERPM"
+        },
+        {
+          "key": "Lift Capacity",
+          "value": "1700 kgs"
+        },
+        {
+          "key": "Three-point linkage and controls",
+          "value": "Draft, position and response control. Links fitted with Cat 1 and Cat 2 balls (Combi Ball)"
+        },
+        {
+          "key": "Brake Type",
+          "value": "Oil immersed brake"
+        },
+        {
+          "key": "Steering Type",
+          "value": "Manual steering"
+        },
+        {
+          "key": "Electricals",
+          "value": "12 V 75 Ah Battery, 12 V 36 A Alternator"
+        },
+        {
+          "key": "Overall length (mm)",
+          "value": "3380 MM"
+        },
+        {
+          "key": "Overall width (mm)",
+          "value": "1715 MM"
+        },
+        {
+          "key": "Overall height (mm)",
+          "value": "2200 MM"
+        },
+        {
+          "key": "Wheel base (mm)",
+          "value": "1785 MM"
+        },
+        {
+          "key": "Ground clearance (mm)",
+          "value": "340 MM"
+        },
+        {
+          "key": "Total weight (kg)",
+          "value": "2100 KG"
+        },
+        {
+          "key": "Fuel tank capacity (L)",
+          "value": "47 L"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/csdqxxhohkgfeidgfbuz"
+  ],
+  "specPdfKey": null
+}

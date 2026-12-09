@@ -1,0 +1,143 @@
+{
+  "title": "MAHINDRA 275 DI TU Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "MAHINDRA Tractor"
+    }
+  ],
+  "descriptionIntro": "Mahindra 275 DI TU, a 29.1 kW (39 HP) tractor is most popular tractor suitable for both agri and haulage operations.The tractor has a 2048 CC Engine and has been made to ensure high productivity. It has Dry Clutch which has an option of Single and Dual Clutches. Mahindra 275 DI TU has 8 Forward + 2 Reverse Gear Box. It has a lifting capacity of 1200 KG which can easily elevate heavy implements. The transmission allows smooth shifting operations and enables longer life of the transmission. It is used for all crops such as Wheat, Sugarcane and Cotton.",
+  "specSections": [
+    {
+      "name": "ENGINE",
+      "fields": [
+        {
+          "key": "Engine RPM",
+          "value": "2100"
+        },
+        {
+          "key": "HP",
+          "value": "39"
+        },
+        {
+          "key": "Displacement CC",
+          "value": "2048"
+        },
+        {
+          "key": "Fuel Type",
+          "value": "Diesel"
+        },
+        {
+          "key": "No. Of Cylinder",
+          "value": "3"
+        },
+        {
+          "key": "Air Cleaner/Filter",
+          "value": "Pre-cleaner with 3 stage oil bath"
+        },
+        {
+          "key": "Cooling System",
+          "value": "Water Cooled"
+        }
+      ]
+    },
+    {
+      "name": "CAPACITY",
+      "fields": [
+        {
+          "key": "Fuel Tank Capacity",
+          "value": "47 Litters"
+        }
+      ]
+    },
+    {
+      "name": "TRANSMISSION",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Partial Constant Mesh Transmission"
+        },
+        {
+          "key": "Drive",
+          "value": "2WD"
+        },
+        {
+          "key": "No. Of Gears Forward",
+          "value": "8"
+        },
+        {
+          "key": "No. Of Gears Reverse",
+          "value": "2"
+        },
+        {
+          "key": "Brakes Type",
+          "value": "Oil Immersed Brakes"
+        },
+        {
+          "key": "Steering",
+          "value": "Power Steering"
+        },
+        {
+          "key": "Clutch Type",
+          "value": "Single Clutch Heavy Duty Diaphragm type"
+        },
+        {
+          "key": "Max. PTO Power",
+          "value": "34.6 HP"
+        },
+        {
+          "key": "Max Speed",
+          "value": "2.94-31.17 kmph"
+        },
+        {
+          "key": "Max Reverse Speed",
+          "value": "4.46 – 13.55 kmph"
+        }
+      ]
+    },
+    {
+      "name": "HYDRAULICS",
+      "fields": [
+        {
+          "key": "Lifting Capacity",
+          "value": "1200 KGs"
+        },
+        {
+          "key": "3 point Linkage",
+          "value": "External check with chain, CHT II"
+        }
+      ]
+    },
+    {
+      "name": "DIMENSIONS",
+      "fields": [
+        {
+          "key": "Weight",
+          "value": "1840 KGs"
+        },
+        {
+          "key": "Wheel Base",
+          "value": "1880 mm"
+        },
+        {
+          "key": "Overall Length",
+          "value": "3450 mm"
+        },
+        {
+          "key": "Front Tyre",
+          "value": "13.6 x 28"
+        },
+        {
+          "key": "Rear Tyre",
+          "value": "12.4 x 28"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/z8v11tpuk0uczqvv02tz"
+  ],
+  "specPdfKey": null
+}

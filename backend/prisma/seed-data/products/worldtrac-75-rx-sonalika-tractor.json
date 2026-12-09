@@ -1,0 +1,102 @@
+{
+  "title": "Worldtrac 75 RX 2W 4W Sonalika Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "WORLD TRAC Series"
+    }
+  ],
+  "descriptionIntro": "Sonalika Worldtrac 75 RX 2WD / 4WD is the evolution of refined technology. This Tractor has been specially designed for agricultural, forestry, industrial and municipal applications. Sonalika Worldtrac 75 RX 2WD / 4WD has 12 Forward + 12 Reverse Gear Box. Sonalika Worldtrac 75 RX 2WD / 4WD has options like Dry type with air cleaner with precleaner & clogging system, Oil Immersed Brakes.It has a lifting capacity of 2500 KG which can easily elevate heavy implements.",
+  "specSections": [
+    {
+      "name": "Engine",
+      "fields": [
+        {
+          "key": "Make",
+          "value": ""
+        },
+        {
+          "key": "HP Category",
+          "value": "75 HP Category"
+        }
+      ]
+    },
+    {
+      "name": "PTO HP",
+      "fields": [
+        {
+          "key": "No. of Cylinders",
+          "value": "4"
+        },
+        {
+          "key": "Rated rpm",
+          "value": "2200"
+        },
+        {
+          "key": "Aircleaner",
+          "value": "Dry Type with Pre Cleaner"
+        }
+      ]
+    },
+    {
+      "name": "Transmission",
+      "fields": [
+        {
+          "key": "Clutch",
+          "value": "Double Clutch"
+        },
+        {
+          "key": "Transmission type",
+          "value": "Synchromesh"
+        },
+        {
+          "key": "No. of Gears",
+          "value": "12F+12R"
+        },
+        {
+          "key": "PTO",
+          "value": "540 @ 1904 & 540E @ 1644"
+        }
+      ]
+    },
+    {
+      "name": "Hydraulics",
+      "fields": [
+        {
+          "key": "Lift Capacity",
+          "value": "2500 Kg"
+        },
+        {
+          "key": "Brakes",
+          "value": "OIB"
+        },
+        {
+          "key": "Steering",
+          "value": "Mechanical (Optnl: PS)"
+        },
+        {
+          "key": "Fuel tank Capacity",
+          "value": "55 Ltr"
+        },
+        {
+          "key": "Front tyres",
+          "value": "7.50×16"
+        },
+        {
+          "key": "Styling",
+          "value": "Wide mesh front grill with hadlamps inside the bonnet"
+        },
+        {
+          "key": "Rear tyres",
+          "value": "16.9×30"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/z3zmnjobitckdijih0rh"
+  ],
+  "specPdfKey": null
+}

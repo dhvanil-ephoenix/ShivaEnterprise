@@ -1,0 +1,63 @@
+{
+  "title": "Power Harrow AGRISTAR Implements",
+  "categoryPath": [
+    {
+      "title": "Implement"
+    },
+    {
+      "title": "AGRISTAR implements"
+    }
+  ],
+  "descriptionIntro": "Shiva Enterprise Exports various AGRISTAR Implements which includes Power Harrow, Mouldboard Plough, Potato Harvester, Disc Plough and AgriStar Powervator from India at Best Price.\n\nPower Harrow is Primary tillage equipment which can be used directly on barren land, making it feasible for cultivation, prior and after rains.",
+  "specSections": [
+    {
+      "name": "Specifications",
+      "fields": [
+        {
+          "key": "Model Number",
+          "value": "615PH"
+        },
+        {
+          "key": "Number Of Rotors",
+          "value": "6"
+        },
+        {
+          "key": "Tractor Power Required",
+          "value": "ABOVE 55 hp"
+        },
+        {
+          "key": "Working Width",
+          "value": "1500 mm"
+        },
+        {
+          "key": "Approximate Weight",
+          "value": "545 kg"
+        },
+        {
+          "key": "PTO",
+          "value": "540 (RPM)"
+        },
+        {
+          "key": "Speed",
+          "value": "205-380"
+        },
+        {
+          "key": "Gearbox Type",
+          "value": "MULTI-SPEED"
+        },
+        {
+          "key": "Number Of Blades",
+          "value": "12"
+        },
+        {
+          "key": "Size",
+          "value": "1620 X 1025 X 900 mm"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/tp9cblzw7mlexw5mlqrd"
+  ],
+  "specPdfKey": null
+}

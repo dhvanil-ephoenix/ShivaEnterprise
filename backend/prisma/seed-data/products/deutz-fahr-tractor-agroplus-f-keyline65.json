@@ -1,0 +1,360 @@
+{
+  "title": "AGROPLUS F Keyline 65",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "DEUTZ FAHR Tractor"
+    }
+  ],
+  "descriptionIntro": "DEUTZ-FAHR Agroplus 65F Keyline Mini Tractor featured with Driver seat and seating position extremely comfortable.Equipped with a powerful SDF engine, this Agroplus F 65 Keyline machine can provide 45.6kW or 61 horse power for the 4wd tractor. The Agroplus F 65 Keyline is categorised in the smallest machine segment in the 4wd tractors category.",
+  "specSections": [
+    {
+      "name": "ENGINE",
+      "fields": [
+        {
+          "key": "Manufacturer",
+          "value": "SDF"
+        },
+        {
+          "key": "Model",
+          "value": "1000.3"
+        },
+        {
+          "key": "Emissions",
+          "value": "Tier3"
+        },
+        {
+          "key": "Cylinders/Displacement",
+          "value": "3/3000 n°/cc"
+        },
+        {
+          "key": "Pump-injector",
+          "value": "Direct"
+        },
+        {
+          "key": "Turbo",
+          "value": "Standard"
+        },
+        {
+          "key": "Turbo intercooler",
+          "value": "NA"
+        },
+        {
+          "key": "Max. power (ECE R120)",
+          "value": "45.6/62 kW/HP"
+        },
+        {
+          "key": "Max. power engine speed",
+          "value": "2200 rpm"
+        },
+        {
+          "key": "Power at rated engine speed (ECE R120)",
+          "value": "45.6/62 kW/HP"
+        },
+        {
+          "key": "Rated speed",
+          "value": "2200 rpm"
+        },
+        {
+          "key": "Max. torque",
+          "value": "240 Nm"
+        },
+        {
+          "key": "Engine speed at maximum torque",
+          "value": "1600 rpm"
+        },
+        {
+          "key": "Torque rise",
+          "value": "21 %"
+        },
+        {
+          "key": "Mechanical engine control",
+          "value": "Standard"
+        },
+        {
+          "key": "Under-hood silencer with side exhaust",
+          "value": "Standard"
+        },
+        {
+          "key": "Exhaust gas after-treatment system",
+          "value": "iEGR"
+        },
+        {
+          "key": "Fuel tank capacity",
+          "value": "65"
+        }
+      ]
+    },
+    {
+      "name": "SHUTTLE",
+      "fields": [
+        {
+          "key": "Synchronised mechanical reverse shuttle",
+          "value": "Standard"
+        },
+        {
+          "key": "Mechanical clutch",
+          "value": "Standard"
+        }
+      ]
+    },
+    {
+      "name": "MECHANICAL GEARBOX",
+      "fields": [
+        {
+          "key": "Number of speeds",
+          "value": "8+8 n°"
+        },
+        {
+          "key": "Number of gears",
+          "value": "4  n°"
+        },
+        {
+          "key": "Number of ranges",
+          "value": "2  n°"
+        },
+        {
+          "key": "Synchronised ratios",
+          "value": "Standard"
+        },
+        {
+          "key": "Number of speeds",
+          "value": "10 + 10 n°"
+        },
+        {
+          "key": "Number of gears",
+          "value": "5  n°"
+        },
+        {
+          "key": "Number of ranges",
+          "value": "2  n°"
+        },
+        {
+          "key": "Synchronised ratios",
+          "value": "Standard"
+        },
+        {
+          "key": "Number of speeds with supercreeper gear",
+          "value": "15+ 15 n°"
+        },
+        {
+          "key": "Number of gears",
+          "value": "5 n°"
+        },
+        {
+          "key": "Number of ranges",
+          "value": "3 n°"
+        },
+        {
+          "key": "Supercreeper gear",
+          "value": "Standard"
+        },
+        {
+          "key": "Minimum speed/minimum speed with supercreeper gear",
+          "value": "1790/280 m/hr"
+        }
+      ]
+    },
+    {
+      "name": "REAR PTO",
+      "fields": [
+        {
+          "key": "Dry clutch",
+          "value": "Standard"
+        },
+        {
+          "key": "Mechanical engagement",
+          "value": "Standard"
+        },
+        {
+          "key": "PTO 540",
+          "value": "Standard"
+        },
+        {
+          "key": "PTO 540/540ECO",
+          "value": "Optional"
+        },
+        {
+          "key": "Ground speed PTO",
+          "value": "Optional"
+        },
+        {
+          "key": "FRONT AND REAR AXLE",
+          "value": ""
+        },
+        {
+          "key": "Front axle, 4WD",
+          "value": "Standard"
+        },
+        {
+          "key": "100% lockable front/rear differentials",
+          "value": "Standard"
+        }
+      ]
+    },
+    {
+      "name": "BRAKES",
+      "fields": [
+        {
+          "key": "Hydrostatic control",
+          "value": "Standard"
+        },
+        {
+          "key": "Mechanical parking brake",
+          "value": "Standard"
+        },
+        {
+          "key": "Trailer hydraulic braking valve",
+          "value": "Optional"
+        }
+      ]
+    },
+    {
+      "name": "STEERING",
+      "fields": [
+        {
+          "key": "Hydrostatic steering with independent pump",
+          "value": "Standard"
+        },
+        {
+          "key": "Pump output",
+          "value": "18 L/min"
+        }
+      ]
+    },
+    {
+      "name": "HITCH",
+      "fields": [
+        {
+          "key": "Mechanical rear hitch control",
+          "value": "Standard"
+        },
+        {
+          "key": "Rear lift capacity (STANDARD version)",
+          "value": "3050 kg"
+        },
+        {
+          "key": "Rear lift capacity (COMPACT version)",
+          "value": "2700 kg"
+        }
+      ]
+    },
+    {
+      "name": "HYDRAULIC SYSTEM",
+      "fields": [
+        {
+          "key": "Open-centre hydraulic circuits",
+          "value": "Standard"
+        },
+        {
+          "key": "Pump output",
+          "value": "42 L/min"
+        },
+        {
+          "key": "Mechanical engagement",
+          "value": "Standard"
+        },
+        {
+          "key": "Auxiliary rear hydraulic distributors (std)",
+          "value": "4 n° of ways"
+        },
+        {
+          "key": "Auxiliary rear hydraulic distributors (opt)",
+          "value": "6 n° of ways"
+        }
+      ]
+    },
+    {
+      "name": "PLATFORM",
+      "fields": [
+        {
+          "key": "Folding roll over protection frame (ROPS)",
+          "value": "Standard"
+        }
+      ]
+    },
+    {
+      "name": "DIMENSIONS AND WEIGHTS",
+      "fields": [
+        {
+          "key": "Standard front tyres",
+          "value": "280/70 R16″"
+        },
+        {
+          "key": "Standard rear tyres",
+          "value": "360/70 R24″"
+        },
+        {
+          "key": "Maximum front track (A)",
+          "value": "1462 MM"
+        },
+        {
+          "key": "Maximum rear track",
+          "value": "1466 MM"
+        },
+        {
+          "key": "Width between mudguards",
+          "value": "600 MM"
+        },
+        {
+          "key": "Width at mudguards (without extensions)",
+          "value": "1120 MM"
+        },
+        {
+          "key": "Total rear width",
+          "value": "1466 MM"
+        },
+        {
+          "key": "Total front width",
+          "value": "1462 MM"
+        },
+        {
+          "key": "Wheelbase (C)",
+          "value": "1996 MM"
+        },
+        {
+          "key": "Length (with rear linkage) (D)",
+          "value": "3442 MM"
+        },
+        {
+          "key": "Front track (min./max.)",
+          "value": "1166/1422 MM"
+        },
+        {
+          "key": "Rear track (min./max.)",
+          "value": "1091/1491 MM"
+        },
+        {
+          "key": "Max height at ROPS (B)",
+          "value": "2319 MM"
+        },
+        {
+          "key": "Height at steering wheel",
+          "value": "1430 MM"
+        },
+        {
+          "key": "Height at mudguards",
+          "value": "1211 MM"
+        },
+        {
+          "key": "Height at instrument cluster",
+          "value": "1387 MM"
+        },
+        {
+          "key": "Weight",
+          "value": "2450 kg"
+        },
+        {
+          "key": "Maximum load capacity",
+          "value": "4200  kg"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/tdo2yrmghbu1rkfhkp2i"
+  ],
+  "specPdfKey": null
+}

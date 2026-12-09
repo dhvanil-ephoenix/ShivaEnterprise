@@ -1,0 +1,176 @@
+{
+  "title": "PREET 3549 Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "PREET Tractor"
+    }
+  ],
+  "descriptionIntro": "Preet Tractors 3549 4WD is equipped with a 3-cylinder powerful engine that generates 35 HP. Preet Tractors 3549 4WD comes with 8 Forward Gears and 2 Reverse Gears which gives variable speed options. Preet Tractors 3549 4WD is easy to operate and can be used in more than 30 Farming applications including haulage. This tractor is durable and commonly used in crops like wheat, rice and sugarcane. It has Combi Constant and sliding mesh Transmission, Dry / Oil immersed Brakes, and Power Steering.This tractor’s lift capacity is of 1800 kg which is suitable for a variety of implements such as a cultivator, rotavator, plough, planter and others.",
+  "specSections": [
+    {
+      "name": "ENGINE",
+      "fields": [
+        {
+          "key": "HP Category",
+          "value": "35 HP"
+        },
+        {
+          "key": "Engine Capacity",
+          "value": "2781 cc"
+        },
+        {
+          "key": "Engine Rated RPM",
+          "value": "2100 RPM"
+        },
+        {
+          "key": "No of Cylinder",
+          "value": "3"
+        },
+        {
+          "key": "Air Filter",
+          "value": "Dry type"
+        },
+        {
+          "key": "Cooling System",
+          "value": "Water Cooled"
+        }
+      ]
+    },
+    {
+      "name": "TRANSMISSION",
+      "fields": [
+        {
+          "key": "Clutch type",
+          "value": "Single Friction Plate"
+        },
+        {
+          "key": "Transmission type",
+          "value": "Combination of constant and sliding mesh"
+        },
+        {
+          "key": "Speed min-max",
+          "value": "2.13 – 27.05 kmph"
+        },
+        {
+          "key": "Reverse speed min – max",
+          "value": "2.98 – 11.76 kmph"
+        },
+        {
+          "key": "Forward Gears",
+          "value": "8"
+        },
+        {
+          "key": "Reverse Gears",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "name": "BRAKES",
+      "fields": [
+        {
+          "key": "Brake Type",
+          "value": "Dry / Oil Immersed"
+        },
+        {
+          "key": "Turning radius with brake",
+          "value": "NA"
+        }
+      ]
+    },
+    {
+      "name": "STEERING",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Power Steering"
+        },
+        {
+          "key": "Steering Adjustment",
+          "value": "NO"
+        }
+      ]
+    },
+    {
+      "name": "POWER TAKE OFF",
+      "fields": [
+        {
+          "key": "PTO type",
+          "value": "6 Spline"
+        },
+        {
+          "key": "PTO RPM",
+          "value": "540"
+        },
+        {
+          "key": "PTO POWER",
+          "value": "30 HP"
+        }
+      ]
+    },
+    {
+      "name": "FUEL TANK",
+      "fields": [
+        {
+          "key": "Capacity",
+          "value": "67 litres"
+        }
+      ]
+    },
+    {
+      "name": "DIMENSION AND WEIGHT",
+      "fields": [
+        {
+          "key": "Weight",
+          "value": "2,050 kg"
+        },
+        {
+          "key": "Wheelbase",
+          "value": "2,090 mm"
+        },
+        {
+          "key": "Overall Length",
+          "value": "3,700 mm"
+        }
+      ]
+    },
+    {
+      "name": "HYDRAULICS",
+      "fields": [
+        {
+          "key": "Lift capacity in kg",
+          "value": "1800 kg"
+        }
+      ]
+    },
+    {
+      "name": "TYRE SIZE",
+      "fields": [
+        {
+          "key": "Front",
+          "value": "8 X 18"
+        },
+        {
+          "key": "Rear",
+          "value": "13.6 X 28"
+        }
+      ]
+    },
+    {
+      "name": "ADDITIONAL FEATURES",
+      "fields": [
+        {
+          "key": "Drive type",
+          "value": "4WD"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/wegvhfgrcehh5turrz3u"
+  ],
+  "specPdfKey": null
+}

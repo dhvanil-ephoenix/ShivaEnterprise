@@ -1,0 +1,75 @@
+{
+  "title": "MAHINDRA 555 Power Plus Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "MAHINDRA Tractor"
+    }
+  ],
+  "descriptionIntro": "Mahindra 555 DI Power Plus tractor is one of the specific tractors made for large operations like Cultivating, Rotavation, Haulage and much more.Mahindra 555 DI Power Plus has an advanced engine which produces 57 HP at rated RPM of 2100. Mahindra 555 DI Power Plus has a Full constant mesh gearbox allows easy and smooth gear shifting operation with longer life for the gear box and less operator fatigue. The Mahindra 555 DI Power Plus features adjustable deluxe seat and high visibility control panel for operator convenience. It has 8 forward and 2 reverse gearbox system. Mahindra 555 DI Power Plus tractor’s lifting capacity is 1650kg which provides better stability as its front tyre loading capacity is 918kg that is suitable for heavy haulage conditions.",
+  "specSections": [
+    {
+      "name": "Specifications",
+      "fields": [
+        {
+          "key": "No of Cylinder",
+          "value": "4"
+        },
+        {
+          "key": "Capacity, CC",
+          "value": "3532"
+        },
+        {
+          "key": "Engine Rated RPM",
+          "value": "2100"
+        },
+        {
+          "key": "Transmission Type",
+          "value": "Full constant mesh"
+        },
+        {
+          "key": "No of Gears",
+          "value": "8 + 2"
+        },
+        {
+          "key": "Brake Type",
+          "value": "Oil Immersed Multi Disc Brakes"
+        },
+        {
+          "key": "Main Clutch Type",
+          "value": "Reverse CRPTO with 540 PTO rpm"
+        },
+        {
+          "key": "Dual clutch",
+          "value": "280mm"
+        },
+        {
+          "key": "Lift Capacity at Hitch, KG",
+          "value": "1650"
+        },
+        {
+          "key": "Steering Type",
+          "value": "Double acting Power steering"
+        },
+        {
+          "key": "Fuel Tank Capacity, LIT",
+          "value": "69"
+        },
+        {
+          "key": "Wheel Base, MM",
+          "value": "2120"
+        },
+        {
+          "key": "Tyre Size, Front / Rear",
+          "value": "7.5 x 16, 14.9 x 28"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/vspa8ejiodoqcxga7p7e"
+  ],
+  "specPdfKey": null
+}

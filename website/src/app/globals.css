@@ -1,0 +1,480 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+.machinery-photo {
+  filter: url('/images/photo-detail.svg#detail');
+}
+
+/* Match the pale hero accent throughout shared controls and page sections. */
+:root {
+  --card-title-gap: 8px;
+  /* Typography reference: Contact page (Outfit headings, Plus Jakarta Sans copy). */
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+  --shiva-ink: #171b15;
+  --shiva-ink-soft: var(--shiva-control-text);
+  --shiva-gold: #d5ae58;
+  --shiva-gold-hover: #e2c47c;
+  --shiva-gold-deep: #806521;
+  --shiva-gold-border: #e5d5ad;
+  --shiva-title-accent: #f5cf73;
+  --shiva-olive: #777968;
+  --shiva-olive-dark: #626454;
+  --shiva-olive-light: #eeefe9;
+  --shiva-olive-border: #d8dacd;
+  --shiva-paper: #fafaf7;
+  --shiva-ivory: #f5f1e8;
+  --selection-background: color-mix(in srgb, var(--shiva-gold) 34%, var(--shiva-paper));
+  --selection-foreground: var(--shiva-ink);
+  --shiva-line: #e4ddca;
+  --radius-control: 12px;
+  --radius-tile: 16px;
+  --radius-card: 20px;
+  --radius-panel: 24px;
+  --radius-pill: 9999px;
+  --type-display-size: clamp(34px, 5vw, 64px);
+  --type-display-weight: 600;
+  --type-display-line-height: 1.08;
+  --type-display-letter-spacing: -.04em;
+  --type-section-size: clamp(28px, 3.5vw, 48px);
+  --type-section-weight: 600;
+  --type-section-line-height: 1.12;
+  --type-section-letter-spacing: -.035em;
+  --type-subheading-size: clamp(18px, 2vw, 24px);
+  --type-subheading-weight: 700;
+  --type-subheading-line-height: 1.2;
+  --type-subheading-letter-spacing: -.02em;
+  --type-nested-title-size: clamp(16px, 1.5vw, 18px);
+  --type-nested-title-weight: 600;
+  --type-nested-title-line-height: 1.25;
+  --type-nested-title-letter-spacing: -.01em;
+  --type-lead-size: 15px;
+  --type-lead-weight: 400;
+  --type-lead-line-height: 1.7;
+  --type-description-size: 14px;
+  --type-description-weight: 400;
+  --type-description-line-height: 1.75;
+  --type-compact-description-size: 13px;
+  --type-compact-description-weight: 400;
+  --type-compact-description-line-height: 1.55;
+  --type-helper-size: 12px;
+  --type-helper-weight: 400;
+  --type-helper-line-height: 1.5;
+  --type-eyebrow-size: 10px;
+  --type-eyebrow-weight: 600;
+  --type-eyebrow-line-height: 1.7;
+  --type-eyebrow-letter-spacing: .13em;
+  --type-label-size: 12px;
+  --type-label-weight: 600;
+  --type-label-line-height: 1.6;
+  --type-navigation-size: 14px;
+  --type-navigation-compact-size: 13px;
+  --type-stat-value-display-size: clamp(1.625rem, 3vw, 3rem);
+  --type-stat-label-display-size: clamp(0.75rem, 0.95vw, 0.875rem);
+  --type-stat-value-compact-size: clamp(1.15rem, 2vw, 1.65rem);
+  --type-stat-label-compact-size: clamp(0.64rem, 0.9vw, 0.8rem);
+  --type-stat-value-compact-mobile-size: 1.05rem;
+  --type-stat-value-compact-narrow-size: 0.95rem;
+  --type-stat-label-compact-narrow-size: 0.58rem;
+  --size-stat-icon-container: 2.45rem;
+  --size-stat-icon-glyph: 1.125rem;
+  --size-stat-icon-container-mobile: 1.8rem;
+  --size-stat-icon-glyph-mobile: 0.95rem;
+  --size-stat-icon-container-narrow: 1.55rem;
+  --size-stat-icon-glyph-narrow: 0.85rem;
+  --type-button-size: 14px;
+  --type-button-compact-size: 13px;
+  --type-button-weight: 600;
+  --type-caption-size: 11px;
+  --type-caption-weight: 400;
+  --type-caption-line-height: 1.45;
+  --space-section-regular: clamp(48px, 5vw, 80px);
+  --space-section-compact: clamp(32px, 4vw, 64px);
+  --space-card-padding: 32px;
+  --space-card-padding-compact: 24px;
+  --title-accent: var(--shiva-title-accent);
+  --title-accent-on-dark: var(--shiva-title-accent);
+  --theme-accent-color: var(--shiva-olive);
+  --theme-accent-gradient: linear-gradient(135deg, var(--shiva-olive), var(--shiva-olive-dark));
+  --theme-purple-accent: var(--shiva-olive);
+  --theme-purple-gradient: var(--theme-accent-gradient);
+  --theme-primary-yellow: #FAFAF7;
+  --theme-btn-accent: #FAFAF7;
+  --site-header-height: 76px;
+  --site-inner-header-height: 84px;
+  --floating-whatsapp-size: 54px;
+  --floating-whatsapp-gap: clamp(14px, 2vw, 28px);
+  --mobile-product-action-height: 84px;
+  --site-container-max: 1400px;
+  --site-container-wide-max: var(--site-container-max);
+  --site-copy-max: 65ch;
+  --site-page-gutter: clamp(16px, 3.5vw, 56px);
+  --site-gutter-desktop: var(--site-page-gutter);
+  --site-content-inset: var(--site-page-gutter);
+  --section-padding-top: var(--space-section-regular);
+  --section-padding-bottom: var(--space-section-regular);
+  --page-hero-padding-top: var(--space-section-compact);
+  --page-hero-padding-bottom: var(--space-section-compact);
+  --page-hero-intro-padding: clamp(16px, 2.5vw, 36px);
+  --page-hero-column-gap: clamp(24px, 5vw, 72px);
+  --shiva-ink-deep: #111610;
+  --shiva-text-muted: #696e62;
+  --shiva-text-secondary: #4f554d;
+  --shiva-text-light: #8a8c82;
+  --shiva-watermark: #e4e1d8;
+  --shiva-skeleton: #deded3;
+  --shiva-control-focus: #b28a38;
+  --shiva-control-text: #494337;
+  --shiva-control-border: #b9aa8a;
+  --shiva-label-muted: #817965;
+  --shiva-white: #ffffff;
+  --shiva-black: #000000;
+}
+
+@media (forced-colors: none) {
+  html {
+    scrollbar-width: thin;
+    scrollbar-color: var(--shiva-gold-deep) var(--shiva-ivory);
+  }
+
+  @supports not (scrollbar-color: red blue) {
+    html::-webkit-scrollbar { width: 10px; height: 10px; }
+    html::-webkit-scrollbar-track { background: var(--shiva-ivory); }
+    html::-webkit-scrollbar-thumb {
+      background: var(--shiva-gold-deep);
+      border: 2px solid var(--shiva-ivory);
+      border-radius: var(--radius-pill);
+    }
+  }
+}
+
+::selection {
+  background: var(--selection-background);
+  color: var(--selection-foreground);
+}
+
+::-moz-selection {
+  background: var(--selection-background);
+  color: var(--selection-foreground);
+}
+
+/* Shared content rails: full-bleed section backgrounds stay full width while
+   their inner content lines up across pages and screen sizes. */
+.site-container,
+.site-container-narrow,
+.site-container-compact,
+.site-container-wide,
+.site-container-prose,
+.site-container-fluid {
+  width: calc(100% - var(--site-page-gutter) - var(--site-page-gutter));
+  margin-inline: auto;
+  min-inline-size: 0;
+}
+.site-container { max-width: var(--site-container-max); }
+.site-container-narrow { max-width: 1120px; }
+.site-container-compact { max-width: 48rem; }
+.site-container-wide { max-width: var(--site-container-wide-max); }
+.site-container-prose { max-width: var(--site-copy-max); }
+.site-container-fluid { max-width: none; }
+.site-prose { max-width: var(--site-copy-max); }
+
+/* Shared vertical rhythm for regular and compact sections. Full-screen
+   sections keep their own viewport height and use these values for padding. */
+.section-space-normal,
+.section-standard-padding {
+  padding-block: var(--space-section-regular);
+}
+.section-space-compact,
+.section-compact-padding,
+.page-hero-standard-padding {
+  padding-block: var(--space-section-compact);
+}
+
+.page-hero-title {
+  display: grid;
+  grid-template-rows: minmax(2.5rem, auto) auto;
+  align-items: end;
+  row-gap: 10px;
+  min-inline-size: 0;
+  text-align: start;
+}
+
+.page-hero-title > h1 {
+  grid-row: 2;
+  margin: 0;
+  min-inline-size: 0;
+  color: var(--shiva-ink);
+  font-family: var(--font-heading);
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+
+.page-hero-title > .shiva-eyebrow {
+  color: var(--shiva-text-secondary);
+}
+
+.page-hero-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: var(--page-hero-column-gap);
+  padding-block: var(--page-hero-intro-padding) var(--space-section-compact);
+}
+
+.page-hero-lead {
+  margin-block-start: 14px !important;
+  color: var(--shiva-text-secondary) !important;
+}
+
+@media (max-width: 720px) {
+  .page-hero-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Shared padding for cards with full content insets. */
+.site-card-padding { padding: var(--space-card-padding); }
+.site-card-padding-compact { padding: var(--space-card-padding-compact); }
+.site-card-content-padding { padding: 0 var(--space-card-padding) var(--space-card-padding); }
+
+/* Description roles keep prose consistent while preserving local text colors. */
+.type-lead {
+  line-height: var(--type-lead-line-height) !important;
+  max-width: var(--site-copy-max);
+}
+.type-description {
+  line-height: var(--type-description-line-height) !important;
+  max-width: var(--site-copy-max);
+}
+.type-compact-description {
+  line-height: var(--type-compact-description-line-height) !important;
+}
+.type-helper {
+  font-size: var(--type-helper-size) !important;
+  font-weight: var(--type-helper-weight) !important;
+  line-height: var(--type-helper-line-height) !important;
+}
+.type-lead,
+.type-description,
+.type-compact-description,
+.description-copy {
+  font-family: var(--font-body) !important;
+  font-size: 15px !important;
+  font-weight: 400 !important;
+}
+.type-caption {
+  font-size: var(--type-caption-size) !important;
+  font-weight: var(--type-caption-weight) !important;
+  line-height: var(--type-caption-line-height) !important;
+}
+.type-label {
+  font-size: var(--type-label-size) !important;
+  font-weight: var(--type-label-weight) !important;
+  line-height: var(--type-label-line-height) !important;
+}
+.type-eyebrow,
+.shiva-eyebrow {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  font-family: var(--font-body) !important;
+  font-size: var(--type-eyebrow-size) !important;
+  font-weight: var(--type-eyebrow-weight) !important;
+  line-height: var(--type-eyebrow-line-height) !important;
+  letter-spacing: var(--type-eyebrow-letter-spacing) !important;
+  text-transform: uppercase !important;
+  vertical-align: top;
+}
+.type-eyebrow::before,
+.shiva-eyebrow::before {
+  content: '';
+  display: block;
+  flex: 0 0 38px;
+  width: 38px;
+  height: 8px;
+  background:
+    linear-gradient(var(--shiva-gold), var(--shiva-gold)) left center / 24px 1px no-repeat,
+    radial-gradient(circle at center, var(--shiva-gold) 0 3px, transparent 3.5px) right center / 8px 8px no-repeat;
+}
+.section-eyebrow-block {
+  margin-bottom: 0.75rem;
+}
+:lang(gu) .type-eyebrow,
+:lang(gu) .shiva-eyebrow {
+  letter-spacing: normal !important;
+}
+.type-navigation {
+  font-size: var(--type-navigation-size) !important;
+  line-height: 1.4 !important;
+}
+.type-navigation-compact {
+  font-size: var(--type-navigation-compact-size) !important;
+  line-height: 1.4 !important;
+}
+
+html,
+body {
+  width: 100%;
+  min-width: 0;
+}
+
+body {
+  overflow-x: clip;
+  font-family: var(--font-body);
+}
+
+:where(h1, h2, h3, h4, h5, h6):not(section[aria-labelledby='contact-title'] *) {
+  font-family: var(--font-heading);
+}
+
+/* Keep semantic heading size and weight consistent across every route. */
+h1 {
+  font-size: var(--type-display-size) !important;
+  font-weight: var(--type-display-weight) !important;
+  line-height: var(--type-display-line-height) !important;
+  letter-spacing: var(--type-display-letter-spacing) !important;
+}
+h2 {
+  font-size: var(--type-section-size) !important;
+  font-weight: var(--type-section-weight) !important;
+  line-height: var(--type-section-line-height) !important;
+  letter-spacing: var(--type-section-letter-spacing) !important;
+}
+h3 {
+  font-size: var(--type-subheading-size) !important;
+  font-weight: var(--type-subheading-weight) !important;
+  line-height: var(--type-subheading-line-height) !important;
+  letter-spacing: var(--type-subheading-letter-spacing) !important;
+}
+h4 {
+  font-size: var(--type-nested-title-size) !important;
+  font-weight: var(--type-nested-title-weight) !important;
+  line-height: var(--type-nested-title-line-height) !important;
+  letter-spacing: var(--type-nested-title-letter-spacing) !important;
+}
+
+/* Gujarati glyphs need open line spacing and no English-style tight tracking. */
+:lang(gu) :where(h1, h2, h3, h4, h5, h6) {
+  letter-spacing: normal !important;
+}
+:lang(gu) h1 { line-height: 1.2 !important; }
+:lang(gu) h2 { line-height: 1.22 !important; }
+:lang(gu) h3 { line-height: 1.28 !important; }
+:lang(gu) :where(h4, h5, h6) { line-height: 1.35 !important; }
+
+/* One shared Shiva-gold accent for highlighted page and section titles. */
+.title-accent {
+  color: var(--title-accent) !important;
+  background: none !important;
+  -webkit-text-fill-color: var(--title-accent) !important;
+}
+.title-accent-on-dark {
+  color: var(--title-accent-on-dark) !important;
+  background: none !important;
+  -webkit-text-fill-color: var(--title-accent-on-dark) !important;
+}
+body:not(:has(section[aria-labelledby='contact-title'])) :where(button, input, textarea, select) {
+  font-family: inherit;
+}
+
+:where(button, [role='button']) {
+  font-size: var(--type-button-size);
+}
+:where(button, [role='button'])[data-button-size='compact'] {
+  font-size: var(--type-button-compact-size);
+}
+html body button:is([aria-selected], [aria-pressed]) {
+  font-size: var(--type-button-compact-size);
+}
+
+.shiva-button {
+  font-size: var(--type-button-size);
+}
+.shiva-button[data-button-size='compact'] {
+  font-size: var(--type-button-compact-size);
+}
+
+main {
+  min-width: 0;
+}
+
+.site-shell {
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+main[data-positioning-section],
+main[data-positioning-section] + footer {
+  visibility: hidden;
+}
+
+img,
+video,
+canvas {
+  max-inline-size: 100%;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --site-header-height: 64px;
+    --site-inner-header-height: 64px;
+    --site-page-gutter: 16px;
+    --space-card-padding: 20px;
+    --space-card-padding-compact: 16px;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1023px) {
+  :root {
+    --space-card-padding: 24px;
+    --space-card-padding-compact: 20px;
+  }
+}
+
+@theme {
+  --radius-sm: var(--radius-control);
+  --radius-md: var(--radius-control);
+  --radius-lg: var(--radius-tile);
+  --radius-xl: var(--radius-card);
+  --radius-2xl: var(--radius-panel);
+  --radius-3xl: var(--radius-panel);
+  --color-amber-50: var(--shiva-paper);
+  --color-amber-100: #F5F5EF;
+  --color-amber-200: #E6E6DD;
+  --color-amber-300: #DADAD0;
+  --color-amber-400: #F0F0EB;
+  --color-amber-500: var(--shiva-paper);
+  --color-amber-600: #52524B;
+  --color-amber-700: #44443F;
+  --color-amber-800: #33332F;
+  --color-amber-900: #252522;
+  --color-amber-950: #171715;
+  --color-yellow-50: var(--shiva-paper);
+  --color-yellow-100: #F5F5EF;
+  --color-yellow-200: #E6E6DD;
+  --color-yellow-300: #DADAD0;
+  --color-yellow-400: #F0F0EB;
+  --color-yellow-500: var(--shiva-paper);
+  --color-yellow-600: #52524B;
+  --color-yellow-700: #44443F;
+  --color-yellow-800: #33332F;
+  --color-yellow-900: #252522;
+  --color-yellow-950: #171715;
+}
+
+/* Keep action glyphs proportional while preserving their accessible hit areas. */
+:where(a, button) svg.tabler-icon { max-width: 24px; max-height: 24px; flex-shrink: 0; }
+
+/* Point diagonal action arrows to the right when their link or button is active. */
+:is(a, button, [role='button']) .tabler-icon-arrow-up-right {
+  transform-origin: center;
+  transition: transform 220ms ease;
+}
+:is(a, button, [role='button']):is(:hover, :focus-visible) .tabler-icon-arrow-up-right {
+  transform: rotate(45deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :is(a, button, [role='button']) .tabler-icon-arrow-up-right {
+    transition-duration: 0.01ms;
+  }
+}

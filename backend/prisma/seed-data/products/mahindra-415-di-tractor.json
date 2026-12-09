@@ -1,0 +1,168 @@
+{
+  "title": "MAHINDRA 415 DI Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "MAHINDRA Tractor"
+    }
+  ],
+  "descriptionIntro": "Mahindra 415 is a true 29.8 kW (40 HP) tractor that has all the features which makes it the perfect farming boss. This tractor’s smooth PCM transmission system, low fuel consumption, optimum gear speeds, oil-immersed brakes (OIB) and 1500 kg lift capacity all come together to offer the best farming tractor. 18 % back-up torque is very useful to avoid partial load condition in any operation. Mahindra 415 DI tractor designed for this application is Seed drill, Potato planter, Gyrovator, Cultivator and Scrapper.",
+  "specSections": [
+    {
+      "name": "Engine",
+      "fields": [
+        {
+          "key": "Engine Type",
+          "value": "NA"
+        },
+        {
+          "key": "Displacement",
+          "value": "2730.00 CC"
+        },
+        {
+          "key": "Maximum Power",
+          "value": "1900"
+        },
+        {
+          "key": "HP range",
+          "value": "36"
+        },
+        {
+          "key": "No Of Cylinders",
+          "value": "4"
+        }
+      ]
+    },
+    {
+      "name": "FuelTank",
+      "fields": [
+        {
+          "key": "FuelTank Capacity",
+          "value": "49 litre"
+        }
+      ]
+    },
+    {
+      "name": "Dimension",
+      "fields": [
+        {
+          "key": "Length",
+          "value": "NA"
+        },
+        {
+          "key": "Width",
+          "value": "NA"
+        },
+        {
+          "key": "Height",
+          "value": "NA"
+        },
+        {
+          "key": "Wheelbase",
+          "value": "1910 mm"
+        },
+        {
+          "key": "Ground Clearence",
+          "value": "NA mm"
+        }
+      ]
+    },
+    {
+      "name": "Tyres",
+      "fields": [
+        {
+          "key": "Tyres Front",
+          "value": "13.6×28"
+        },
+        {
+          "key": "Tyres Rear",
+          "value": "NA"
+        }
+      ]
+    },
+    {
+      "name": "Brakes",
+      "fields": [
+        {
+          "key": "Brakes",
+          "value": "OIB"
+        }
+      ]
+    },
+    {
+      "name": "Others",
+      "fields": [
+        {
+          "key": "Clutch Type",
+          "value": "Dual"
+        },
+        {
+          "key": "ClutchSize",
+          "value": "NA"
+        },
+        {
+          "key": "Filter Type",
+          "value": "NA"
+        },
+        {
+          "key": "Air Cleaner Type",
+          "value": "Wet type"
+        },
+        {
+          "key": "Maximum Road Speed",
+          "value": "0"
+        },
+        {
+          "key": "No Of Gears",
+          "value": "NA"
+        },
+        {
+          "key": "Steering Type",
+          "value": "Power steering"
+        },
+        {
+          "key": "Transmission Type",
+          "value": "Partial Constant Mesh (PCM)"
+        },
+        {
+          "key": "Pto Type",
+          "value": "36"
+        },
+        {
+          "key": "Pto Speed",
+          "value": "NA"
+        },
+        {
+          "key": "Turning Radius",
+          "value": "0"
+        },
+        {
+          "key": "Hydraulic Lift Capacity",
+          "value": "1500"
+        },
+        {
+          "key": "Total Weight",
+          "value": "1785"
+        },
+        {
+          "key": "Speed Forward",
+          "value": "7.1"
+        },
+        {
+          "key": "Speed Reverse",
+          "value": "8.4"
+        },
+        {
+          "key": "Battery",
+          "value": "NA"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/oap0gioqjfjfcjxtl7gx"
+  ],
+  "specPdfKey": null
+}

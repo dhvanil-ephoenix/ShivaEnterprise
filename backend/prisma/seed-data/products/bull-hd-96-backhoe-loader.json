@@ -1,0 +1,206 @@
+{
+  "title": "BULL HD 96 Backhoe Loader",
+  "categoryPath": [
+    {
+      "title": "Backhoe Loader"
+    },
+    {
+      "title": "Bull"
+    }
+  ],
+  "descriptionIntro": "Bull HD 96 4 WD Has A Gross Power Of The 71.6Kw Engine And Carraro Transmission & Highest Efficiency. Bull HD 96 advanced backhoe loaders can work in 39 different Construction site’s applications with quickly interchangeable bucket options. It has 15 % more higher bucket breakout force, 4 % more backhoe bucket capacity which increase the productivity and efficiency in construction applications.",
+  "specSections": [
+    {
+      "name": "Dimensions",
+      "fields": []
+    },
+    {
+      "name": "Loader Performance",
+      "fields": [
+        {
+          "key": "Standard GP Bucket Capacity",
+          "value": "1.1 cu.m"
+        },
+        {
+          "key": "Dump Height",
+          "value": "2.96 m"
+        },
+        {
+          "key": "Load Over Height",
+          "value": "3.39 m"
+        },
+        {
+          "key": "Pin Height",
+          "value": "3.61 m"
+        },
+        {
+          "key": "Pin Forward Reach",
+          "value": "0.42 m"
+        },
+        {
+          "key": "Reach at Ground",
+          "value": "1.47 m"
+        },
+        {
+          "key": "Reach at full height",
+          "value": "1.28 m"
+        },
+        {
+          "key": "Reach at full Height bkt Dumped",
+          "value": "0.89 m"
+        },
+        {
+          "key": "Below ground level DIG Depth",
+          "value": "0.1 m"
+        },
+        {
+          "key": "Roll back at Ground",
+          "value": "490 degree"
+        },
+        {
+          "key": "Dump Angle",
+          "value": "450 degree"
+        },
+        {
+          "key": "Bucket Break-out Force",
+          "value": "8183 kgf"
+        },
+        {
+          "key": "Loader Arm Break-out Force",
+          "value": "5251 kgf"
+        },
+        {
+          "key": "Pay Load",
+          "value": "1800 kgf"
+        }
+      ]
+    },
+    {
+      "name": "Engine",
+      "fields": [
+        {
+          "key": "Engine",
+          "value": "Kirloskar 4R 1040, TA2 EURO III A, Diesel Engine."
+        },
+        {
+          "key": "No of cylinder:",
+          "value": "4"
+        },
+        {
+          "key": "Gross Power:",
+          "value": "71.6 Kw (96HP) @ 2200 Rpm."
+        },
+        {
+          "key": "Torque",
+          "value": "377 Nm@1400RPM."
+        }
+      ]
+    },
+    {
+      "name": "Tyres",
+      "fields": [
+        {
+          "key": "Front",
+          "value": "2WD: 9.00X16 – I6PR, 4WD: 12.5/80X18 -12PR"
+        },
+        {
+          "key": "Rear",
+          "value": "2WD&4WD :16.9X28 -12PR(STD INDUSTRIAL TYRE) : 14.00X25-20PR(HEAVY DUTY TYRE)"
+        }
+      ]
+    },
+    {
+      "name": "Turning Circle",
+      "fields": [
+        {
+          "key": "Inner wheels bracked",
+          "value": "Inner wheels not bracked"
+        },
+        {
+          "key": "A* Outside loader bucket 8.8 m",
+          "value": "A* Outside loader bucket 11.6 m"
+        },
+        {
+          "key": "B Outside Wheels 6.3 m",
+          "value": "B Outside Wheels 8.9 m"
+        }
+      ]
+    },
+    {
+      "name": "Speed",
+      "fields": [
+        {
+          "key": "Forward Km/hr",
+          "value": "Max: 40 Km/Hr"
+        },
+        {
+          "key": "Reverse Km/hr",
+          "value": "Max: 40 Km/Hr"
+        }
+      ]
+    },
+    {
+      "name": "Hydraulics",
+      "fields": [
+        {
+          "key": "SMART technology hydraulics",
+          "value": "3335 PSI (230bar)."
+        },
+        {
+          "key": "Pump flow",
+          "value": "134 LPM at 2200RPM"
+        }
+      ]
+    },
+    {
+      "name": "Weight",
+      "fields": [
+        {
+          "key": "9000 kgs",
+          "value": "Standard GP Bucket Option"
+        }
+      ]
+    },
+    {
+      "name": "Service Capacities",
+      "fields": [
+        {
+          "key": "System",
+          "value": "Service"
+        },
+        {
+          "key": "Hydraulic Tank — 125 Ltr",
+          "value": "100 Ltr"
+        },
+        {
+          "key": "Fuel Tank — 115/150 Ltr*",
+          "value": "N/A"
+        },
+        {
+          "key": "Engine Coolant — 17 Ltr",
+          "value": "15 Ltr"
+        },
+        {
+          "key": "Engine Oil — 12 Ltr",
+          "value": "12 Ltr"
+        },
+        {
+          "key": "Transmission — 19.5 Ltr",
+          "value": "16 Ltr"
+        },
+        {
+          "key": "Rear Axle — 17 ltr",
+          "value": "17 ltr"
+        },
+        {
+          "key": "4WD Front Axle — 8 ltr",
+          "value": "8 ltr"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/erczu3ioc2zs4dtgh6ub"
+  ],
+  "specPdfKey": null
+}

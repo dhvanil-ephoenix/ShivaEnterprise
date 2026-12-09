@@ -1,0 +1,67 @@
+{
+  "title": "MAHINDRA 275 Eco Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "MAHINDRA Tractor"
+    }
+  ],
+  "descriptionIntro": "Mahindra 275 DI Eco is a 35 HP tractor designed with advanced features like Hy-Tech hydraulics, partial constant mesh transmission. Mahindra 275 DI Eco tractor drive heavy Agri implements like cultivator, gyrovator, and plough. Plus, best-in-class fuel efficiency with heavy load carrying capacity for haulage operations. Mahindra 275 DI Eco tractor has 1900 RPM engine that provides 118.6nm torque and long engine life and excellent power. Its ergonomic design with comfortable seat allows longer working hours with reduced fatigue.",
+  "specSections": [
+    {
+      "name": "Specifications",
+      "fields": [
+        {
+          "key": "No of Cylinder",
+          "value": "3"
+        },
+        {
+          "key": "Capacity, (cm3)",
+          "value": "2048"
+        },
+        {
+          "key": "Engine Rated RPM",
+          "value": "1900 r/min"
+        },
+        {
+          "key": "Transmission Type",
+          "value": "Partial Constant Mesh"
+        },
+        {
+          "key": "No of Gears",
+          "value": "8 Forward + 2 Reverse"
+        },
+        {
+          "key": "Brake Type",
+          "value": "Oil brakes"
+        },
+        {
+          "key": "Main Clutch Type",
+          "value": "Single Clutch Heavy Duty Diaphragm type"
+        },
+        {
+          "key": "Lift Capacity at Hitch, kg",
+          "value": "1200 kg"
+        },
+        {
+          "key": "Steering Type",
+          "value": "Power steering"
+        },
+        {
+          "key": "Fuel Tank Capacity, litre",
+          "value": "45 l"
+        },
+        {
+          "key": "Tyre , Front / Rear",
+          "value": "13.6X28 / 12.4X28 (optional)"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/b4nnzkzhwd51nbvrgcfz"
+  ],
+  "specPdfKey": null
+}

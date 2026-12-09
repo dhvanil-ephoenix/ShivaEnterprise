@@ -1,0 +1,49 @@
+{
+  "Backhoe Loader": {
+    "Bull": "Bull",
+    "CASE": "CASE",
+    "CAT": "CAT",
+    "MONITUO TEREX": "Monituo Terex"
+  },
+  "Excavator": {
+    "HYUNDAI Hydraulic Excavator": "Hyundai",
+    "JCB": "JCB",
+    "KOBELCO": "Kobelco",
+    "LEEBOY": "Leeboy",
+    "LIUGONG": "Liugong",
+    "TATA": "Tata"
+  },
+  "Harvestor": {
+    "KUBOTA": "Kubota",
+    "MAHINDRA": "Mahindra"
+  },
+  "Implement": {
+    "AGRISTAR implements": "Agristar",
+    "JCB implements": "JCB"
+  },
+  "Rice Transplanter": {
+    "Kubota": "Kubota"
+  },
+  "Road Rollar Compactor": {
+    "JCB": "JCB"
+  },
+  "Tiller": {
+    "KUBOTA": "Kubota"
+  },
+  "Tractor": {
+    "DEUTZ FAHR Tractor": "Deutz Fahr",
+    "GT Series": "Sonalika",
+    "ISEKI Tractor": "ISEKI",
+    "KUBOTA Tractor": "Kubota",
+    "MAHINDRA Tractor": "Mahindra",
+    "MASSEY FERGUSON TRACTOR": "Massey Ferguson",
+    "PREET Tractor": "Preet",
+    "RX Series": "Sonalika",
+    "WORLD TRAC Series": "Sonalika"
+  },
+  "Wheel Loader": {
+    "EIMCO ELECON Loader": "Eimco Elecon",
+    "JCB Loader": "JCB",
+    "Liugong Loader": "Liugong"
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "title": "MAHINDRA Arjun 605 Harvester",
+  "categoryPath": [
+    {
+      "title": "Harvestor"
+    },
+    {
+      "title": "MAHINDRA"
+    }
+  ],
+  "descriptionIntro": "Mahindra Arjun 605 Harvester is widely recognized harvester in indian farmer for all harvesting works. Arjun 605 harvester comes with Single machine that can do all operations from Harvesting, Threshing, Cleaning to Unloading of grains into gunny bags.",
+  "specSections": [
+    {
+      "name": "Engine",
+      "fields": [
+        {
+          "key": "Model",
+          "value": "MSI 457 3A"
+        },
+        {
+          "key": "Type",
+          "value": "four stroke water cooled, direct injection, Diesel engine,"
+        },
+        {
+          "key": "No. of cylinders",
+          "value": "4"
+        },
+        {
+          "key": "Bore/ Stroke mm",
+          "value": "96/122"
+        },
+        {
+          "key": "Capacity (cc)",
+          "value": "3532"
+        },
+        {
+          "key": "Rated engine speed (RPM)",
+          "value": "2100"
+        },
+        {
+          "key": "Engine HP",
+          "value": "42.5 kW(57 HP)"
+        },
+        {
+          "key": "PTO HP",
+          "value": "37.5 kW(50.3 HP)"
+        },
+        {
+          "key": "Air cleaner type",
+          "value": "Dry, Dual cartridges, 15 Forward + 3 Reverse, mechanical partial synchromesh"
+        },
+        {
+          "key": "Speeds (KMPH)",
+          "value": "Forward range – 1.71 to 33.53 kmph , reverse range – 3.24 to 18.03 kmph"
+        },
+        {
+          "key": "clutch type",
+          "value": "Dual, dry friction plates"
+        },
+        {
+          "key": "PTO type",
+          "value": "SLIPTO, 540 +R/ 540+ 540 E"
+        },
+        {
+          "key": "Brakes",
+          "value": "Mechanically actuated, oil immersed disc brakes"
+        }
+      ]
+    },
+    {
+      "name": "Combine Harvester",
+      "fields": [
+        {
+          "key": "Model",
+          "value": "B 525"
+        },
+        {
+          "key": "Type",
+          "value": "Tractor powered combine harvester"
+        },
+        {
+          "key": "Type of prime mover",
+          "value": "Mahindra 605 DI – I ( Arjun novo), 4 wheeled, 2 wd, general purpose agriculture tractor"
+        }
+      ]
+    },
+    {
+      "name": "Tyre",
+      "fields": [
+        {
+          "key": "Drive wheels",
+          "value": "16.9 -28, 12 PR – 2 nos."
+        },
+        {
+          "key": "steering wheels",
+          "value": "7-19, 10 PR – 2 Nos."
+        }
+      ]
+    },
+    {
+      "name": "Cutterbar assembly",
+      "fields": [
+        {
+          "key": "Effective width",
+          "value": "3600"
+        },
+        {
+          "key": "working width",
+          "value": "3900"
+        },
+        {
+          "key": "No.of blades",
+          "value": "49"
+        },
+        {
+          "key": "Cutting platform",
+          "value": "3280mm (dia) x 3840mm ( width)"
+        },
+        {
+          "key": "No. of Scoopes",
+          "value": "16"
+        }
+      ]
+    },
+    {
+      "name": "Rear Beater",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Square section 1170mm (width) X 380 (Dia.)"
+        },
+        {
+          "key": "Drive",
+          "value": "V belt and fully drive"
+        },
+        {
+          "key": "Separating mechanism, Straw walker, closed stock type with shaw",
+          "value": "Five Nos."
+        },
+        {
+          "key": "Blower",
+          "value": "550mm ( Dia.) x 1100 mm ( width) – 4 blade"
+        },
+        {
+          "key": "Blade",
+          "value": "1075mm X 128 mm"
+        },
+        {
+          "key": "Drive",
+          "value": "V belt with pulley arrangement"
+        }
+      ]
+    },
+    {
+      "name": "Overall Dimensions (mm)",
+      "fields": [
+        {
+          "key": "Length with trailer/ without trailer",
+          "value": "11050mm / 6400mm"
+        },
+        {
+          "key": "Width",
+          "value": "2565mm"
+        },
+        {
+          "key": "Height",
+          "value": "3710mm"
+        },
+        {
+          "key": "Total mass of combine ( Kg.)",
+          "value": "5868 Kg."
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/axvq5ppxzwz2y7p5l685"
+  ],
+  "specPdfKey": "shiva-catalog/btd8ctiqgmlhrjsfh6dw"
+}

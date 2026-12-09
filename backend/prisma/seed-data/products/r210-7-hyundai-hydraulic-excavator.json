@@ -1,0 +1,71 @@
+{
+  "title": "R210-7 HYUNDAI Hydraulic Excavator",
+  "categoryPath": [
+    {
+      "title": "Excavator"
+    },
+    {
+      "title": "HYUNDAI Hydraulic Excavator"
+    }
+  ],
+  "descriptionIntro": "The R210-7 Smart Hyundai excavator is made for high profitability. R210-7 excavator has 140 HP (104 kW) @ 2000 rpm Engine Power, SAE J1995 Operating Weight, 0.92 m3 GP, 0.87 m3 RB SAE Heaped Bucket Capacity. This model of Hyundai Hydraulic Excavator can be used in almost all heavy weight applications starting from digging , grading, Demolition, Material handling etc.",
+  "specSections": [
+    {
+      "name": "Specifications",
+      "fields": [
+        {
+          "key": "Equipment — UNIT",
+          "value": "210 SMART"
+        },
+        {
+          "key": "Engine Model",
+          "value": "Cummins 6BT5.9C"
+        },
+        {
+          "key": "Gross Power (HP) — HP @ rpm",
+          "value": "139 @ 2000"
+        },
+        {
+          "key": "Operating Weight — Kgs",
+          "value": "21200"
+        },
+        {
+          "key": "Bucket Range — cu.m",
+          "value": "0.87-0.92"
+        },
+        {
+          "key": "Swing speed — rpm",
+          "value": "11"
+        },
+        {
+          "key": "Travel speed, high/ low — km/hr",
+          "value": "5.3/ 3.4"
+        },
+        {
+          "key": "Max. digging reach on ground — mm",
+          "value": "9330"
+        },
+        {
+          "key": "Max. digging Depth — mm",
+          "value": "6220"
+        },
+        {
+          "key": "Tail swing radius — mm",
+          "value": "2830"
+        },
+        {
+          "key": "Bucket digging force — kgf.",
+          "value": "15500"
+        },
+        {
+          "key": "Arm crowd force — kgf.",
+          "value": "12000"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/ufqqsmiqq14mhedl4i1y"
+  ],
+  "specPdfKey": "shiva-catalog/qccbs3cfcv6ozqx9pgs8"
+}

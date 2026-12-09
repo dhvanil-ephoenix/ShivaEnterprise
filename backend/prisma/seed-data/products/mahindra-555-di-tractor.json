@@ -1,0 +1,171 @@
+{
+  "title": "MAHINDRA 555 DI DLX Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "MAHINDRA Tractor"
+    }
+  ],
+  "descriptionIntro": "Mahindra 555 DI has an advanced engine which produces 50 HP at rated RPM of 2100. Mahindra 555 DI has a Full constant mesh gearbox allows easy and smooth gear shifting operation with longer life for the gear box and less operator fatigue. This Tractor Specially designed for farming operations with advanced Hy-Tech hydraulics gives high precision in implements like gyrovator, seed drill, plough and many more. It has adjustable deluxe seat and high visibility control panel for operator convenience.",
+  "specSections": [
+    {
+      "name": "Specifications",
+      "fields": [
+        {
+          "key": "Displacement:",
+          "value": "3054.00 CC"
+        },
+        {
+          "key": "Engine",
+          "value": ""
+        },
+        {
+          "key": "Engine Type",
+          "value": "NA"
+        },
+        {
+          "key": "Displacement",
+          "value": "3054.00 CC"
+        },
+        {
+          "key": "Maximum Power",
+          "value": "2100"
+        },
+        {
+          "key": "HP range",
+          "value": "50-60"
+        },
+        {
+          "key": "No Of Cylinders",
+          "value": "4"
+        },
+        {
+          "key": "FuelTank",
+          "value": ""
+        },
+        {
+          "key": "FuelTank Capacity",
+          "value": "69 litre"
+        },
+        {
+          "key": "Dimension",
+          "value": ""
+        },
+        {
+          "key": "Length",
+          "value": "NA"
+        },
+        {
+          "key": "Width",
+          "value": "NA"
+        },
+        {
+          "key": "Height",
+          "value": "NA"
+        },
+        {
+          "key": "Wheelbase",
+          "value": "2125 mm"
+        },
+        {
+          "key": "Ground Clearence",
+          "value": "NA mm"
+        },
+        {
+          "key": "Tyres",
+          "value": ""
+        },
+        {
+          "key": "Tyres Front",
+          "value": "7.5-16"
+        },
+        {
+          "key": "Tyres Rear",
+          "value": "14.9-28"
+        },
+        {
+          "key": "Brakes",
+          "value": ""
+        },
+        {
+          "key": "Brakes",
+          "value": "Oil Brakes"
+        },
+        {
+          "key": "Others",
+          "value": ""
+        },
+        {
+          "key": "Clutch Type",
+          "value": "Dual"
+        },
+        {
+          "key": "ClutchSize",
+          "value": "NA"
+        },
+        {
+          "key": "Filter Type",
+          "value": "NA"
+        },
+        {
+          "key": "Air Cleaner Type",
+          "value": "NA"
+        },
+        {
+          "key": "Maximum Road Speed",
+          "value": "0"
+        },
+        {
+          "key": "No Of Gears",
+          "value": "8F + 2R"
+        },
+        {
+          "key": "Steering Type",
+          "value": "Power Steering"
+        },
+        {
+          "key": "Transmission Type",
+          "value": "Constant Mesh"
+        },
+        {
+          "key": "Pto Type",
+          "value": "NA"
+        },
+        {
+          "key": "Pto Speed",
+          "value": "NA"
+        },
+        {
+          "key": "Turning Radius",
+          "value": "0"
+        },
+        {
+          "key": "Hydraulic Lift Capacity",
+          "value": "NA"
+        },
+        {
+          "key": "Total Weight",
+          "value": "NA"
+        },
+        {
+          "key": "Speed Forward",
+          "value": "NA"
+        },
+        {
+          "key": "Speed Reverse",
+          "value": "NA"
+        },
+        {
+          "key": "Battery",
+          "value": "NA"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/etmgf3egvpmdedfwzrwo"
+  ],
+  "specPdfKey": null
+}

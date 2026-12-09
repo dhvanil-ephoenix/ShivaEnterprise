@@ -1,0 +1,289 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model AdminUser {
+  id                       String          @id @default(cuid())
+  email                    String          @unique
+  passwordHash             String
+  memberships              OrgMembership[]
+  lastActiveOrganizationId String?
+  lastActiveOrganization   Organization?   @relation("LastActiveOrg", fields: [lastActiveOrganizationId], references: [id], onDelete: SetNull)
+  createdAt                DateTime        @default(now())
+  updatedAt                DateTime        @updatedAt
+}
+
+model Organization {
+  id        String   @id @default(cuid())
+  name      String
+  slug      String   @unique
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  memberships      OrgMembership[]
+  lastActiveFor    AdminUser[]       @relation("LastActiveOrg")
+  categories       Category[]
+  brands           Brand[]
+  products         Product[]
+  sharedHotProducts SharedHotProduct[]
+  testimonials     Testimonial[]
+  blog             Blog[]
+}
+
+model OrgMembership {
+  id             String       @id @default(cuid())
+  organizationId String
+  organization   Organization @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  userId         String
+  user           AdminUser    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  createdAt      DateTime     @default(now())
+
+  @@unique([organizationId, userId])
+  @@index([userId])
+}
+
+model Category {
+  id                   String          @id @default(cuid())
+  name                 String
+  slug                 String
+  description          String?         @db.Text
+  brands               Brand[]         @relation("BrandCategories")
+  sortOrder            Int             @default(1)
+  isPublished          Boolean         @default(true)
+  imageKey             String?
+  products             Product[]
+  sourceCategoryShares CategoryShare[] @relation("CategoryShareSource")
+  targetCategoryShare  CategoryShare?  @relation("CategoryShareTarget")
+  organizationId       String
+  organization         Organization    @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  createdAt            DateTime        @default(now())
+  updatedAt            DateTime        @updatedAt
+
+  @@unique([organizationId, slug])
+  @@index([organizationId])
+}
+
+model CategoryShare {
+  sourceCategoryId       String
+  targetCategoryId       String   @unique
+  targetCategoryIsMirror Boolean  @default(false)
+  createdAt              DateTime @default(now())
+
+  sourceCategory Category @relation("CategoryShareSource", fields: [sourceCategoryId], references: [id], onDelete: Cascade)
+  targetCategory Category @relation("CategoryShareTarget", fields: [targetCategoryId], references: [id], onDelete: Cascade)
+
+  @@id([sourceCategoryId, targetCategoryId])
+  @@index([sourceCategoryId])
+}
+
+model Brand {
+  id             String       @id @default(cuid())
+  name           String
+  slug           String
+  categories     Category[]   @relation("BrandCategories")
+  logoKey        String?
+  isPublished    Boolean      @default(true)
+  series         Series[]
+  products       Product[]
+  organizationId String
+  organization   Organization @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  createdAt      DateTime     @default(now())
+  updatedAt      DateTime     @updatedAt
+
+  @@unique([organizationId, name])
+  @@unique([organizationId, slug])
+  @@index([organizationId])
+}
+
+model Series {
+  id        String    @id @default(cuid())
+  name      String
+  brandId   String
+  brand     Brand     @relation(fields: [brandId], references: [id], onDelete: Cascade)
+  products  Product[]
+  createdAt DateTime  @default(now())
+  updatedAt DateTime  @updatedAt
+
+  @@unique([brandId, name])
+}
+
+model Product {
+  id               String        @id @default(cuid())
+  title            String
+  slug             String
+  previousSlugs    String[]      @default([])
+  categoryId       String
+  category         Category      @relation(fields: [categoryId], references: [id])
+  brandId          String?
+  brand            Brand?        @relation(fields: [brandId], references: [id])
+  seriesId         String?
+  series           Series?       @relation(fields: [seriesId], references: [id])
+  variant          String?
+  horsepower       String?
+  colours          String[]      @default([])
+  descriptionIntro String?       @db.Text
+  specPdfKey       String?
+  isPublished      Boolean       @default(true)
+  isHot            Boolean       @default(false)
+  sortOrder        Int           @default(1)
+  images           Media[]
+  specSections     SpecSection[]
+  sharedHotSelections SharedHotProduct[]
+  organizationId   String
+  organization     Organization  @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  createdAt        DateTime      @default(now())
+  updatedAt        DateTime      @updatedAt
+
+  @@unique([organizationId, slug])
+  @@index([categoryId])
+  @@index([brandId])
+  @@index([seriesId])
+  @@index([organizationId])
+}
+
+model SharedHotProduct {
+  organizationId String
+  productId      String
+  organization   Organization @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  product        Product      @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@id([organizationId, productId])
+  @@index([productId])
+}
+
+model Media {
+  id          String  @id @default(cuid())
+  externalUrl String?
+  key         String?
+  sortOrder   Int     @default(0)
+  productId   String
+  product     Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@index([productId])
+}
+
+model SpecSection {
+  id        String      @id @default(cuid())
+  name      String
+  sortOrder Int         @default(0)
+  productId String
+  product   Product     @relation(fields: [productId], references: [id], onDelete: Cascade)
+  fields    SpecField[]
+
+  @@index([productId])
+}
+
+model SpecField {
+  id        String      @id @default(cuid())
+  key       String
+  value     String
+  sortOrder Int         @default(0)
+  sectionId String
+  section   SpecSection @relation(fields: [sectionId], references: [id], onDelete: Cascade)
+
+  @@index([sectionId])
+}
+
+model Testimonial {
+  id             String       @id @default(cuid())
+  organizationId String
+  organization   Organization @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  name           String
+  location       String
+  description    String       @db.Text
+  rating         Int
+  imageKey       String?
+  createdAt      DateTime     @default(now())
+  updatedAt      DateTime     @updatedAt
+
+  @@index([organizationId, createdAt])
+}
+
+enum BlogArticleType {
+  CATEGORY
+  PRODUCT
+  BRAND
+  NEWS
+}
+
+enum BlogArticleStatus {
+  DRAFT
+  SCHEDULED
+  PUBLISHED
+  ARCHIVED
+}
+
+enum BlogRowKind {
+  ARTICLE
+  PAGE_SETTINGS
+}
+
+model Blog {
+  id              String               @id @default(cuid())
+  organizationId  String
+  organization    Organization         @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  kind            BlogRowKind          @default(ARTICLE)
+  type            BlogArticleType      @default(CATEGORY)
+  status          BlogArticleStatus    @default(DRAFT)
+  title           String               @default("")
+  slug            String
+  previousSlugs   String[]             @default([])
+  sortOrder       Int                  @default(1)
+  summary         String               @default("") @db.Text
+  eyebrow         String?
+  displayDate     DateTime?            @db.Date
+  readingMinutes  Int?
+  editions        Json?
+  coverImageKey   String?
+  coverImageAlt   String               @default("")
+  imagePosition   String               @default("center")
+  publishedAt     DateTime?
+  sourcePublisher String?
+  sourceUrl       String?
+  sourceDate      DateTime?
+  seoTitle        String?
+  seoDescription  String?              @db.Text
+  sections        Json                 @default("[]")
+  topics          String[]             @default([])
+  createdAt       DateTime             @default(now())
+  updatedAt       DateTime             @updatedAt
+
+  headline              String       @default("Blog")
+  intro                 String       @default("Shiva Enterprise supplies and exports farm and construction machinery from Gujarat. Explore our guides to choosing tractors, matching implements and comparing equipment for the jobsite.") @db.Text
+  featuredButtonLabel   String       @default("Featured articles")
+  featuredTitle         String       @default("Featured Articles")
+  featuredDescription   String       @default("Guides selected by the Shiva Enterprise team.") @db.Text
+  spotlightTitle        String       @default("Inside a backhoe loader enquiry")
+  spotlightModel        String       @default("JCB 4DX")
+  spotlightArticleId    String?      @unique
+  spotlightArticle      Blog?       @relation("BlogSpotlight", fields: [spotlightArticleId], references: [id], onDelete: SetNull)
+  spotlightFor          Blog?       @relation("BlogSpotlight")
+  blogArticleIds        String[]     @default([])
+  latestBlogArticleIds  String[]     @default([])
+  latestNewsArticleIds  String[]     @default([])
+  newsQuestions         Json         @default("[]")
+  featuredArticleIds    String[]     @default([])
+  latestBlogsTitle      String       @default("Latest Blog")
+  latestNewsTitle       String       @default("Latest News")
+  latestNewsDescription String       @default("New machines, field technology and release dates from the manufacturers.") @db.Text
+  latestBlogCount       Int          @default(4)
+  latestNewsCount       Int          @default(10)
+  showTopicIndex        Boolean      @default(true)
+  showSpotlight         Boolean      @default(true)
+  showFeatured          Boolean      @default(true)
+  showLatestBlogs       Boolean      @default(true)
+  showLatestNews        Boolean      @default(true)
+  topicCatalog          Json         @default("[]")
+
+  @@unique([organizationId, slug])
+  @@index([organizationId, kind, status, publishedAt])
+  @@index([organizationId, kind, type, publishedAt])
+}

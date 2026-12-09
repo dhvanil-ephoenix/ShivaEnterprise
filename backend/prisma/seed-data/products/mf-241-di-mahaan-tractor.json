@@ -1,0 +1,208 @@
+{
+  "title": "MF 241 DI Mahaan Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "MASSEY FERGUSON TRACTOR"
+    }
+  ],
+  "descriptionIntro": "Massey Ferguson 241 DI Mahaan is supplied with Bosch inline fuel pump with a filter to extract water from fuel. It comes with an adjustable front shaft and facultative steering mechanism. It has a lifting capacity of 1700 KG which can easily elevate heavy implements. Massey Ferguson 241 DI MAHAAN has options like Dry Air Cleaner, Dry Disc Brakes.",
+  "specSections": [
+    {
+      "name": "Engine",
+      "fields": [
+        {
+          "key": "No. Of Cylinder",
+          "value": "3"
+        },
+        {
+          "key": "HP Category",
+          "value": "42 HP"
+        },
+        {
+          "key": "Capacity CC",
+          "value": "2500 CC"
+        },
+        {
+          "key": "Engine Rated RPM",
+          "value": "N/A"
+        },
+        {
+          "key": "Cooling",
+          "value": "Water Cooled"
+        },
+        {
+          "key": "Air Filter",
+          "value": "Dry Air Cleaner"
+        },
+        {
+          "key": "PTO HP",
+          "value": "N/A"
+        },
+        {
+          "key": "Fuel Pump",
+          "value": "N/A"
+        }
+      ]
+    },
+    {
+      "name": "Transmission",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "N/A"
+        },
+        {
+          "key": "Clutch",
+          "value": "Dry Type Dual"
+        },
+        {
+          "key": "Gear Box",
+          "value": "8 Forward + 2 Reverse"
+        },
+        {
+          "key": "Battery",
+          "value": "12 V 75 AH"
+        },
+        {
+          "key": "Alternator",
+          "value": "12 V 36 A"
+        },
+        {
+          "key": "Forward Speed",
+          "value": "30.4 kmph"
+        },
+        {
+          "key": "Reverse Speed",
+          "value": "N/A"
+        }
+      ]
+    },
+    {
+      "name": "Brakes",
+      "fields": [
+        {
+          "key": "Brakes",
+          "value": "Dry Disc Brakes"
+        },
+        {
+          "key": "Steering",
+          "value": ""
+        },
+        {
+          "key": "Type",
+          "value": "Manual"
+        },
+        {
+          "key": "Steering Column",
+          "value": "N/A"
+        }
+      ]
+    },
+    {
+      "name": "Power Take Off",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Live 6 Spline PTO"
+        },
+        {
+          "key": "RPM",
+          "value": "540"
+        }
+      ]
+    },
+    {
+      "name": "Fuel Tank",
+      "fields": [
+        {
+          "key": "Capacity",
+          "value": "47 litre"
+        }
+      ]
+    },
+    {
+      "name": "Dimensions And Weight Of Tractor",
+      "fields": [
+        {
+          "key": "Total Weight",
+          "value": "1875 KG"
+        },
+        {
+          "key": "Wheel Base",
+          "value": "1785 MM"
+        },
+        {
+          "key": "Overall Length",
+          "value": "3340 MM"
+        },
+        {
+          "key": "Overall Width",
+          "value": "1660 MM"
+        },
+        {
+          "key": "Ground Clearance",
+          "value": "345 MM"
+        },
+        {
+          "key": "Turning Radius With Brakes",
+          "value": "2850 MM"
+        }
+      ]
+    },
+    {
+      "name": "Hydraulics",
+      "fields": [
+        {
+          "key": "Lifting Capacity",
+          "value": "1700"
+        },
+        {
+          "key": "3 point Linkage",
+          "value": "Draft Position And Response Control Links"
+        }
+      ]
+    },
+    {
+      "name": "Wheels And Tyres",
+      "fields": [
+        {
+          "key": "Wheel drive",
+          "value": "2 WD"
+        },
+        {
+          "key": "Front",
+          "value": "6.00 x 16"
+        },
+        {
+          "key": "Rear",
+          "value": "13.6 x 28"
+        }
+      ]
+    },
+    {
+      "name": "Accessories",
+      "fields": [
+        {
+          "key": "Accessories",
+          "value": "Tool, Toplink, Canopy, Hook, Bumpher, Drawbar"
+        }
+      ]
+    },
+    {
+      "name": "Additional Features",
+      "fields": [
+        {
+          "key": "Features",
+          "value": "Adjustable Seat , Mobile charger"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/q8liqxm9uevceg6xplv3"
+  ],
+  "specPdfKey": null
+}

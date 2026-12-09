@@ -1,0 +1,102 @@
+{
+  "title": "GT 22 Sonalika Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "GT Series"
+    }
+  ],
+  "descriptionIntro": "Sonalika GT 22 Hp tractor has single clutch, which provides smooth and easy functioning. Sonalika gt 22 steering type is Manual Steering from that tractor get easy to control and fast response.Sonalika GT 22 Rx has 6 Forward +2 Reverse Gear Box. It has a lift capacity of 650 kg which is suitable for a variety of implements such as cultivator, rotavator, plough, planter, and others.",
+  "specSections": [
+    {
+      "name": "Engine",
+      "fields": [
+        {
+          "key": "Make",
+          "value": "International Tractor Limited"
+        },
+        {
+          "key": "HP Category",
+          "value": "22 HP Category / 24 HP (DI 22P+)"
+        },
+        {
+          "key": "No. of Cylinders",
+          "value": "3"
+        },
+        {
+          "key": "Rated rpm",
+          "value": "3050"
+        },
+        {
+          "key": "Aircleaner",
+          "value": "Oil Bath With Pre Cleaner"
+        }
+      ]
+    },
+    {
+      "name": "Transmission",
+      "fields": [
+        {
+          "key": "Clutch",
+          "value": "Single clutch"
+        },
+        {
+          "key": "Transmission type",
+          "value": "Sliding Mesh"
+        },
+        {
+          "key": "No. of gears",
+          "value": "6F+2R"
+        },
+        {
+          "key": "PTO",
+          "value": "Multispeed PTO – 540 & 540 E"
+        }
+      ]
+    },
+    {
+      "name": "Hydraulics",
+      "fields": [
+        {
+          "key": "Lift capacity",
+          "value": "650 Kg"
+        },
+        {
+          "key": "Brakes",
+          "value": "OIB"
+        },
+        {
+          "key": "Steering",
+          "value": "Mechanical"
+        },
+        {
+          "key": "Drive",
+          "value": "4WD/2WD"
+        }
+      ]
+    },
+    {
+      "name": "Fuel Tank/Tyre",
+      "fields": [
+        {
+          "key": "Fuel tank capacity",
+          "value": "35 Ltr"
+        },
+        {
+          "key": "Front tyres",
+          "value": "6.0-12, 5.0-12"
+        },
+        {
+          "key": "Rear tyres",
+          "value": "8.3-20, 8.0-18"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/etpxgpol6xtditc7rnqg"
+  ],
+  "specPdfKey": null
+}

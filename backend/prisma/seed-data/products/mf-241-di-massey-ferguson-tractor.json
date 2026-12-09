@@ -1,0 +1,181 @@
+{
+  "title": "MF 241 DI Maha Shakti Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "MASSEY FERGUSON TRACTOR"
+    }
+  ],
+  "descriptionIntro": "The Massey Ferguson 241 DI Mahashakti PM tractor is built in India by TAFE under license from Massey Ferguson for the Indian market. It features a 41 hp (31 kW) Simpson engine.",
+  "specSections": [
+    {
+      "name": "Engine",
+      "fields": [
+        {
+          "key": "No. Of Cylinder",
+          "value": "3"
+        },
+        {
+          "key": "HP Category",
+          "value": "42 HP"
+        },
+        {
+          "key": "Capacity CC",
+          "value": "2500 CC"
+        },
+        {
+          "key": "Cooling",
+          "value": "WATER COOLED"
+        },
+        {
+          "key": "Air Filter",
+          "value": "DRY AIR CLEANER"
+        }
+      ]
+    },
+    {
+      "name": "Transmission",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "SLIDINGMESH"
+        },
+        {
+          "key": "Clutch",
+          "value": "DRY TYPE SINGLE / DUAL(OPTIONAL)"
+        },
+        {
+          "key": "Gear Box",
+          "value": "8 FORWARD + 2 REVERSE"
+        },
+        {
+          "key": "Battery",
+          "value": "12 V 75 AH"
+        },
+        {
+          "key": "Alternator",
+          "value": "12 V 36 A"
+        },
+        {
+          "key": "Forward Speed",
+          "value": "30.4 kmph"
+        }
+      ]
+    },
+    {
+      "name": "Brakes",
+      "fields": [
+        {
+          "key": "Brakes",
+          "value": "DRY DISC BRAKES"
+        }
+      ]
+    },
+    {
+      "name": "Steering",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "MANUAL / POWER STEERING (OPTIONAL)"
+        }
+      ]
+    },
+    {
+      "name": "Power Take Off",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "LIVE 6 SPLINE PTO"
+        },
+        {
+          "key": "RPM",
+          "value": "540"
+        }
+      ]
+    },
+    {
+      "name": "Fuel Tank",
+      "fields": [
+        {
+          "key": "Capacity",
+          "value": "47 litre"
+        }
+      ]
+    },
+    {
+      "name": "Dimensions And Weight",
+      "fields": [
+        {
+          "key": "Total Weight",
+          "value": "1875 KG"
+        },
+        {
+          "key": "Wheel Base",
+          "value": "1785 MM"
+        },
+        {
+          "key": "Overall Length",
+          "value": "3340 MM"
+        },
+        {
+          "key": "Overall Width",
+          "value": "1690 MM"
+        },
+        {
+          "key": "Ground Clearance",
+          "value": "345 MM"
+        },
+        {
+          "key": "Turning Radius With Brakes",
+          "value": "2850 MM"
+        }
+      ]
+    },
+    {
+      "name": "Hydraulics",
+      "fields": [
+        {
+          "key": "Lifting Capacity",
+          "value": "1700"
+        }
+      ]
+    },
+    {
+      "name": "Wheels And Tyres",
+      "fields": [
+        {
+          "key": "Front",
+          "value": "6.00 X 16"
+        },
+        {
+          "key": "Rear",
+          "value": "13.6 X 28 / 12.4 X 28 (OPTIONAL)"
+        }
+      ]
+    },
+    {
+      "name": "Other",
+      "fields": [
+        {
+          "key": "Accessories",
+          "value": "BUMPHER, TOP LINK, TOOLS"
+        },
+        {
+          "key": "Features",
+          "value": "Mobile charger , Automatic depth controller, ADJUSTABLE SEAT"
+        },
+        {
+          "key": "Warranty",
+          "value": "2100 HOURS OR 2 yr"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/mzrruldo7878gres5bv0",
+    "shiva-catalog/zx8yqlvgsldbsxekdns2"
+  ],
+  "specPdfKey": null
+}

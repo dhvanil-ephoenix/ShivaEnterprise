@@ -1,0 +1,149 @@
+.proof {
+  position: relative;
+  z-index: 2;
+  background: #0f120e;
+  color: var(--shiva-white);
+  flex: 0 0 auto;
+  width: 100%;
+  margin-top: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.proofInner {
+  display: grid;
+  grid-template-columns: 1.1fr 3fr;
+  gap: clamp(20px, 3vw, 48px);
+  align-items: center;
+  margin-inline: auto;
+  padding-block: clamp(14px, 2vh, 26px);
+}
+
+.proofIntro p {
+  margin: 0;
+  font: 400 clamp(18px, 1.6vw, 22px)/1.3 'Outfit', sans-serif;
+  letter-spacing: -.025em;
+  color: var(--shiva-white);
+}
+
+.socials { display: flex; gap: 4px; margin: 6px 0 -6px -10px; }
+
+.socials a {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  border-radius: 50%;
+  color: #aeb4a6;
+  transition: background-color 180ms, color 180ms;
+}
+
+.socials a:hover { background: #2b3024; color: var(--shiva-white); }
+.socials .whatsapp { display: none; }
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 0;
+}
+
+.stats > div {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+  gap: clamp(4px, 0.8vh, 10px);
+  padding-inline: clamp(12px, 2vw, 36px);
+  border-left: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.stats dt {
+  font-size: var(--type-stat-label-compact-size, clamp(0.64rem, 0.9vw, 0.8rem));
+  line-height: 1.4;
+  font-weight: 400;
+  color: #aeb4a6;
+}
+
+.shortLabel { display: none; }
+
+.stats dd {
+  margin: 0;
+  font-family: 'Outfit', sans-serif;
+  font-size: var(--type-stat-value-display-size, clamp(1.625rem, 3vw, 3rem));
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -.04em;
+  font-variant-numeric: tabular-nums;
+  color: var(--shiva-white);
+}
+
+@media (max-width: 1023px) {
+  .proofInner { grid-template-columns: 1fr; gap: 20px; }
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 0; }
+  .stats > div:nth-child(2n+1) { border-left: 0; padding-left: 0; }
+}
+
+@media (max-width: 860px), (pointer: coarse) and (max-width: 959px) and (max-height: 520px) {
+  .proof {
+    grid-column: 1 / -1;
+    border-top: 1px solid var(--shiva-line);
+    background: var(--shiva-ivory);
+    color: var(--shiva-ink);
+  }
+  .proofInner { gap: .85rem; padding-block: 1rem 1.35rem; }
+  .proofIntro { display: flex; align-items: center; justify-content: space-between; gap: .6rem; }
+  .proofIntro p { font-size: 1rem; color: inherit; }
+  .socials { flex-wrap: wrap; justify-content: end; margin: 0; gap: 0; }
+  .socials a { width: 44px; height: 44px; color: var(--shiva-olive); }
+  .stats { grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr)); gap: 1rem; }
+  .stats > div:nth-child(n) {
+    border: 0;
+    border-inline-start: 2px solid var(--shiva-gold);
+    padding-inline: .75rem 0;
+    gap: .3rem;
+  }
+  .stats dt { font-size: .8125rem; color: var(--shiva-text-secondary); }
+  .stats dd { font-size: clamp(1.5rem, 5.5vw, 2rem); color: var(--shiva-ink); }
+}
+
+@media (max-width: 600px), (pointer: coarse) and (max-width: 959px) and (max-height: 520px) {
+  .socials .whatsapp { display: grid; }
+}
+
+@media (max-width: 599px) {
+  .proof { background: #252522; border: 0; color: white; }
+  .proof .proofInner {
+    width: 100%;
+    padding: 0 var(--site-page-gutter) max(.625rem, env(safe-area-inset-bottom));
+    gap: 0;
+  }
+  .proofIntro { flex-wrap: wrap; gap: 0 .5rem; }
+  .proofIntro p { font-size: 1rem; font-weight: 600; color: white; }
+  .socials { flex-wrap: nowrap; }
+  .socials a { color: var(--shiva-gold-hover); }
+  .stats {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0;
+    padding-block: .25rem;
+  }
+  .stats > div:nth-child(n) {
+    gap: .25rem;
+    padding: 0 .125rem;
+    align-items: center;
+    text-align: center;
+    border: 0;
+  }
+  .stats > div:nth-child(n + 2) { border-inline-start: 1px solid #575044; }
+  .stats dd {
+    color: var(--shiva-gold-hover);
+    font-size: clamp(1rem, 4.25vw, 1.25rem);
+    white-space: nowrap;
+  }
+  .stats dt {
+    color: #e4dfd3;
+    font-size: .75rem;
+    line-height: 1.35;
+    text-wrap: balance;
+    overflow-wrap: anywhere;
+  }
+  .fullLabel { display: none; }
+  .shortLabel { display: inline; }
+}

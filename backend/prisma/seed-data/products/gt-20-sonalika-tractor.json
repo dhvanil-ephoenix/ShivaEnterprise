@@ -1,0 +1,200 @@
+{
+  "title": "GT 20 Sonalika Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "GT Series"
+    }
+  ],
+  "descriptionIntro": "Sonalika GT 20 is a mini tractor equipped with a 3-cylinder powerful engine which generates 20 HP. It has a lift capacity of 650 kg which is suitable for a variety of implements such as cultivator, rotavator, plough, planter, and others.Its key features are Sliding mesh Transmission, Oil immersed Brakes, and Mechanical Steering. The tractor has Multi Plate Oil Immersed Brakes which provide high grip and low slippage. It has a hydraulic lifting capacity of 650 Kg.",
+  "specSections": [
+    {
+      "name": "Specifications",
+      "fields": [
+        {
+          "key": "Engine",
+          "value": "Diesel Engine"
+        },
+        {
+          "key": "Model",
+          "value": "Mitshubishi MVL 3 E"
+        },
+        {
+          "key": "Rated Power Output",
+          "value": "18.22 HP/2700 RPM"
+        },
+        {
+          "key": "Maximum Torque(nm)",
+          "value": "52@2000 RPM"
+        },
+        {
+          "key": "Bore X Stroke(mm)",
+          "value": "76X70"
+        },
+        {
+          "key": "No. of Cylinder",
+          "value": "3"
+        },
+        {
+          "key": "Displacement CC(cu.in)",
+          "value": "952 CC"
+        },
+        {
+          "key": "Emission complinance",
+          "value": "Trem IIIA"
+        }
+      ]
+    },
+    {
+      "name": "Fuel System",
+      "fields": [
+        {
+          "key": "Fuel",
+          "value": "High speed diesel"
+        },
+        {
+          "key": "Fuel capacity",
+          "value": "30 Ltrs"
+        }
+      ]
+    },
+    {
+      "name": "Drive Train",
+      "fields": [
+        {
+          "key": "Transmission Type",
+          "value": "Selective sliding Gear"
+        },
+        {
+          "key": "Speeds",
+          "value": "6F 2R"
+        },
+        {
+          "key": "Brakes",
+          "value": "Dry Disc"
+        }
+      ]
+    },
+    {
+      "name": "Hydraulics",
+      "fields": [
+        {
+          "key": "Position Control",
+          "value": "Standard"
+        },
+        {
+          "key": "Main pump capacity",
+          "value": "14 LPM"
+        },
+        {
+          "key": "Lifting capacity",
+          "value": "408  Kg."
+        }
+      ]
+    },
+    {
+      "name": "PTO",
+      "fields": [
+        {
+          "key": "No.of shaft",
+          "value": "1"
+        },
+        {
+          "key": "Method of engagement",
+          "value": "Mechanically engaged by a hand lever"
+        },
+        {
+          "key": "PTO RPM corresponding to rated engine RPM",
+          "value": "630,930,1605 PTO RPM"
+        }
+      ]
+    },
+    {
+      "name": "Steering",
+      "fields": [
+        {
+          "key": "Manual Steering Gearbox",
+          "value": "Recirculation ball type/Worm & Pinion"
+        },
+        {
+          "key": "Turning Status",
+          "value": "2.4 m(with Brakes) 2.6 m (without brakes)"
+        }
+      ]
+    },
+    {
+      "name": "Hitch",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Box type fitted with two pins"
+        },
+        {
+          "key": "Ground clearance",
+          "value": "200mm"
+        },
+        {
+          "key": "Linkage",
+          "value": "3 Point Linkage Category 1"
+        },
+        {
+          "key": "Lighting System",
+          "value": ""
+        },
+        {
+          "key": "Lighting",
+          "value": "12 Volts"
+        }
+      ]
+    },
+    {
+      "name": "Tires",
+      "fields": [
+        {
+          "key": "Front",
+          "value": "5-12, Track width 800 (Adjustable 800-1030)mm"
+        },
+        {
+          "key": "Rear",
+          "value": "8-18, Track width 720 ( Adjustable 720-840)mm"
+        }
+      ]
+    },
+    {
+      "name": "Dimension",
+      "fields": [
+        {
+          "key": "Overall Langh",
+          "value": "2530 mm"
+        },
+        {
+          "key": "Widh",
+          "value": "930 mm"
+        },
+        {
+          "key": "Height",
+          "value": "1350 mm"
+        },
+        {
+          "key": "Ground clearance",
+          "value": "200 mm"
+        }
+      ]
+    },
+    {
+      "name": "Weight",
+      "fields": [
+        {
+          "key": "Without Ballast",
+          "value": "780 kg"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/rgjw8swecqtq1sebzdqy"
+  ],
+  "specPdfKey": null
+}

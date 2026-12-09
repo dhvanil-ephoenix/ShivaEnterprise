@@ -1,0 +1,1 @@
+pnpm --filter shiva-enterprise-admin exec lint-staged

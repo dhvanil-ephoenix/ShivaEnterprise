@@ -1,0 +1,127 @@
+{
+  "title": "MF 6028 Massey Ferguson Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "MASSEY FERGUSON TRACTOR"
+    }
+  ],
+  "descriptionIntro": "Massey Ferguson 6028 is a 28 HP tractor that runs at rated RPM 2500. MF 6028 Tractor has a Partial Synchromesh gearbox System for better output and high efficiency with 6 Forward and 2 Reverse to drive at any speed. This Massey ferguson tractor Massey Ferguson 6028 has an accessories like tools, top link, hook bumper and drawbar.",
+  "specSections": [
+    {
+      "name": "Specifications",
+      "fields": [
+        {
+          "key": "hp Range",
+          "value": "28"
+        },
+        {
+          "key": "Make",
+          "value": "–"
+        },
+        {
+          "key": "Cylinders",
+          "value": "3"
+        },
+        {
+          "key": "Cubic Capacity (cc)",
+          "value": "1318"
+        },
+        {
+          "key": "Fuel injection pump",
+          "value": "–"
+        },
+        {
+          "key": "Clutch Type",
+          "value": "Single"
+        },
+        {
+          "key": "Transmission Type",
+          "value": "Partial Syncromesh"
+        },
+        {
+          "key": "Number of speeds",
+          "value": "6 Forward + 2 Reverse"
+        },
+        {
+          "key": "Tyre Dimensions",
+          "value": "180/85 D12 Front, 8.3X20 rear"
+        },
+        {
+          "key": "Forward speed @ rated RPM",
+          "value": "20.1 kmph"
+        },
+        {
+          "key": "Minimum turning circle radius with brakes (mm)",
+          "value": "2350"
+        },
+        {
+          "key": "PTO Type",
+          "value": "Live, Two Speed PTO"
+        },
+        {
+          "key": "PTO Speed",
+          "value": "1000 PTO rpm @ 2158 ERPM"
+        },
+        {
+          "key": "Lifting capacity (Lower links at horizontal position)",
+          "value": "739 kgf"
+        },
+        {
+          "key": "Three point linkage and controls",
+          "value": "CAT-1, Intelli-Hydraulic System, Response Control Valve"
+        },
+        {
+          "key": "Brake Type",
+          "value": "Oil Immersed Brakes"
+        },
+        {
+          "key": "Steering Type",
+          "value": "Power Steering"
+        },
+        {
+          "key": "Electricals",
+          "value": "12 V 65 Ah Battery"
+        },
+        {
+          "key": "Overall length (mm)",
+          "value": "2920"
+        },
+        {
+          "key": "Overall width (mm)",
+          "value": "1095"
+        },
+        {
+          "key": "Overall height (mm)",
+          "value": "1350"
+        },
+        {
+          "key": "Wheel base (mm)",
+          "value": "1520"
+        },
+        {
+          "key": "Ground clearance (mm)",
+          "value": "300"
+        },
+        {
+          "key": "Total weight (kg)",
+          "value": "960"
+        },
+        {
+          "key": "Fuel tank capacity (L)",
+          "value": "25"
+        },
+        {
+          "key": "Additional features",
+          "value": "Double spool valves, Full sealed front-axle, Pendant pedals"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/cbc1bnhtjazttajvilpu"
+  ],
+  "specPdfKey": null
+}

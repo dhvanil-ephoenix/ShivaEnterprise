@@ -1,0 +1,102 @@
+.cardFrame {
+  --card-arrow-size: 44px;
+  --card-pocket-size: 92px;
+  --card-pocket-inset: 10px;
+  --card-edge: #bdb19a;
+  position: relative;
+  display: flex;
+  min-width: 0;
+  border-radius: var(--radius-panel, 24px);
+  filter: drop-shadow(0 5px 10px rgb(20 32 1 / 8%));
+}
+.collectionCard { composes: cardFrame; }
+.modelCard { composes: cardFrame; }
+.collectionCard, .modelCard { container-type: inline-size; }
+.modelLink, .surface { display: flex; flex: 1; flex-direction: column; min-width: 0; }
+.modelLink {
+  position: relative;
+}
+.surface {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--card-edge);
+  border-radius: var(--radius-panel, 24px);
+  mask:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 92 92'%3E%3Cpath d='M0 92H8C21 92 27 82 27 60A33 33 0 0 1 60 27C82 27 92 21 92 8V0H0Z'/%3E%3C/svg%3E") bottom right / var(--card-pocket-size) var(--card-pocket-size) no-repeat,
+    linear-gradient(#000 0 0) left / calc(100% - var(--card-pocket-size) + 1px) 100% no-repeat,
+    linear-gradient(#000 0 0) top / 100% calc(100% - var(--card-pocket-size) + 1px) no-repeat;
+}
+.surface::after {
+  /* The cutout and the 44px arrow share a center at (60, 60). */
+  content: '';
+  position: absolute;
+  right: -1px;
+  bottom: -1px;
+  width: var(--card-pocket-size);
+  height: var(--card-pocket-size);
+  pointer-events: none;
+  background: var(--card-edge);
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 92 92'%3E%3Cpath d='M0 92H8C21 92 27 82 27 60A33 33 0 0 1 60 27C82 27 92 21 92 8V0' fill='none' stroke='black' stroke-width='2'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.arrow {
+  composes: viewButton from '../../home/components/category-card.module.css';
+  right: var(--card-pocket-inset);
+  bottom: var(--card-pocket-inset);
+  width: var(--card-arrow-size);
+  height: var(--card-arrow-size);
+  border: 1px solid var(--card-edge);
+  background: var(--shiva-white);
+  color: var(--shiva-ink);
+  transition: transform 0.22s ease, background 0.22s ease, color 0.22s ease;
+}
+@media (hover: hover) {
+  :is(.collectionCard, .modelLink):hover .arrow {
+    background: var(--shiva-ink);
+    color: var(--shiva-white);
+  }
+}
+:is(.collectionCard, .modelLink):active .arrow {
+  transform: scale(0.96);
+}
+.media { position: relative; aspect-ratio: 1.65; background: #fafafa; border-bottom: 1px solid var(--shiva-line); }
+.media > img { padding: clamp(18px, 4cqw, 26px); }
+.media[data-in-flight] > img { visibility: hidden; }
+.cardIndex { position: absolute; top: 12px; right: 16px; font-weight: 600; font-size: 13px; }
+.brandLogo { position: absolute; bottom: 10px; left: 14px; width: 76px; height: 36px; border-radius: 10px; background: white; }
+.brandLogo img { padding: 4px; }
+.surface > .details {
+  min-height: 188px;
+  padding: clamp(16px, 4.5cqw, 24px);
+  padding-block-end: 72px;
+}
+.surface > .details > h3 { margin-block-start: var(--card-title-gap); }
+.details h3 { font-size: clamp(20px, 6cqw, 27px); line-height: 1.15; letter-spacing: -.025em; text-transform: uppercase; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: var(--card-title-gap); }
+.tags:empty { display: none; }
+.quote {
+  position: absolute; left: 16px; bottom: calc(var(--card-pocket-inset) + 1px); min-height: 42px; padding: 8px 14px;
+  border: 1px solid var(--shiva-line); border-radius: 999px; background: white; color: var(--shiva-ink);
+}
+.collectionCard:focus-visible, .modelCard:focus-within { outline: 2px solid var(--shiva-gold); outline-offset: 3px; }
+@media (prefers-reduced-motion: no-preference) {
+  :is(.collectionCard, .modelCard)[data-arrival="waiting"]:not(:focus-within) { opacity: 0; }
+  :is(.collectionCard, .modelCard)[data-arrival="entered"]:not(:focus-within) {
+    animation: pair-arrive var(--arrival-duration) cubic-bezier(.18,.8,.24,1) var(--arrival-delay) backwards;
+  }
+  :is(.collectionCard, .modelCard)[data-arrival="entered"][data-wave="rush"]:not(:focus-within) {
+    animation-name: side-rush;
+  }
+  @media (hover: hover) {
+    .media > img { transition: transform .35s ease; }
+    :is(.modelCard, .collectionCard):not([data-landing-card]):hover .media > img { transform: scale(1.045); }
+  }
+}
+@keyframes pair-arrive {
+  from { opacity: 0; transform: translate3d(calc(var(--side) * min(8vw, 96px)), 18px, 0) rotate(calc(var(--side) * 2deg)) scale(.97); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes side-rush {
+  from { opacity: 0; transform: translate3d(calc(var(--side) * min(16vw, 170px)), 0, 0) scale(.97); }
+  72% { opacity: 1; transform: translate3d(calc(var(--side) * -5px), 0, 0); }
+  to { transform: none; }
+}

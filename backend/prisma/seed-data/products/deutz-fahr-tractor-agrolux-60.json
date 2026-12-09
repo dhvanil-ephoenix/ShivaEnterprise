@@ -1,0 +1,175 @@
+{
+  "title": "Agrolux 60",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "DEUTZ FAHR Tractor"
+    }
+  ],
+  "descriptionIntro": "Agrolux 60 is versatile and durable and is commonly used in crops like wheat, rice, sugarcane, and others. It has a lift capacity of 2100 kg which is suitable for a variety of implements such as cultivator, rotavator, plough, planter, and others. Deutz-Fahr Agrolux 60 is equipped with a 3-cylinder powerful engine which generates 60 HP. Its key features are Fully constant mesh / Synchromesh Transmission, Oil immersed Brakes, and Mechanical / Power Steering. Deutz-Fahr Agrolux 60 is easy to operate and can be used in more than 30 applications including haulage.",
+  "specSections": [
+    {
+      "name": "ENGINE",
+      "fields": [
+        {
+          "key": "HP Category",
+          "value": "60 HP"
+        },
+        {
+          "key": "Engine Capacity",
+          "value": "3000 cc"
+        },
+        {
+          "key": "Engine Rated RPM",
+          "value": "2200 RPM"
+        },
+        {
+          "key": "No of Cylinder",
+          "value": "3"
+        },
+        {
+          "key": "Air Filter",
+          "value": "Dry type"
+        },
+        {
+          "key": "Cooling System",
+          "value": "Water Cooled"
+        }
+      ]
+    },
+    {
+      "name": "TRANSMISSION",
+      "fields": [
+        {
+          "key": "Clutch type",
+          "value": "Single / Dual"
+        },
+        {
+          "key": "Transmission type",
+          "value": "Fully constant mesh / Synchromesh"
+        },
+        {
+          "key": "Speed min-max",
+          "value": "30 kmph"
+        },
+        {
+          "key": "Reverse speed min – max",
+          "value": "NA"
+        },
+        {
+          "key": "Forward Gears",
+          "value": "8"
+        },
+        {
+          "key": "Reverse Gears",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "name": "BRAKES",
+      "fields": [
+        {
+          "key": "Brake Type",
+          "value": "Oil Immersed"
+        },
+        {
+          "key": "Turning radius with brake",
+          "value": "NA"
+        }
+      ]
+    },
+    {
+      "name": "STEERING",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Mechanical / Power Steering"
+        },
+        {
+          "key": "Steering Adjustment",
+          "value": "NO"
+        }
+      ]
+    },
+    {
+      "name": "POWER TAKE OFF",
+      "fields": [
+        {
+          "key": "PTO type",
+          "value": "6 Spline"
+        },
+        {
+          "key": "PTO RPM",
+          "value": "540 / 750"
+        },
+        {
+          "key": "PTO POWER",
+          "value": "51 HP"
+        }
+      ]
+    },
+    {
+      "name": "FUEL TANK",
+      "fields": [
+        {
+          "key": "Capacity",
+          "value": "60 litres"
+        }
+      ]
+    },
+    {
+      "name": "DIMENSION AND WEIGHT",
+      "fields": [
+        {
+          "key": "Weight",
+          "value": "NA"
+        },
+        {
+          "key": "Wheelbase",
+          "value": "NA"
+        },
+        {
+          "key": "Overall Length",
+          "value": "NA"
+        },
+        {
+          "key": "HYDRAULICS",
+          "value": ""
+        },
+        {
+          "key": "Lift capacity in kg",
+          "value": "2100 kg"
+        }
+      ]
+    },
+    {
+      "name": "TYRE SIZE",
+      "fields": [
+        {
+          "key": "Front",
+          "value": "7.5 X 16 / 12.4 X 20"
+        },
+        {
+          "key": "Rear",
+          "value": "16.9 X 28"
+        }
+      ]
+    },
+    {
+      "name": "ADDITIONAL FEATURES",
+      "fields": [
+        {
+          "key": "Drive type",
+          "value": "2WD / 4WD"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/hnzcv56cprrqab1btomu"
+  ],
+  "specPdfKey": null
+}

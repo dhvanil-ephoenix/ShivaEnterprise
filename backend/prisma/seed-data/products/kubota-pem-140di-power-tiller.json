@@ -1,0 +1,182 @@
+{
+  "title": "KUBOTA PEM-140DI Power Tiller",
+  "categoryPath": [
+    {
+      "title": "Tiller"
+    },
+    {
+      "title": "KUBOTA"
+    }
+  ],
+  "descriptionIntro": "Kubota’s power tiller designed to work efficiently in both wet and dry fields. Kubota PEM-140DI Power Tiller has 14HP diesel engine, Comfortable Seat and Deeper tilling depth. Kubota tiller used for pulverizing the soil both in wet and dry condition. Farmer using this tiller to makes land even and removes the hard roots from the ground.",
+  "specSections": [
+    {
+      "name": "ENGINE",
+      "fields": [
+        {
+          "key": "Power tiller model",
+          "value": "PEM140DI"
+        },
+        {
+          "key": "Model name",
+          "value": "RT140DI-EM"
+        },
+        {
+          "key": "Type",
+          "value": "4-Cycles, horizontal piston, water cooled, direct-injection diesel engine"
+        },
+        {
+          "key": "Bore x Stroke",
+          "value": "97 x 96 mm"
+        },
+        {
+          "key": "Cylinder displacement volume (cm³)",
+          "value": "709"
+        },
+        {
+          "key": "Rated maximum output (PS/rpm [kW/rpm])",
+          "value": "13 / 2400 [9.56 / 2400]"
+        },
+        {
+          "key": "Rated Continuous output (PS/rpm [kW/rpm])",
+          "value": "13 / 2400 [9.56 / 2400]"
+        },
+        {
+          "key": "Specific Fuel Consumption (Average value at continuous output) (g/PS-h [g/kW-h])",
+          "value": "185 [252]"
+        },
+        {
+          "key": "Maximum Torque (kg-m/rpm [N-m/rpm])",
+          "value": "4.4 / 1600 [43.1 / 1600]"
+        },
+        {
+          "key": "Fuel tank capacity (L)",
+          "value": "11"
+        },
+        {
+          "key": "Engine oil grade/volume",
+          "value": "SAE30 or SAE10W-30, SAE40 or SAE15W-40 / API CF oF above/ 2.8 Liters"
+        },
+        {
+          "key": "Starting system",
+          "value": "Hand cranking with handle (double speed ratio)"
+        },
+        {
+          "key": "Cooling system",
+          "value": "Pressurized radiator, crankshaft driven cooling fan"
+        },
+        {
+          "key": "Safety cover",
+          "value": "Flywheel cover and muffler heat shield"
+        },
+        {
+          "key": "Engine pulley outside diameter (mm)",
+          "value": "120"
+        },
+        {
+          "key": "Weight (dry) (Kg)",
+          "value": "100"
+        }
+      ]
+    },
+    {
+      "name": "CHASIS & TRANSMISSION",
+      "fields": [
+        {
+          "key": "Model name",
+          "value": "PEM480-IN"
+        },
+        {
+          "key": "Power transmission system — Engine to main clutch",
+          "value": "3 V-belts (Belt section: B, Length: 78 in) Gear"
+        },
+        {
+          "key": "Power transmission system — Main clutch to wheel axle",
+          "value": "Gear (dependence with traveling sub-speed shift)"
+        },
+        {
+          "key": "Power transmission system — Main clutch to PTO",
+          "value": ""
+        },
+        {
+          "key": "Traveling speed step — Main speeds shift forward",
+          "value": "6 forwards (3 high and 3 low)"
+        },
+        {
+          "key": "Traveling speed step — Sub-speeds shift reverse",
+          "value": "2 reverse (1 high and 1 low)"
+        },
+        {
+          "key": "Transmission oil grade / volume",
+          "value": "SEA90 / API GL-4 / 7.5 – 8 Litres"
+        },
+        {
+          "key": "Main clutch",
+          "value": "Dry multi-plate type"
+        },
+        {
+          "key": "Steering clutch",
+          "value": "Bolt-on Internal gear insert type (14 teeth)"
+        },
+        {
+          "key": "Brake",
+          "value": "Internal expansion shoe and drum type"
+        },
+        {
+          "key": "Tires",
+          "value": "7.0-16 (Rolling Diameter 71 cm)"
+        },
+        {
+          "key": "Wheel track width (mm)",
+          "value": "800-950"
+        },
+        {
+          "key": "Belt cover",
+          "value": "Full cover type"
+        },
+        {
+          "key": "Weight",
+          "value": "116"
+        }
+      ]
+    },
+    {
+      "name": "ROTARY",
+      "fields": [
+        {
+          "key": "Number of rotary speed",
+          "value": "2"
+        },
+        {
+          "key": "Number of tilling width",
+          "value": "80 cm (800mm)"
+        },
+        {
+          "key": "Number of tilling blade",
+          "value": "20"
+        }
+      ]
+    },
+    {
+      "name": "WEIGHT",
+      "fields": [
+        {
+          "key": "Standard implements & accessories* — Provided",
+          "value": "Rotary tiller [RP80M-IN], Rubber tire, paddy wheel"
+        },
+        {
+          "key": "Total weight — Rubber tires (Kg)",
+          "value": "346"
+        },
+        {
+          "key": "Total weight — Paddy wheel (Kg)",
+          "value": "329"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/tm8agvledh3ohuzjb9c1"
+  ],
+  "specPdfKey": "shiva-catalog/yh2pvv8qyzvd8krbkkzt"
+}

@@ -1,0 +1,178 @@
+{
+  "title": "Kubota Tractor MU5502",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "KUBOTA Tractor"
+    }
+  ],
+  "descriptionIntro": "The Kubota 5502 4WD Tractor comes with a synchromesh transmission, dual clutch and dual PTO, High lift capacity and Bevel gearbox which gives a top performance for all applications.",
+  "specSections": [
+    {
+      "name": "ENGINE",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Kubota V2403-M-DI-TE3, Inline FIP E-CDIS, 4 Cylinder, Liquid Cooled"
+        },
+        {
+          "key": "Horse Power – HP",
+          "value": "50 HP@ 2200 Rated ERPM"
+        },
+        {
+          "key": "Displacement – CC",
+          "value": "2434 cc"
+        },
+        {
+          "key": "Backup Torque %",
+          "value": "35%"
+        },
+        {
+          "key": "Air Filter",
+          "value": "Dry Type, Dual Element"
+        }
+      ]
+    },
+    {
+      "name": "TRANSMISSION",
+      "fields": [
+        {
+          "key": "Clutch",
+          "value": "Double Clutch"
+        },
+        {
+          "key": "Gear Box",
+          "value": "12 Forward + 4 Reverse Main Transmission Synchromesh"
+        },
+        {
+          "key": "Speeds – kmph",
+          "value": "Forward 1.8- 30.8 kmph | Reverse 5.1- 14 kmph"
+        },
+        {
+          "key": "Brakes",
+          "value": "Oil immersed Disc Brakes"
+        },
+        {
+          "key": "Steering",
+          "value": "Power (Hydraulic Double acting)"
+        },
+        {
+          "key": "Front Axle Type",
+          "value": "Fixed Tread (4WD) *Bevel-Gear System (Benefit for Water-proof)"
+        }
+      ]
+    },
+    {
+      "name": "TIRE SIZE",
+      "fields": [
+        {
+          "key": "Front",
+          "value": "9.5 * 24"
+        },
+        {
+          "key": "Rear",
+          "value": "16.9 * 28"
+        }
+      ]
+    },
+    {
+      "name": "HYDRAULICS & PTO",
+      "fields": [
+        {
+          "key": "Lifting Capacity",
+          "value": "1,800 kgh and 2,100 kgh (at lift point)"
+        },
+        {
+          "key": "Power Take Off Type",
+          "value": "Independent, Dual PTO/Rev. PTO*"
+        },
+        {
+          "key": "PTO RPM",
+          "value": "STD : 540 @2160 ERPM"
+        }
+      ]
+    },
+    {
+      "name": "DIMENSIONS",
+      "fields": [
+        {
+          "key": "Total Weight – kg",
+          "value": "2560 Kg"
+        },
+        {
+          "key": "Wheel Base",
+          "value": "2050 mm"
+        },
+        {
+          "key": "Overall Length (without 3P) mm",
+          "value": "3715 mm"
+        },
+        {
+          "key": "Overall Width – mm",
+          "value": "1965 mm"
+        },
+        {
+          "key": "Ground Clearance – mm",
+          "value": "420 mm"
+        },
+        {
+          "key": "Turning Radius with Brakes",
+          "value": "3.0 mm"
+        }
+      ]
+    },
+    {
+      "name": "OTHER",
+      "fields": [
+        {
+          "key": "Deck Design",
+          "value": "Full flat"
+        },
+        {
+          "key": "Fuel Tank Capacity Litres",
+          "value": "65 Litres"
+        },
+        {
+          "key": "Final Reduction Type",
+          "value": "Planetary"
+        }
+      ]
+    },
+    {
+      "name": "ELECTRICAL SYSTEM",
+      "fields": [
+        {
+          "key": "Battery",
+          "value": "12 Volt"
+        },
+        {
+          "key": "Alternator",
+          "value": "55 Amp"
+        },
+        {
+          "key": "Starter Motor",
+          "value": "12 Volt, 2.0 kW"
+        }
+      ]
+    },
+    {
+      "name": "FACTORY FITTED OPTIONS",
+      "fields": [
+        {
+          "key": "Front Tire: 6.5 * 20",
+          "value": "Auxilary Control Valve"
+        },
+        {
+          "key": "Auxiliary Control Valve",
+          "value": "Auxilary Control Valve"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/csrfruz5ymxbotbzqn79"
+  ],
+  "specPdfKey": null
+}

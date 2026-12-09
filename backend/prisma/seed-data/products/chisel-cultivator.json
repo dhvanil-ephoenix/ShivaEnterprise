@@ -1,0 +1,75 @@
+{
+  "title": "Chisel Cultivator",
+  "categoryPath": [
+    {
+      "title": "Implement"
+    },
+    {
+      "title": "Plough and Cultivator"
+    }
+  ],
+  "descriptionIntro": "A cultivator is basically farm implement used for secondary tillage. Cultivators stir and pulverize the soil, either before planting or after the crop has begun growing. Shiva Enterprise Exports Chisel Cultivator from India. Chisel Cultivator work deep beneath the surface and breaking up Hardest Soil. Mainly Chisel Cultivator used for Leveling , Seedbed Preparation, Stubble Mulching, Weed Control and aeration of the soil.\n\nChisel Cultivator Advantage:\n\n• Provides Deep Tillage\n• Minimizes Compaction in Soil\n• Prevents Soil Erosion\n• Breaks hard Soil Easily",
+  "specSections": [
+    {
+      "name": "Specifications",
+      "fields": [
+        {
+          "key": "No. row",
+          "value": "Available in 3, 5 Tines[ 5 is Regular ]"
+        },
+        {
+          "key": "Row to Row Spacing",
+          "value": "Adjustable"
+        },
+        {
+          "key": "Reqauire of Tractor H.P.",
+          "value": "Tractor 35 H.P. Onwards"
+        },
+        {
+          "key": "Weight Approx.in KG",
+          "value": "235 – 40 KG"
+        },
+        {
+          "key": "Working Depth [ Inch ]",
+          "value": "6- 7 Inch"
+        },
+        {
+          "key": "Working Width [ Inch ]",
+          "value": "72 Inch Standard & Adjustable"
+        },
+        {
+          "key": "Type of Tins",
+          "value": "Profile Cutting"
+        },
+        {
+          "key": "Row Spacing [ Inch ]",
+          "value": "Adjustable"
+        },
+        {
+          "key": "Main Frame[ MM]",
+          "value": "MS Square Box [ 75 / 75 / 6 ]"
+        },
+        {
+          "key": "Cutting Needle",
+          "value": "25 /25 MM Steel Bar"
+        },
+        {
+          "key": "Cutting Blade",
+          "value": "229 /178 / 6 MM Steel Plate"
+        },
+        {
+          "key": "Tines",
+          "value": "MS 75 / 25 MM"
+        },
+        {
+          "key": "Length of Main Fram",
+          "value": "78 Inch"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/csvzjcifmhf4psnu785o"
+  ],
+  "specPdfKey": "shiva-catalog/btsawfvlgtrdrgrv9cy1"
+}

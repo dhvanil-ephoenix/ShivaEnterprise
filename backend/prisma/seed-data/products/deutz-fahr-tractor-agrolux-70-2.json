@@ -1,0 +1,257 @@
+{
+  "title": "AGROLUX 70 [ 2 WD and 4 WD ]",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "DEUTZ FAHR Tractor"
+    }
+  ],
+  "descriptionIntro": "DEUTZ-FAHR Agrolux 70 2WD & 4WD Tractor designed with 1000.3 W TIER I 3 cylinder 3000cc engine, that produces 67 hp(Horsepower), 261 Nm maximum torque, and Its provide 30 km/h Maximum speed.",
+  "specSections": [
+    {
+      "name": "Specifications",
+      "fields": [
+        {
+          "key": "ENGINE",
+          "value": "1000.3 WT TIER I"
+        },
+        {
+          "key": "Cylinders/Displacement",
+          "value": "3/3000 no./cm3"
+        },
+        {
+          "key": "Aspiration",
+          "value": "Turbo"
+        },
+        {
+          "key": "Max. homologated power (2000/25/CE)",
+          "value": "67/49,3 HP/kW"
+        },
+        {
+          "key": "Max. homologated power (ECE R24.03)",
+          "value": "64/47 HP/kW"
+        },
+        {
+          "key": "Nominal engine speed",
+          "value": "2350 rpm"
+        },
+        {
+          "key": "Max. torque/engine speed",
+          "value": "261/1400 Nm/rpm"
+        },
+        {
+          "key": "Cooling",
+          "value": "liquid-oil"
+        },
+        {
+          "key": "Engine control",
+          "value": "mechanical"
+        },
+        {
+          "key": "Air cleaner",
+          "value": "oil bath or dry withdouble element and cyclone prefilter"
+        },
+        {
+          "key": "Silencer underhood",
+          "value": "with vertical exhaust on the left side"
+        },
+        {
+          "key": "Fuel tank capacity",
+          "value": "70 litres"
+        },
+        {
+          "key": "DIMENSIONS AND WEIGHTS (with rear tyres)",
+          "value": "16.9R28"
+        },
+        {
+          "key": "Max. length without link arms",
+          "value": "3315 mm"
+        },
+        {
+          "key": "Min. – max. width",
+          "value": "1985/2285"
+        },
+        {
+          "key": "Max. height at engine hood",
+          "value": "1506 mm"
+        },
+        {
+          "key": "Max. height at steering wheel",
+          "value": "1544 mm"
+        },
+        {
+          "key": "Ground clearance",
+          "value": "400 mm"
+        },
+        {
+          "key": "Wheelbase",
+          "value": "1975 mm"
+        },
+        {
+          "key": "Front track max",
+          "value": "1750 mm"
+        },
+        {
+          "key": "Rear track min.- max",
+          "value": "1840 mm"
+        },
+        {
+          "key": "Minimum steering radius without braking",
+          "value": "3700 mm"
+        },
+        {
+          "key": "Weight with safety frame",
+          "value": "2420 kg"
+        }
+      ]
+    },
+    {
+      "name": "TRANSMISSION",
+      "fields": [
+        {
+          "key": "Gearbox clutch",
+          "value": "mechanically operated"
+        },
+        {
+          "key": "mechanical gearbox, 4 synchronised gears,",
+          "value": "12 FWD + 3 REV"
+        },
+        {
+          "key": "3 gear range",
+          "value": ""
+        },
+        {
+          "key": "mechanical collar shift gearbox",
+          "value": "8 FWD + 2 REV"
+        },
+        {
+          "key": "Max. speed",
+          "value": "30 km/h"
+        },
+        {
+          "key": "Shuttle",
+          "value": "reverse shuttle mechanical"
+        },
+        {
+          "key": "Rear differential lock",
+          "value": "mechanically operated"
+        },
+        {
+          "key": "Lubrication",
+          "value": "forced"
+        }
+      ]
+    },
+    {
+      "name": "BRAKES AND STEERING",
+      "fields": [
+        {
+          "key": "Braking system",
+          "value": "discs in oil bath on rear axles (2WD), on front and rear axles"
+        },
+        {
+          "key": "Parking brake",
+          "value": "Independent"
+        },
+        {
+          "key": "Steering",
+          "value": "hydrostatic/mechanical"
+        },
+        {
+          "key": "Steering angle",
+          "value": "55° 2WD/4WD"
+        }
+      ]
+    },
+    {
+      "name": "FRONT AXLE",
+      "fields": [
+        {
+          "key": "Drive engagement",
+          "value": "mechanically operated"
+        },
+        {
+          "key": "Front differential lock",
+          "value": "mechanically operated"
+        }
+      ]
+    },
+    {
+      "name": "REAR P.T.O.",
+      "fields": [
+        {
+          "key": "Clutch",
+          "value": "dry type"
+        },
+        {
+          "key": "Speed",
+          "value": "540-540 ECO rpm"
+        },
+        {
+          "key": "Operation",
+          "value": "mechanical, independent"
+        }
+      ]
+    },
+    {
+      "name": "HYDRAULIC LIFT",
+      "fields": [
+        {
+          "key": "Rear power lift",
+          "value": "mechanical"
+        },
+        {
+          "key": "Maximum lifting capacity",
+          "value": "3000 (full travel at hicth balls)  kg"
+        },
+        {
+          "key": "Pump delivery",
+          "value": "33 or 45 (Agrolux 4.80)  l/min."
+        },
+        {
+          "key": "Auxiliary hydraulic control valves",
+          "value": "2/4 or 2/4/6 (Agrolux 4.80)  ways"
+        },
+        {
+          "key": "3 point linkage (link arms and top link)",
+          "value": "fixed hitching balls"
+        },
+        {
+          "key": "RH link arm and stabilisers",
+          "value": "mechanical"
+        }
+      ]
+    },
+    {
+      "name": "DRIVING POSITION",
+      "fields": [
+        {
+          "key": "Operator’s area",
+          "value": "straddle mounted"
+        },
+        {
+          "key": "Gears levers",
+          "value": "latera"
+        },
+        {
+          "key": "Protection",
+          "value": "foldable rops"
+        },
+        {
+          "key": "instruments",
+          "value": "analog"
+        },
+        {
+          "key": "Driver’s seat",
+          "value": "mechanical adjustment"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/gkcczfdpdbevfowtlxov"
+  ],
+  "specPdfKey": null
+}

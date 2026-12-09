@@ -1,0 +1,179 @@
+{
+  "title": "DI 745 III Rx Power Plus Sonalika Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "RX Series"
+    }
+  ],
+  "descriptionIntro": "DI 745 III Rx Power Plus Sonalika Tractor is 45-50 HP range tractor powered by 3 cylinders diesel engine of 2893CC which produces rpm of 2100. It has lifting capacity of 1600kg weight. It is used for farming works like sowing, threshing, cultivation, spraying operations as well as haulage operations. The tractor is great ideal for orchard like Mango, Orange and Apple.",
+  "specSections": [
+    {
+      "name": "Specifications",
+      "fields": [
+        {
+          "key": "HP Series",
+          "value": "45-50"
+        },
+        {
+          "key": "No Of Cylinders",
+          "value": "3"
+        },
+        {
+          "key": "Engine CC",
+          "value": "2893"
+        },
+        {
+          "key": "Rated Engine Speed ( RPM)",
+          "value": "2100"
+        }
+      ]
+    },
+    {
+      "name": "Air Cleaner",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Dry type with Precleaner and Clogging Sensor"
+        }
+      ]
+    },
+    {
+      "name": "Clutch",
+      "fields": [
+        {
+          "key": "Type( Std./ Opt.)",
+          "value": "SC/DC"
+        },
+        {
+          "key": "Clutch Size (mm)",
+          "value": "280mm"
+        }
+      ]
+    },
+    {
+      "name": "Transmission",
+      "fields": [
+        {
+          "key": "Steering ( Standard/Optional)",
+          "value": "Mechanical/ Power Steering"
+        }
+      ]
+    },
+    {
+      "name": "PTO",
+      "fields": [
+        {
+          "key": "RPM",
+          "value": "540"
+        },
+        {
+          "key": "Splines",
+          "value": "6"
+        }
+      ]
+    },
+    {
+      "name": "Hydraulics",
+      "fields": [
+        {
+          "key": "Hyd Lift Cap.",
+          "value": "1600"
+        }
+      ]
+    },
+    {
+      "name": "Mobile Charger",
+      "fields": [
+        {
+          "key": "Mobile Charger",
+          "value": "Yes"
+        }
+      ]
+    },
+    {
+      "name": "Weight ( Kg)",
+      "fields": [
+        {
+          "key": "Front Weight",
+          "value": "880"
+        },
+        {
+          "key": "Rear Weight",
+          "value": "1180"
+        },
+        {
+          "key": "Total Weight",
+          "value": "2060"
+        }
+      ]
+    },
+    {
+      "name": "Capacity & Dimensions",
+      "fields": [
+        {
+          "key": "Wheel Base (mm)",
+          "value": "1940"
+        },
+        {
+          "key": "Ground Clearance",
+          "value": "425"
+        },
+        {
+          "key": "Fuel Tank Cap",
+          "value": "55 ltrs"
+        }
+      ]
+    },
+    {
+      "name": "Brakes",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Oil Immersed Brakes"
+        }
+      ]
+    },
+    {
+      "name": "Speed ( km/ Hr)",
+      "fields": [
+        {
+          "key": "Forward Low/ High",
+          "value": "2.34/30.92"
+        },
+        {
+          "key": "Reverse Low/ High",
+          "value": "2.99/12.00"
+        }
+      ]
+    },
+    {
+      "name": "Tyre Size",
+      "fields": [
+        {
+          "key": "Front ( Inch)",
+          "value": "6.0×16"
+        },
+        {
+          "key": "Rear( Inch)",
+          "value": "13.6×28 & 14.9×28"
+        }
+      ]
+    },
+    {
+      "name": "Electricals",
+      "fields": [
+        {
+          "key": "Battery",
+          "value": "88 Ah, 12 V"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/q2hvwzapyxmktp3fi57z"
+  ],
+  "specPdfKey": null
+}

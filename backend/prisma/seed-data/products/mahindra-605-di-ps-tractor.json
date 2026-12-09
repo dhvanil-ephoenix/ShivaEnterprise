@@ -1,0 +1,151 @@
+{
+  "title": "MAHINDRA 605 DI-PS Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "MAHINDRA Tractor"
+    }
+  ],
+  "descriptionIntro": "Mahindra 605 DI-PS is a 38.8 kW (52 HP) technologically advanced tractor which can handle 40 farming applications which include puddling, harvesting, reaping and haulage amongst others. Mahindra Arjun Novo 605 Di- PS is equipped with 4-cylinder 52 HP engine at rated RPM 2100. It has 15 Forward and 3 reverse Gearbox. It has a lifting capacity of 2200 KG which can easily elevate heavy implements.",
+  "specSections": [
+    {
+      "name": "Specifications",
+      "fields": [
+        {
+          "key": "No of Cylinder",
+          "value": "4"
+        },
+        {
+          "key": "Capacity CC",
+          "value": "3531"
+        },
+        {
+          "key": "Engine Rated RPM",
+          "value": "2100"
+        },
+        {
+          "key": "Transmission Type",
+          "value": "Mechanical, Synchromesh"
+        },
+        {
+          "key": "No of Gears",
+          "value": "15 Forward + 15 Reverse"
+        },
+        {
+          "key": "Brake Type",
+          "value": "Mechanical, Oil immersed multi disc brakes"
+        },
+        {
+          "key": "Main Clutch Type & Size",
+          "value": "Dual diaphragm type"
+        },
+        {
+          "key": "Lift Capacity at Hitch, KG",
+          "value": "2200 kg"
+        },
+        {
+          "key": "Steering Type",
+          "value": "Power steering"
+        },
+        {
+          "key": "Fuel Tank",
+          "value": "66 lit"
+        },
+        {
+          "key": "Wheel Base",
+          "value": "2145"
+        },
+        {
+          "key": "Tyre Size",
+          "value": "9.5-24 (8PR) + 16.9-28 (12PR)"
+        },
+        {
+          "key": "Air Cleaner",
+          "value": "Dry type with clog indicator"
+        },
+        {
+          "key": "Cooling",
+          "value": "Forced circulation of coolant"
+        },
+        {
+          "key": "Length (mm)",
+          "value": "3660"
+        },
+        {
+          "key": "Height (Till Exhaust Pipe) (mm)",
+          "value": "2130"
+        },
+        {
+          "key": "Forward Speed (Minimum)",
+          "value": "1.71 kmph"
+        },
+        {
+          "key": "Forward Speed (Maximum)",
+          "value": "33.5 kmph"
+        },
+        {
+          "key": "Reverse Speed (Minimum)",
+          "value": "1.69 kmph"
+        },
+        {
+          "key": "Reverse Speed (Maximum)",
+          "value": "33.23 kmph"
+        },
+        {
+          "key": "Main Clutch",
+          "value": "306"
+        },
+        {
+          "key": "PTO Clutch",
+          "value": "280"
+        },
+        {
+          "key": "PTO HP (hp)",
+          "value": "50.3"
+        },
+        {
+          "key": "PTO Type",
+          "value": "SLIPTO, 540 + R/540 + 540E"
+        },
+        {
+          "key": "PTO Speed",
+          "value": "540"
+        },
+        {
+          "key": "Hydraulic Pump Flow (lpm)",
+          "value": "40"
+        },
+        {
+          "key": "Lift Capacity (kg)",
+          "value": "2,200"
+        },
+        {
+          "key": "Brake Type",
+          "value": "Mechanical, oil immersed multi disc brakes"
+        },
+        {
+          "key": "Steering Type",
+          "value": "Power steering"
+        },
+        {
+          "key": "Tyre",
+          "value": ""
+        },
+        {
+          "key": "Front",
+          "value": "9.5 – 24 (8PR)"
+        },
+        {
+          "key": "Rear",
+          "value": "16.9 – 28 (12PR)"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/jznsqrdqa4fpbkk9vfcl"
+  ],
+  "specPdfKey": null
+}

@@ -1,0 +1,83 @@
+{
+  "title": "BULL 76 2WD Backhoe Loader",
+  "categoryPath": [
+    {
+      "title": "Backhoe Loader"
+    },
+    {
+      "title": "Bull"
+    }
+  ],
+  "descriptionIntro": "Backhoe Loader is a unique construction equipment which help you achieve various purpose in construction site. 76 HP BULL Backhoe is the most desired products in India as well as across the world. 2WD 76 HP BULL Backhoe is the most suitable backhoe for Indian Market specially in the region of Delhi / NCR. It Has Multiple Interchangeable Loader Bucket Options Which Make Construction Site’s Application Easy.",
+  "specSections": [
+    {
+      "name": "LOADER PERFORMANCE",
+      "fields": [
+        {
+          "key": "Descriptions",
+          "value": "76 HP"
+        },
+        {
+          "key": "Standard G.P Bucket Capacity",
+          "value": "1.1 cu.m"
+        },
+        {
+          "key": "Dump Height",
+          "value": "2.96 m"
+        },
+        {
+          "key": "Load Over Height",
+          "value": "3.39 m"
+        },
+        {
+          "key": "Pin Height",
+          "value": "3.61 m"
+        },
+        {
+          "key": "Pin Forward Reach",
+          "value": "0.42 m"
+        },
+        {
+          "key": "Reach at Ground",
+          "value": "1.47 m"
+        },
+        {
+          "key": "Reach at full height",
+          "value": "1.28 m"
+        },
+        {
+          "key": "Reach at full Height bkt Dumped",
+          "value": "0.89 m"
+        },
+        {
+          "key": "Below ground level DIG Depth",
+          "value": "0.1 m"
+        },
+        {
+          "key": "Roll back at Ground",
+          "value": "490 Degree"
+        },
+        {
+          "key": "Dump Angle",
+          "value": "45 Degree"
+        },
+        {
+          "key": "Bucket Break-out Force",
+          "value": "8183 kgf"
+        },
+        {
+          "key": "Loader Arm Break-out Force",
+          "value": "5251 kgf"
+        },
+        {
+          "key": "Pay Load",
+          "value": "1800 kgf"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/udrewidu1vi9ctqsbpkc"
+  ],
+  "specPdfKey": null
+}

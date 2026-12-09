@@ -1,0 +1,59 @@
+{
+  "title": "Disc Plough AGRISTAR Implements",
+  "categoryPath": [
+    {
+      "title": "Implement"
+    },
+    {
+      "title": "AGRISTAR implements"
+    }
+  ],
+  "descriptionIntro": "Disc Plough AGRISTAR Implements Heavy-duty primary tillage equipment. It comes with 2 Variant one is with 2 Furrow and another one is with 3 Furrow. It is Highly efficient for scouring prone land. Agristar Disc Plough is mainly Suitable for use under adverse conditions like hard, trashy, stony or stumpy soil.",
+  "specSections": [
+    {
+      "name": "Specifications",
+      "fields": [
+        {
+          "key": "Model",
+          "value": "338DS"
+        },
+        {
+          "key": "hp Required",
+          "value": "40-50 hp"
+        },
+        {
+          "key": "Number of Bottoms",
+          "value": "3"
+        },
+        {
+          "key": "Length",
+          "value": "1800 mm"
+        },
+        {
+          "key": "Width",
+          "value": "1120 mm"
+        },
+        {
+          "key": "Height",
+          "value": "1120 mm"
+        },
+        {
+          "key": "Cutting Width per disc",
+          "value": "280 mm"
+        },
+        {
+          "key": "Disc Diameter",
+          "value": "660 mm"
+        },
+        {
+          "key": "Weight",
+          "value": "360 kg"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/xwxe5rrrhoxmkdmm16et"
+  ],
+  "specPdfKey": null
+}

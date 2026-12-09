@@ -1,0 +1,23 @@
+# Docker builds the admin from the monorepo root. Only send its inputs.
+**
+!package.json
+!pnpm-lock.yaml
+!pnpm-workspace.yaml
+!backend/
+backend/**
+!backend/package.json
+!admin/
+admin/**
+!admin/.npmrc
+!admin/package.json
+!admin/next.config.ts
+!admin/postcss.config.js
+!admin/tsconfig.json
+!admin/src/
+!admin/src/**
+!admin/public/
+!admin/public/**
+**/.env*
+**/.git
+**/.next
+**/node_modules

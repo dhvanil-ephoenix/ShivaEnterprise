@@ -1,0 +1,204 @@
+{
+  "title": "TLB 740S MONITUO TEREX",
+  "categoryPath": [
+    {
+      "title": "Backhoe Loader"
+    },
+    {
+      "title": "MONITUO TEREX"
+    }
+  ],
+  "descriptionIntro": "TLB 740S MONITUO TEREX BACKHOE LOADER is designed to set new standards for delivering excellent, uninterrupted digging and loading Experience. MONITUO TEREX TLB 740S Backhoe Loader has a longer life span , SmartUC Hydraulics for lower diesel consumption, 76hp (gross) @ 2200rpm Engine Power and less fuel consumption features.",
+  "specSections": [
+    {
+      "name": "Engine",
+      "fields": [
+        {
+          "key": "Fuel Efficient Kirloskar 4RI 040T,BS-RI, Four Cylinder Turbo-charged, Water Cooled Diesel Engine",
+          "value": ""
+        },
+        {
+          "key": "Gross Power — 76HP D 2200 RPM",
+          "value": ""
+        },
+        {
+          "key": "Capacity — 4.16 Itr",
+          "value": ""
+        },
+        {
+          "key": "Torque — 300 NM",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "name": "Hydraulics",
+      "fields": [
+        {
+          "key": "Maximum Flow (both pumps) — 119LPM(76s43) O 2200 RPM",
+          "value": ""
+        },
+        {
+          "key": "Main Relief Pressure — 3250 PSI (225 bar)",
+          "value": ""
+        },
+        {
+          "key": "Dual Work Modes Economy and Power, by seleckon of twin vs single pump",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "name": "Transmission",
+      "fields": [
+        {
+          "key": "Carraro transmission, Four Speed (4 Forward, 4 Reverse gear) Synchro shift reversing shuule transmission, with modulated clutch packs",
+          "value": ""
+        },
+        {
+          "key": "Two Wheel Drive is standard (Four Wheel Dnve opbonal)",
+          "value": ""
+        },
+        {
+          "key": "Torque Converter Stall Ratio — 2.88:1",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "name": "Axle",
+      "fields": [
+        {
+          "key": "Rear Drive Axle ngidly mounted with out-board planetary final drives for easy maintenance",
+          "value": ""
+        },
+        {
+          "key": "Front-steer Axle with 16′ osulation for maximum ground contact m undulated conditions",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "name": "Steering",
+      "fields": [
+        {
+          "key": "Reliable hydraulically assisted power steering",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "name": "Brakes",
+      "fields": [
+        {
+          "key": "Self-actuating and self-adlustmg, high capauty, sealed, wet disc brakes",
+          "value": ""
+        },
+        {
+          "key": "Tyres — Standard Traction",
+          "value": "Optional /Heavy Duty"
+        },
+        {
+          "key": "Front — 9 x16-16 PR",
+          "value": "125×18-12 PR/9 x16 ~ 16 PR"
+        },
+        {
+          "key": "Rear — 16.9X28-12PR",
+          "value": "14 x 25 – 20 PR"
+        }
+      ]
+    },
+    {
+      "name": "Electrical System",
+      "fields": [
+        {
+          "key": "12V and 65A system with 130AH water and dust proof connectors and low maintenance battery",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "name": "Travel Speeds",
+      "fields": [
+        {
+          "key": "ForwarryReverseGear I” 54Km/hr, 2″‘ 86Km/hr, 3″ 199Km/hr, 4″ 40Km/hr",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "name": "Buckets",
+      "fields": [
+        {
+          "key": "Backhoe Bucket — Standard Capauty cu m",
+          "value": "0.24"
+        },
+        {
+          "key": "Width mm (ini",
+          "value": "892 (35)"
+        },
+        {
+          "key": "Optional Backhoe buckets cu m(in)",
+          "value": "0.09 (18) 0.12 (21)"
+        },
+        {
+          "key": "Loader Bucket — Standard Capauty cu m",
+          "value": "10"
+        },
+        {
+          "key": "Width mm (ini",
+          "value": "2235"
+        }
+      ]
+    },
+    {
+      "name": "Static  Dimensions",
+      "fields": [
+        {
+          "key": "Overall Length — 7338 mm",
+          "value": ""
+        },
+        {
+          "key": "Overall Height — 3762 mm",
+          "value": ""
+        },
+        {
+          "key": "Wheel Base — 2130 mm",
+          "value": ""
+        },
+        {
+          "key": "Overall Width — 2235 mm",
+          "value": ""
+        },
+        {
+          "key": "Cabin Height — 2770 mm",
+          "value": ""
+        },
+        {
+          "key": "Ground Clearance — 400 mm",
+          "value": ""
+        },
+        {
+          "key": "Turning Radius — Over Tyres",
+          "value": "Over Bucket"
+        },
+        {
+          "key": "Al. Inner Wheels not braked mg0 — 8.4 (27’7″)",
+          "value": "11.1 (36’5″)"
+        },
+        {
+          "key": "81.Inner Wheels braked m(ft) — 7 2 (23’8″)",
+          "value": "10.0 (32’10’)"
+        },
+        {
+          "key": "(wrth 12 Sxl 8-12 PR lyre size trtm anti",
+          "value": ""
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/acjbstgf0af3qqgqovey"
+  ],
+  "specPdfKey": "shiva-catalog/vqqrwrnjeo75ceptmiy6"
+}

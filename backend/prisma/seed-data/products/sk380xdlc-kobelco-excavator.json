@@ -1,0 +1,161 @@
+{
+  "title": "SK380 XDLC KOBELCO Excavator",
+  "categoryPath": [
+    {
+      "title": "Excavator"
+    },
+    {
+      "title": "KOBELCO"
+    }
+  ],
+  "descriptionIntro": "Shiva Enterprise – Leading Exporter and Supplier of Kobelco Excavator.  SK380XDLC Kobelco Excavator is toughest Mining Excavator Ever. Its 10 Generation Model developed to perform in tough quarry applications. The Latest Japanese technology delivers high powered output and lower fuel consumption.",
+  "specSections": [
+    {
+      "name": "PERFORMANCE",
+      "fields": [
+        {
+          "key": "Bucket CapacityISO heaped m3",
+          "value": "1.4-2.3"
+        },
+        {
+          "key": "Swing Speedmin-1{rpm}",
+          "value": "10"
+        },
+        {
+          "key": "Travel Speedkm/h",
+          "value": "5.6/3.3"
+        },
+        {
+          "key": "Gradeability% {º}",
+          "value": "70 {35}"
+        },
+        {
+          "key": "Bucket Digging ForcekN",
+          "value": "229 (2.6m)"
+        },
+        {
+          "key": "Bucket Digging Force With Power BoostkN",
+          "value": "252 (2.6m)"
+        },
+        {
+          "key": "Arm Crowding ForcekN",
+          "value": "207 (2.6m)"
+        },
+        {
+          "key": "Arm Crowding Force With Power BoostkN",
+          "value": "228 (2.6m)"
+        },
+        {
+          "key": "Drawbar Pulling ForcekN",
+          "value": "332 (ISO 7464)"
+        }
+      ]
+    },
+    {
+      "name": "WEIGHT",
+      "fields": [
+        {
+          "key": "Operating WeightKg",
+          "value": "37,400, 37,800"
+        },
+        {
+          "key": "Ground PressurekPa",
+          "value": "70, 53"
+        },
+        {
+          "key": "Shoe Widthmm",
+          "value": "600, 800"
+        }
+      ]
+    },
+    {
+      "name": "ENGINE",
+      "fields": [
+        {
+          "key": "Model",
+          "value": "HINO J08E"
+        }
+      ]
+    },
+    {
+      "name": "Type",
+      "fields": [
+        {
+          "key": "Direct injection, water-cooled, 4-cycle, 6-cylinder",
+          "value": ""
+        },
+        {
+          "key": "diesel engine with intercooler turbo-charger",
+          "value": ""
+        },
+        {
+          "key": "(Tier3-compliant engine)",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "name": "Rated Power OutputkW/min-1",
+      "fields": [
+        {
+          "key": "197/2,100 (ISO 9249)",
+          "value": ""
+        },
+        {
+          "key": "209/2,100 (ISO 14396)",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "name": "Max. TorqueN.m/min-1",
+      "fields": [
+        {
+          "key": "969/1,600 (ISO 9249)",
+          "value": ""
+        },
+        {
+          "key": "998/1,600 (ISO 14396)",
+          "value": ""
+        },
+        {
+          "key": "Fuel TankL",
+          "value": "503"
+        }
+      ]
+    },
+    {
+      "name": "HYDRAULIC SYSTEM",
+      "fields": [
+        {
+          "key": "Pump Type",
+          "value": "Two Variable displacement piston pumps + one gear pump"
+        },
+        {
+          "key": "Max. Discharge FlowL/min",
+          "value": "2 x 294, 1 x 21"
+        },
+        {
+          "key": "Relief Valve Setting – Boom, arm and bucketMPa {kgf/cm2}",
+          "value": "34.3{350}"
+        },
+        {
+          "key": "Swing Motor",
+          "value": "Axial-piston motor"
+        },
+        {
+          "key": "Travel Motors",
+          "value": "Variable displacement piston pump"
+        },
+        {
+          "key": "Hydraulic Oil TankL",
+          "value": "245 Tank oil level"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/gpojpghtve4mns5ptwav"
+  ],
+  "specPdfKey": "shiva-catalog/sitnnkvbgrguhnl2hhqf"
+}

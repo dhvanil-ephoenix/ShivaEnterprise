@@ -1,0 +1,170 @@
+{
+  "title": "BULL 76 Backhoe Loader",
+  "categoryPath": [
+    {
+      "title": "Backhoe Loader"
+    },
+    {
+      "title": "Bull"
+    }
+  ],
+  "descriptionIntro": "Bull HD 76 4WD Backhoe Loader has Carraro transmission with integral torque convertor with 2 WD and 4WD drive options. This world Class backhoe loader known for highest efficiency and its most fuel efficient features. This Loader comes with Different types of application specific quick interchangeable multiple loader bucket options.",
+  "specSections": [
+    {
+      "name": "Specifications",
+      "fields": [
+        {
+          "key": "Description",
+          "value": "mm(Ft-inch)"
+        },
+        {
+          "key": "Loader Hinge Pin Height",
+          "value": "2869 (9.5′ – 0″)"
+        },
+        {
+          "key": "Bottom Opening Dump Height",
+          "value": "2735 (9′ – 0″)"
+        },
+        {
+          "key": "Reach at Ground (Carry Position)",
+          "value": "1301 (4′ – 3.6″)"
+        },
+        {
+          "key": "Roll Back at Ground",
+          "value": "54°"
+        },
+        {
+          "key": "Depth of the Bucket",
+          "value": "76 (0′ – 3″)"
+        },
+        {
+          "key": "Bucket Opening Distance",
+          "value": "915 (3′ – 0″)"
+        }
+      ]
+    },
+    {
+      "name": "ENGINE",
+      "fields": [
+        {
+          "key": "Engine",
+          "value": "Kirloskar 4R 1040, TC EURO-III Diesel Engine."
+        },
+        {
+          "key": "No of cylinder:",
+          "value": "4"
+        },
+        {
+          "key": "Gross Power:",
+          "value": "56.7 Kw (76HP) @ 2200 RPM."
+        },
+        {
+          "key": "Gross Torque",
+          "value": "300Nm @1500 RPM"
+        }
+      ]
+    },
+    {
+      "name": "TRANSMISSION",
+      "fields": [
+        {
+          "key": "BULL SMART comes with CARRARO synchroshuttle transmission that provides superb drive power in all conditions. it consists of a 4-speed fully synchromesh gearbox with integral torque convertor and electrically operated forward & reversing shuttle.",
+          "value": "The pedals layout and conventional 4 pattern gear lever with transmission disconnect switch adds to the overall ease of operation. On the move gear changes are possible."
+        }
+      ]
+    },
+    {
+      "name": "AXLES",
+      "fields": [
+        {
+          "key": "Rear: Drive axle rigidly mounted, incorporates Max-trac torque proportioning differential, driven by short propshaft from gear box.",
+          "value": "Front: Steer axle, centrally pivoted with oscillation angle ±16°."
+        }
+      ]
+    },
+    {
+      "name": "BREAKS",
+      "fields": [
+        {
+          "key": "Service: Hydraulically actuated, duel line, self adjusting, compensated oil immersed, multi-disc type on the rear axle, well protected from dirt, water etc., requiring no maintenance. Operation Through independent pedals linked together for normal use.",
+          "value": "Two independently operatable foot pedals enable machine to maneuver in tight spaces. Parking: Hand operated, oil immersed multi disc on the rear axle."
+        }
+      ]
+    },
+    {
+      "name": "STEERING",
+      "fields": [
+        {
+          "key": "Full power, front wheel hydraulic power steering with manual capability in the event of engine or hydraullic power failure.",
+          "value": "Hydraulic supply from pump via priority valve. Working pressure 1595 psi (110 bar)"
+        }
+      ]
+    },
+    {
+      "name": "ELECTRICALS",
+      "fields": [
+        {
+          "key": "130 Ampere-hour 12 volts battery system with alternator and full road lighting.",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "name": "TYRES",
+      "fields": [
+        {
+          "key": "Front: 2WD: 9.00X16 – I6PR, 4WD: 12.5/80X18 -12PR",
+          "value": "Rear: 2WD&4WD :16.9X28 -12PR(STD INDUSTRIAL TYRE) : 14.00X25-20PR(HEAVY DUTY TYRE)"
+        }
+      ]
+    },
+    {
+      "name": "TURNING CIRCLE",
+      "fields": [
+        {
+          "key": "Inner wheels bracked A* Outside loader bucket 8.8 m B Outside Wheels 6.3 m",
+          "value": "Inner wheels not bracked A* Outside loader bucket 11.6 m B Outside Wheels 8.9 m"
+        }
+      ]
+    },
+    {
+      "name": "SPEED",
+      "fields": [
+        {
+          "key": "Forward Km/hr",
+          "value": "Max: 41 Km/Hr"
+        },
+        {
+          "key": "Reverse Km/hr",
+          "value": "Max: 9 Km/Hr"
+        }
+      ]
+    },
+    {
+      "name": "HYDRAULICS",
+      "fields": [
+        {
+          "key": "SMART technology hydraulics",
+          "value": "3335 PSI (230 bar)"
+        },
+        {
+          "key": "Pump flow",
+          "value": "113 LPM at 2200RPM."
+        }
+      ]
+    },
+    {
+      "name": "WEIGHT",
+      "fields": [
+        {
+          "key": "7850 kgs with Standard GP Bucket Option",
+          "value": ""
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/hunavdwkpl8le2mep9h4"
+  ],
+  "specPdfKey": null
+}

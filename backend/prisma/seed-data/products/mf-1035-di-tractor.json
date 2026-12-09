@@ -1,0 +1,176 @@
+{
+  "title": "MF 1035 DI Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "MASSEY FERGUSON TRACTOR"
+    }
+  ],
+  "descriptionIntro": "Massey Ferguson 1035 DI is equipped with position and draft control with a lifting capacity of 1100 kg. It has superior Water separator to separate water and dust from diesel. Massey Ferguson 1035 DI is 3-cylinder 36 HP tractor which operates at rated RPM 2500. It has sliding mesh gearbox for better output and high efficiency with 6 Forward and 2 Reverse to drive at any speed.",
+  "specSections": [
+    {
+      "name": "ENGINE",
+      "fields": [
+        {
+          "key": "HP Category",
+          "value": "36 HP"
+        },
+        {
+          "key": "Engine Capacity",
+          "value": "2400 cc"
+        },
+        {
+          "key": "Engine Rated RPM",
+          "value": "2500 RPM"
+        },
+        {
+          "key": "No of Cylinder",
+          "value": "3"
+        },
+        {
+          "key": "Air Filter",
+          "value": "Dry type"
+        },
+        {
+          "key": "Cooling System",
+          "value": "Water Cooled"
+        }
+      ]
+    },
+    {
+      "name": "TRANSMISSION",
+      "fields": [
+        {
+          "key": "Clutch type",
+          "value": "Single"
+        },
+        {
+          "key": "Transmission type",
+          "value": "Sliding Mesh"
+        },
+        {
+          "key": "Speed min-max",
+          "value": "23.8 kmph"
+        },
+        {
+          "key": "Reverse speed min – max",
+          "value": "NA"
+        },
+        {
+          "key": "Forward Gears",
+          "value": "6"
+        },
+        {
+          "key": "Reverse Gears",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "name": "BRAKES",
+      "fields": [
+        {
+          "key": "Brake Type",
+          "value": "Dry Disc Brakes"
+        },
+        {
+          "key": "Turning radius with brake",
+          "value": "2800 mm"
+        }
+      ]
+    },
+    {
+      "name": "STEERING",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Mechanical Steering"
+        },
+        {
+          "key": "Steering Adjustment",
+          "value": "NO"
+        }
+      ]
+    },
+    {
+      "name": "POWER TAKE OFF",
+      "fields": [
+        {
+          "key": "PTO type",
+          "value": "6 Spline"
+        },
+        {
+          "key": "PTO RPM",
+          "value": "540"
+        },
+        {
+          "key": "PTO POWER",
+          "value": "31 HP"
+        }
+      ]
+    },
+    {
+      "name": "FUEL TANK",
+      "fields": [
+        {
+          "key": "Capacity",
+          "value": "47 litres"
+        }
+      ]
+    },
+    {
+      "name": "DIMENSION AND WEIGHT",
+      "fields": [
+        {
+          "key": "Weight",
+          "value": "1,713 kg"
+        },
+        {
+          "key": "Wheelbase",
+          "value": "1,830 mm"
+        },
+        {
+          "key": "Overall Length",
+          "value": "3,120 mm"
+        }
+      ]
+    },
+    {
+      "name": "HYDRAULICS",
+      "fields": [
+        {
+          "key": "Lift capacity in kg",
+          "value": "1100 kg"
+        }
+      ]
+    },
+    {
+      "name": "TYRE SIZE",
+      "fields": [
+        {
+          "key": "Front",
+          "value": "6 X 16"
+        },
+        {
+          "key": "Rear",
+          "value": "12.4 X 28"
+        },
+        {
+          "key": "ADDITIONAL FEATURES",
+          "value": ""
+        },
+        {
+          "key": "Drive type",
+          "value": "2WD"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/ylrv60ezgmvxkuw252ss",
+    "shiva-catalog/sv2hgmse31f3ai70lkpb"
+  ],
+  "specPdfKey": null
+}

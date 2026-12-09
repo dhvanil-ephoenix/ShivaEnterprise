@@ -1,0 +1,177 @@
+{
+  "title": "MF 245 DI Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "MASSEY FERGUSON TRACTOR"
+    }
+  ],
+  "descriptionIntro": "Massey Ferguson 245 DI is especially suitable for farming because of robust design with draft, position and response control lever. It has a lift capacity of 1700 kg which is suitable for a variety of implements such as cultivator, rotavator, plough, planter, and others. It is equipped with a 3-cylinder powerful engine which generates 50 HP. Its key features are Sliding mesh Transmission, Dry Brakes, and Mechanical (optional Power Steering). Massey Ferguson 245 DI is equipped with planetary drive system which provides high torque to the rear tyres which is powerful for any heavy equipment.",
+  "specSections": [
+    {
+      "name": "ENGINE",
+      "fields": [
+        {
+          "key": "HP Category",
+          "value": "50 HP"
+        },
+        {
+          "key": "Engine Capacity",
+          "value": "2700 cc"
+        },
+        {
+          "key": "Engine Rated RPM",
+          "value": "NA"
+        },
+        {
+          "key": "No of Cylinder",
+          "value": "3"
+        },
+        {
+          "key": "Air Filter",
+          "value": "Dry type with pre-cleaner"
+        },
+        {
+          "key": "Cooling System",
+          "value": "Water Cooled"
+        }
+      ]
+    },
+    {
+      "name": "TRANSMISSION",
+      "fields": [
+        {
+          "key": "Clutch type",
+          "value": "Dual Dry"
+        },
+        {
+          "key": "Transmission type",
+          "value": "Sliding Mesh"
+        },
+        {
+          "key": "Speed min-max",
+          "value": "34.2 kmph"
+        },
+        {
+          "key": "Reverse speed min – max",
+          "value": "NA"
+        },
+        {
+          "key": "Forward Gears",
+          "value": "8"
+        },
+        {
+          "key": "Reverse Gears",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "name": "BRAKES",
+      "fields": [
+        {
+          "key": "Brake Type",
+          "value": "Dry Disc Brakes"
+        },
+        {
+          "key": "Turning radius with brake",
+          "value": "2800 mm"
+        }
+      ]
+    },
+    {
+      "name": "STEERING",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Mechanical / Power Steering"
+        },
+        {
+          "key": "Steering Adjustment",
+          "value": "NO"
+        }
+      ]
+    },
+    {
+      "name": "POWER TAKE OFF",
+      "fields": [
+        {
+          "key": "PTO type",
+          "value": "6 Spline"
+        },
+        {
+          "key": "PTO RPM",
+          "value": "540"
+        },
+        {
+          "key": "PTO POWER",
+          "value": "43 HP"
+        }
+      ]
+    },
+    {
+      "name": "FUEL TANK",
+      "fields": [
+        {
+          "key": "Capacity",
+          "value": "47 litres"
+        }
+      ]
+    },
+    {
+      "name": "DIMENSION AND WEIGHT",
+      "fields": [
+        {
+          "key": "Weight",
+          "value": "1,915 kg"
+        },
+        {
+          "key": "Wheelbase",
+          "value": "1,830 mm"
+        },
+        {
+          "key": "Overall Length",
+          "value": "3,320 mm"
+        }
+      ]
+    },
+    {
+      "name": "HYDRAULICS",
+      "fields": [
+        {
+          "key": "Lift capacity in kg",
+          "value": "1700 kg"
+        }
+      ]
+    },
+    {
+      "name": "TYRE SIZE",
+      "fields": [
+        {
+          "key": "Front",
+          "value": "6 X 16"
+        },
+        {
+          "key": "Rear",
+          "value": "13.6 X 28"
+        }
+      ]
+    },
+    {
+      "name": "ADDITIONAL FEATURES",
+      "fields": [
+        {
+          "key": "Drive type",
+          "value": "2WD"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/qqjyxfl3eukk13a2oafs",
+    "shiva-catalog/jwroubvqbsvvvzdwl2kz"
+  ],
+  "specPdfKey": null
+}

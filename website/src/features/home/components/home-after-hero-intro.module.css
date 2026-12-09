@@ -1,0 +1,144 @@
+.section {
+  isolation: isolate;
+  position: relative;
+  overflow: clip;
+  background: var(--shiva-white);
+}
+.section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: url('/images/trusted-worldwide/gold-waves.webp') center / cover no-repeat;
+  mix-blend-mode: multiply;
+  filter: grayscale(1);
+  opacity: .12;
+}
+.inner {
+  padding-block: var(--home-section-space);
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  align-items: center;
+  gap: clamp(18px, 2.8vw, 52px);
+}
+.copy { position: relative; z-index: 1; }
+.eyebrow { color: var(--shiva-gold-deep); margin: 0; }
+.copy h2 {
+  --type-section-size: clamp(28px, 2.8vw, 50px);
+  margin: clamp(18px, 1.9vw, 32px) 0 0;
+  color: var(--shiva-ink);
+  text-wrap: balance;
+}
+.description {
+  margin: clamp(15px, 1.3vw, 24px) 0 0;
+  max-width: 49ch;
+  color: var(--shiva-text-secondary);
+  font-size: clamp(14px, 1.1vw, 17px);
+  line-height: 1.5;
+}
+.scene { position: relative; aspect-ratio: 840 / 540; }
+.globe {
+  position: absolute;
+  width: 63%;
+  aspect-ratio: 1;
+  top: 50%;
+  left: 47.4%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: url('/images/trusted-worldwide/export-globe.webp') 49% 36% / 196% auto no-repeat;
+  box-shadow: 0 18px 44px rgb(55 47 29 / 12%);
+  mix-blend-mode: multiply;
+  filter: saturate(.55);
+  opacity: .52;
+}
+.orbit { position: absolute; inset: 0; width: 100%; height: 100%; }
+.assurances { list-style: none; margin: 0; padding: 0; }
+.assurances li {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  width: 39%;
+  gap: clamp(10px, 1.2vw, 22px);
+  padding: clamp(12px, 1.15vw, 22px) clamp(12px, 1.4vw, 26px);
+  border: 1px solid var(--shiva-line);
+  border-radius: clamp(14px, 1.45vw, 26px);
+  background: color-mix(in srgb, var(--shiva-white) 82%, var(--shiva-ivory));
+  box-shadow: 0 18px 32px -12px rgb(55 47 29 / 18%);
+}
+.assurances li:nth-child(1) { right: 7%; top: 12%; }
+.assurances li:nth-child(2) { left: 7%; top: 41%; }
+.assurances li:nth-child(3) { right: 4%; top: 64%; width: 36%; }
+.icon { flex: none; width: clamp(28px, 3vw, 56px); height: auto; color: var(--shiva-gold-deep); }
+.label {
+  display: grid;
+  gap: 3px;
+  padding-inline-start: clamp(10px, 1.1vw, 20px);
+  border-inline-start: 1px solid var(--shiva-line);
+  font: 600 clamp(14px, 1.13vw, 21px)/1.18 var(--font-heading);
+  color: var(--shiva-ink);
+}
+.number { color: var(--shiva-gold-deep); font-size: 1.3em; line-height: 1; }
+@media (max-width: 900px) {
+  .inner { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+  .copy { max-width: 580px; }
+  .scene { width: min(100%, 660px); justify-self: center; }
+}
+@media (max-width: 599px) {
+  .inner {
+    gap: 1.125rem;
+  }
+  .copy h2 {
+    --type-section-size: clamp(1.5rem, 6.7vw, 2rem);
+    margin-top: .625rem;
+  }
+  .description {
+    margin-top: .625rem;
+    line-height: 1.5;
+    text-wrap: pretty;
+  }
+  .scene {
+    isolation: isolate;
+    overflow: hidden;
+    aspect-ratio: auto;
+    border: 1px solid var(--shiva-line);
+    border-radius: 1rem;
+    background: color-mix(in srgb, var(--shiva-white) 50%, var(--shiva-ivory));
+  }
+  .globe {
+    left: auto;
+    right: -2rem;
+    width: min(55%, 12rem);
+    transform: translateY(-50%);
+    opacity: .22;
+    box-shadow: none;
+  }
+  .orbit {
+    inset-inline-start: auto;
+    right: -1.5rem;
+    width: min(68%, 16rem);
+    opacity: .35;
+  }
+  .assurances { position: relative; padding-inline: .875rem; }
+  .assurances li:nth-child(n) {
+    position: static;
+    width: 100%;
+    gap: .75rem;
+    padding: .75rem 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+  .assurances li:nth-child(n + 2) { border-top: 1px solid var(--shiva-line); }
+  .icon { width: 1.375rem; }
+  .label {
+    padding: 0;
+    border: 0;
+    font-size: 1rem;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+  }
+  .number { display: none; }
+}
+

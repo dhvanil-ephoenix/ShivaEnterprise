@@ -1,0 +1,177 @@
+{
+  "title": "PREET 4549 Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "PREET Tractor"
+    }
+  ],
+  "descriptionIntro": "Preet Tractors 4549 4WD is equipped with a 3-cylinder powerful engine that generates 45 HP.Preet 4549 has 8 FORWARD + 2 REVERSE Gear Box.It has a lift capacity of 1800 kg which is suitable for a variety of implements such as a cultivator, rotavator, plough, planter, and others.This Tractor Designed for carrying out the powerful general-purpose works of farming.",
+  "specSections": [
+    {
+      "name": "ENGINE",
+      "fields": [
+        {
+          "key": "HP Category",
+          "value": "45 HP"
+        },
+        {
+          "key": "Engine Capacity",
+          "value": "2892 cc"
+        },
+        {
+          "key": "Engine Rated RPM",
+          "value": "2200 RPM"
+        },
+        {
+          "key": "No of Cylinder",
+          "value": "3"
+        },
+        {
+          "key": "Air Filter",
+          "value": "Dry type"
+        },
+        {
+          "key": "Cooling System",
+          "value": "Water Cooled"
+        }
+      ]
+    },
+    {
+      "name": "TRANSMISSION",
+      "fields": [
+        {
+          "key": "Clutch type",
+          "value": "Dual"
+        },
+        {
+          "key": "Transmission type",
+          "value": "Combination of constant and sliding mesh"
+        },
+        {
+          "key": "Speed min-max",
+          "value": "2.23 – 28.34 kmph"
+        },
+        {
+          "key": "Reverse speed min – max",
+          "value": "3.12 – 12.32 kmph"
+        },
+        {
+          "key": "Forward Gears",
+          "value": "12"
+        },
+        {
+          "key": "Reverse Gears",
+          "value": "12"
+        }
+      ]
+    },
+    {
+      "name": "BRAKES",
+      "fields": [
+        {
+          "key": "Brake Type",
+          "value": "Multi Disc Oil Immersed"
+        },
+        {
+          "key": "Turning radius with brake",
+          "value": "NA"
+        }
+      ]
+    },
+    {
+      "name": "STEERING",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Power Steering"
+        },
+        {
+          "key": "Steering Adjustment",
+          "value": "NO"
+        }
+      ]
+    },
+    {
+      "name": "POWER TAKE OFF",
+      "fields": [
+        {
+          "key": "PTO type",
+          "value": "6 Spline"
+        },
+        {
+          "key": "PTO RPM",
+          "value": "540, 1000"
+        },
+        {
+          "key": "PTO POWER",
+          "value": "38 HP"
+        }
+      ]
+    },
+    {
+      "name": "FUEL TANK",
+      "fields": [
+        {
+          "key": "Capacity",
+          "value": "67 litres"
+        }
+      ]
+    },
+    {
+      "name": "DIMENSION AND WEIGHT",
+      "fields": [
+        {
+          "key": "Weight",
+          "value": "2,030 kg"
+        },
+        {
+          "key": "Wheelbase",
+          "value": "2,090 mm"
+        },
+        {
+          "key": "Overall Length",
+          "value": "3,700 mm"
+        }
+      ]
+    },
+    {
+      "name": "HYDRAULICS",
+      "fields": [
+        {
+          "key": "Lift capacity in kg",
+          "value": "1800 kg"
+        }
+      ]
+    },
+    {
+      "name": "TYRE SIZE",
+      "fields": [
+        {
+          "key": "Front",
+          "value": "8 X 18"
+        },
+        {
+          "key": "Rear",
+          "value": "13.6 X 28"
+        }
+      ]
+    },
+    {
+      "name": "ADDITIONAL FEATURES",
+      "fields": [
+        {
+          "key": "Drive type",
+          "value": "4WD"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [],
+  "specPdfKey": null,
+  "imageFiles": [
+    "Preet-4549-Tractor.jpg"
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "title": "PREET 7549 4WD Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "PREET Tractor"
+    }
+  ],
+  "descriptionIntro": "Preet Tractors 7549 4WD is equipped with a 4-cylinder powerful engine that generates 75 HP. Preet Tractors 7549 4WD is easy to operate and can be used in more than 30 farming applications. It comes with Combi Sliding and constant mesh Transmission, Multi Disc Oil immersed Brakes and Power Steering. This tractor has 8 Forward Gears and 2 Reverse Gears which gives variable speed options. 7549 4WD Preet tractor used in Gyrovator, Spraying, Haulage, Cultivator, Rotavator, Crops Harvesting, Threshing and Ploughing & Tilling Applications.",
+  "specSections": [
+    {
+      "name": "ENGINE",
+      "fields": [
+        {
+          "key": "HP Category",
+          "value": "75 HP"
+        },
+        {
+          "key": "Engine Capacity",
+          "value": "4000 cc"
+        },
+        {
+          "key": "Engine Rated RPM",
+          "value": "2200 RPM"
+        },
+        {
+          "key": "No of Cylinder",
+          "value": "4"
+        },
+        {
+          "key": "Air Filter",
+          "value": "Dry type"
+        },
+        {
+          "key": "Cooling System",
+          "value": "Water Cooled"
+        }
+      ]
+    },
+    {
+      "name": "TRANSMISSION",
+      "fields": [
+        {
+          "key": "Clutch type",
+          "value": "Dual"
+        },
+        {
+          "key": "Transmission type",
+          "value": "Combi constant and sliding mesh"
+        },
+        {
+          "key": "Forward Speed",
+          "value": "2.91 – 36.88 kmph"
+        },
+        {
+          "key": "Reverse speed",
+          "value": "4.07 – 16.03 kmph"
+        },
+        {
+          "key": "Gear Box",
+          "value": "8F + 2R"
+        }
+      ]
+    },
+    {
+      "name": "BRAKES",
+      "fields": [
+        {
+          "key": "Brake Type",
+          "value": "Multi Disc Oil Immersed"
+        },
+        {
+          "key": "Turning radius with brake",
+          "value": "NA"
+        }
+      ]
+    },
+    {
+      "name": "STEERING",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Power Steering"
+        },
+        {
+          "key": "Steering Adjustment",
+          "value": "NO"
+        }
+      ]
+    },
+    {
+      "name": "POWER TAKE OFF",
+      "fields": [
+        {
+          "key": "PTO type",
+          "value": "6 Spline"
+        },
+        {
+          "key": "PTO RPM",
+          "value": "540, Reverse"
+        },
+        {
+          "key": "PTO POWER",
+          "value": "64 HP"
+        }
+      ]
+    },
+    {
+      "name": "FUEL TANK",
+      "fields": [
+        {
+          "key": "Capacity",
+          "value": "67 litres"
+        },
+        {
+          "key": "DIMENSION AND WEIGHT",
+          "value": ""
+        },
+        {
+          "key": "Weight",
+          "value": "2,200 kg"
+        },
+        {
+          "key": "Wheelbase",
+          "value": "2,260 mm"
+        },
+        {
+          "key": "Overall Length",
+          "value": "3,900 mm"
+        }
+      ]
+    },
+    {
+      "name": "HYDRAULICS",
+      "fields": [
+        {
+          "key": "Lift capacity",
+          "value": "2400 kg"
+        },
+        {
+          "key": "TYRE SIZE",
+          "value": ""
+        },
+        {
+          "key": "Front",
+          "value": "11.2 X 24"
+        },
+        {
+          "key": "Rear",
+          "value": "16.9 X 30"
+        }
+      ]
+    },
+    {
+      "name": "ADDITIONAL FEATURES",
+      "fields": [
+        {
+          "key": "Drive type",
+          "value": "4WD"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [],
+  "specPdfKey": null,
+  "imageFiles": [
+    "PREET-7549-4WD-Tractor.jpg"
+  ]
+}

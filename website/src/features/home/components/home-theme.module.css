@@ -1,0 +1,25 @@
+.layout {
+  --home-section-gap: clamp(32px, 4.75vw, 64px);
+  --home-section-space: clamp(32px, 3.6vw, 56px);
+  --home-heading-gap: clamp(18px, 2.2vw, 32px);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.page {
+  /* Use the product theme's light gold and Contact's ink/accent palette. */
+  --home-gold-light: var(--shiva-ivory, var(--shiva-ivory));
+  --home-ink: var(--shiva-ink, var(--shiva-ink));
+  --home-muted: var(--shiva-text-secondary);
+  --home-gold: var(--shiva-gold, var(--shiva-gold));
+  --home-line: var(--shiva-line, var(--shiva-line));
+  --shiva-paper: var(--shiva-white);
+  --title-accent: #806521;
+  --title-accent-on-dark: var(--shiva-gold-hover, var(--shiva-gold-hover));
+  background: var(--shiva-white);
+  color: var(--home-ink);
+}
+
+@media (max-width: 599px) {
+  .page { --site-page-gutter: clamp(1rem, 5vw, 1.5rem); }
+}

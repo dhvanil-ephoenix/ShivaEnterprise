@@ -1,0 +1,75 @@
+{
+  "title": "MAHINDRA 475 DI Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "MAHINDRA Tractor"
+    }
+  ],
+  "descriptionIntro": "Mahindra 475 DI is a 42 HP Tractor. this tractor is very useful at Indian Fields and can be used for tough usages.It is one of the highest selling models in India.The tractor has a Dry Type Clutch with an option of Single and Dual types. Its smooth partial constant mesh transmission, 8 forward and 2 reverse gears, low fuel consumption 1.5 tone lifting capacity and multi oil immersed disc brakes. Mahindra 475 DI comes with best in segment torque and 18% more back-up torque gives outstanding performance in any condition.",
+  "specSections": [
+    {
+      "name": "Specifications",
+      "fields": [
+        {
+          "key": "Engine",
+          "value": "4 Cyl, 2730 cc @ 1900 rpm"
+        },
+        {
+          "key": "Gear (transmission)",
+          "value": "PCM Type, 8 Fwd + 2 Rev"
+        },
+        {
+          "key": "Clutch",
+          "value": "Dual"
+        },
+        {
+          "key": "Brakes",
+          "value": "Oil brakes"
+        },
+        {
+          "key": "Tyre (front)",
+          "value": "6.00-16"
+        },
+        {
+          "key": "Tyre (Rear)",
+          "value": "12.4-28"
+        },
+        {
+          "key": "Length x width x height in mm",
+          "value": "NA"
+        },
+        {
+          "key": "Wheelbase",
+          "value": "1910 mm"
+        },
+        {
+          "key": "Steering",
+          "value": "Power steering"
+        },
+        {
+          "key": "Fuel tank capacity",
+          "value": "55 liters"
+        },
+        {
+          "key": "Extra Features",
+          "value": "1200kg lifting capacity at hitch"
+        },
+        {
+          "key": "Tyre Size, Front + Rear",
+          "value": "5.20 X 14.8PR + 8.00 X 18.6PR"
+        },
+        {
+          "key": "Turning Radius with Breaks",
+          "value": "Live, ADDC"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/mpuqcoczrfvjeoqmgopb"
+  ],
+  "specPdfKey": null
+}

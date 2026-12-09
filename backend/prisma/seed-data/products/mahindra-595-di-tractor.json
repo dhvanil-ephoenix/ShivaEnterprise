@@ -1,0 +1,75 @@
+{
+  "title": "MAHINDRA 595 DI Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "MAHINDRA Tractor"
+    }
+  ],
+  "descriptionIntro": "Mahindra 595 DI comes with 3 Cylinder, 2730cc Diesel Engine with power output of 59HP. Mahindra 595 DI Turbo has single/dual clutch, which provides smooth and easy functioning. Mahindra 595 DI Turbo steering type is Manual/Power Steering from that tractor get easy to control and fast response. It has Partial Constant mesh Transmission with 8 forward and 2 reverse gears. Its ergonomic design with comfortable seat allows longer working hours. It has a lift capacity of 1600 kg which is suitable for a variety of implements such as cultivator, rotavator, plough, planter etc.",
+  "specSections": [
+    {
+      "name": "Specifications",
+      "fields": [
+        {
+          "key": "Engine",
+          "value": "4 Cyl, 2523 cc @ 2100 rpm"
+        },
+        {
+          "key": "Gear (transmission)",
+          "value": "PCM type 8 Fwd + 2 Rev"
+        },
+        {
+          "key": "Clutch",
+          "value": "Dual"
+        },
+        {
+          "key": "Brakes",
+          "value": "Oil brakes"
+        },
+        {
+          "key": "Tyre (front)",
+          "value": "6.00-16"
+        },
+        {
+          "key": "Tyre (Rear)",
+          "value": "13.6 – 28"
+        },
+        {
+          "key": "Length x width x height in mm",
+          "value": "NA"
+        },
+        {
+          "key": "Wheelbase",
+          "value": "1934 mm"
+        },
+        {
+          "key": "Steering",
+          "value": "Power steering"
+        },
+        {
+          "key": "Fuel tank capacity",
+          "value": "56 liters"
+        },
+        {
+          "key": "Extra Features",
+          "value": "1600kg lifting capacity at hitch"
+        },
+        {
+          "key": "Tyre Size, Front + Rear",
+          "value": "5.20 X 14.8PR + 8.00 X 18.6PR"
+        },
+        {
+          "key": "Turning Radius with Breaks",
+          "value": "Live, ADDC"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/hrw3ddydlss5mtgkf4uh"
+  ],
+  "specPdfKey": null
+}

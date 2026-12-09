@@ -1,0 +1,176 @@
+{
+  "title": "Kubota Tractor – B2441",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "KUBOTA Tractor"
+    }
+  ],
+  "descriptionIntro": "Kubota Neostar B2441 is a compact mini tractor equipped with 3 cylinder liquid cooled 24 HP engine at rated RPM 2600. It produce maximum torque of 70 N-m. Kubota Neostar B2441 offers dry single plate clutch system and comes with 9 forward and 3 reverse gears to enable many possible driving speeds. It is equipped with advanced power steering and comfortable seat.",
+  "specSections": [
+    {
+      "name": "ENGINE",
+      "fields": [
+        {
+          "key": "HP Category",
+          "value": "24 HP"
+        },
+        {
+          "key": "Engine Capacity",
+          "value": "1123 cc"
+        },
+        {
+          "key": "Engine Rated RPM",
+          "value": "2600 RPM"
+        },
+        {
+          "key": "No of Cylinder",
+          "value": "3"
+        },
+        {
+          "key": "Air Filter",
+          "value": "Dry air cleaner"
+        },
+        {
+          "key": "Cooling System",
+          "value": "Liquid cooled"
+        }
+      ]
+    },
+    {
+      "name": "TRANSMISSION",
+      "fields": [
+        {
+          "key": "Clutch type",
+          "value": "Dry single plate"
+        },
+        {
+          "key": "Transmission type",
+          "value": "Constant Mesh"
+        },
+        {
+          "key": "Speed min-max",
+          "value": "1.0 – 19.8 kmph"
+        },
+        {
+          "key": "Reverse speed min – max",
+          "value": "2.05 – 11.2 kmph"
+        },
+        {
+          "key": "Forward Gears",
+          "value": "9"
+        },
+        {
+          "key": "Reverse Gears",
+          "value": "3"
+        }
+      ]
+    },
+    {
+      "name": "BRAKES",
+      "fields": [
+        {
+          "key": "Brake Type",
+          "value": "Oil Immersed"
+        },
+        {
+          "key": "Turning radius with brake",
+          "value": "2100 mm"
+        }
+      ]
+    },
+    {
+      "name": "STEERING",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Power Steering"
+        },
+        {
+          "key": "Steering Adjustment",
+          "value": "NO"
+        }
+      ]
+    },
+    {
+      "name": "POWER TAKE OFF",
+      "fields": [
+        {
+          "key": "PTO type",
+          "value": "6 Spline"
+        },
+        {
+          "key": "PTO RPM",
+          "value": "540, 980"
+        },
+        {
+          "key": "PTO POWER",
+          "value": "17 HP"
+        }
+      ]
+    },
+    {
+      "name": "FUEL TANK",
+      "fields": [
+        {
+          "key": "Capacity",
+          "value": "23 litres"
+        }
+      ]
+    },
+    {
+      "name": "DIMENSION AND WEIGHT",
+      "fields": [
+        {
+          "key": "Weight",
+          "value": "630 kg"
+        },
+        {
+          "key": "Wheelbase",
+          "value": "1,560 mm"
+        },
+        {
+          "key": "Overall Length",
+          "value": "2,410 mm"
+        }
+      ]
+    },
+    {
+      "name": "HYDRAULICS",
+      "fields": [
+        {
+          "key": "Lift capacity in kg",
+          "value": "750 kg"
+        }
+      ]
+    },
+    {
+      "name": "TYRE SIZE",
+      "fields": [
+        {
+          "key": "Front",
+          "value": "7 X 12"
+        },
+        {
+          "key": "Rear",
+          "value": "8.3 X 20"
+        }
+      ]
+    },
+    {
+      "name": "ADDITIONAL FEATURES",
+      "fields": [
+        {
+          "key": "Drive type",
+          "value": "4WD"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/acxjd9i9kjkslgcyuz3g"
+  ],
+  "specPdfKey": null
+}

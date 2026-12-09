@@ -1,0 +1,159 @@
+{
+  "title": "MAHINDRA Jivo 245 Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "MAHINDRA Tractor"
+    }
+  ],
+  "descriptionIntro": "The Mahindra Jivo 245 DI hp is a 24 HP Tractor. The Mahindra Jivo 245 DI engine capacity is 1366 cc and has 2 Cylinders generating engine rated RPM 2300. Mahindra JIVO 245 DI brings excellent power with its high torque of 86 Nm to carry out all operations with ease and the great PTO HP efficiently drive all implements. Mahindra’s JIVO 245 DI 4WD performs well during operation like Rotavation, Cultivation, Haulage and much more. This tractor generates more power because of heavy engine capacity.It is most popular tractor in farmer due to it’s low maintenance, best mileage and easy spare part availability. Mahindra JIVO 245 DI is a multi crop tractor suitable for grapes, sugarcane, cotton and orchard crops.",
+  "specSections": [
+    {
+      "name": "ENGINE",
+      "fields": [
+        {
+          "key": "HP Category",
+          "value": "24 HP"
+        },
+        {
+          "key": "Engine Capacity",
+          "value": "1366 cc"
+        },
+        {
+          "key": "Engine Rated RPM",
+          "value": "2300 RPM"
+        },
+        {
+          "key": "No of Cylinder",
+          "value": "2"
+        },
+        {
+          "key": "Air Filter",
+          "value": "Dry type"
+        },
+        {
+          "key": "Cooling System",
+          "value": "Water Cooled"
+        }
+      ]
+    },
+    {
+      "name": "TRANSMISSION",
+      "fields": [
+        {
+          "key": "Clutch type",
+          "value": "Single Friction Plate"
+        },
+        {
+          "key": "Transmission type",
+          "value": "Sliding Mesh"
+        },
+        {
+          "key": "Speed min-max",
+          "value": "2.08 – 25 kmph"
+        },
+        {
+          "key": "Reverse speed min – max",
+          "value": "NA"
+        },
+        {
+          "key": "Forward Gears",
+          "value": "8"
+        },
+        {
+          "key": "Reverse Gears",
+          "value": "4"
+        }
+      ]
+    },
+    {
+      "name": "BRAKES",
+      "fields": [
+        {
+          "key": "Brake Type",
+          "value": "Oil Immersed"
+        },
+        {
+          "key": "Turning radius with brake",
+          "value": "2300 mm"
+        }
+      ]
+    },
+    {
+      "name": "STEERING",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Power Steering"
+        },
+        {
+          "key": "Steering Adjustment",
+          "value": "NO"
+        }
+      ]
+    },
+    {
+      "name": "POWER TAKE OFF",
+      "fields": [
+        {
+          "key": "PTO type",
+          "value": "6 Spline"
+        },
+        {
+          "key": "PTO RPM",
+          "value": "605, 750"
+        },
+        {
+          "key": "PTO POWER",
+          "value": "22 HP"
+        }
+      ]
+    },
+    {
+      "name": "FUEL TANK",
+      "fields": [
+        {
+          "key": "Capacity",
+          "value": "23 litres"
+        }
+      ]
+    },
+    {
+      "name": "HYDRAULICS",
+      "fields": [
+        {
+          "key": "Lift capacity in kg",
+          "value": "750 kg"
+        }
+      ]
+    },
+    {
+      "name": "TYRE SIZE",
+      "fields": [
+        {
+          "key": "Front",
+          "value": "6 X 14"
+        },
+        {
+          "key": "Rear",
+          "value": "8.3 X 24"
+        }
+      ]
+    },
+    {
+      "name": "ADDITIONAL FEATURES",
+      "fields": [
+        {
+          "key": "Drive type",
+          "value": "4WD"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/fysyn7lfkygl6gmhsnju"
+  ],
+  "specPdfKey": null
+}

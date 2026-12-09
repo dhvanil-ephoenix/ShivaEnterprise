@@ -1,0 +1,213 @@
+{
+  "title": "BULL 100 HD Backhoe Loader",
+  "categoryPath": [
+    {
+      "title": "Backhoe Loader"
+    },
+    {
+      "title": "Bull"
+    }
+  ],
+  "descriptionIntro": "Bull HD 100 Backhoe Loader has a Euro diesel PERKINS engine and ZF POWER SHIFT transmission with integral torque convertor. This Backhoe Loader used in construction, small demolitions, transportation of building materials, powering building equipment, digging holes/excavation, landscaping, breaking asphalt and paving roads Applications.",
+  "specSections": [
+    {
+      "name": "Engine",
+      "fields": [
+        {
+          "key": "Engine — PERKINS 1104D-44TA, EU NRMM 97/68/EC, EURO III A",
+          "value": ""
+        },
+        {
+          "key": "Gross Power: — 74.5KW (100HP) @2200 RPM",
+          "value": ""
+        },
+        {
+          "key": "Torque — 410 NM @ 1400 RPM",
+          "value": ""
+        },
+        {
+          "key": "Dimensions",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "name": "Excavator Performance",
+      "fields": [
+        {
+          "key": "Standard",
+          "value": "Extension (Option)"
+        },
+        {
+          "key": "Meter",
+          "value": "Meter"
+        },
+        {
+          "key": "Standard Bucket Capacity",
+          "value": "0.27 cu.m (standard)"
+        },
+        {
+          "key": "Maximum DIG Depth — 4.60m",
+          "value": "5.59m"
+        },
+        {
+          "key": "Reach Ground Level to Rear wheel center — 6.80m",
+          "value": "7.91m"
+        },
+        {
+          "key": "Reach Ground Level to slew center — 5.50m",
+          "value": "6.60m"
+        },
+        {
+          "key": "Reach at full Height to slew center — 2.85m",
+          "value": "3.56m"
+        },
+        {
+          "key": "Maximum working Height — 5.92m",
+          "value": "6.77m"
+        },
+        {
+          "key": "Maximum Load over Height — 4.14m",
+          "value": "5.02m"
+        },
+        {
+          "key": "Bucket Rotation – Power",
+          "value": "1880 degree"
+        },
+        {
+          "key": "Bucket Tear out Force",
+          "value": "6392 kgf"
+        },
+        {
+          "key": "Dipper Tear our Force",
+          "value": "3316 kgf"
+        },
+        {
+          "key": "Lift capacity to bucket Pivot at full Reach (without Bucket)",
+          "value": "1400 kgs"
+        }
+      ]
+    },
+    {
+      "name": "Loader Performance",
+      "fields": []
+    },
+    {
+      "name": "Without Link Bracket",
+      "fields": []
+    },
+    {
+      "name": "Meter",
+      "fields": [
+        {
+          "key": "Standard Bucket Capacity",
+          "value": "1.2 cu.m G.P Showel"
+        },
+        {
+          "key": "Dump Height",
+          "value": "2.96 m"
+        },
+        {
+          "key": "Load Over Height",
+          "value": "3.39 m"
+        },
+        {
+          "key": "Pin Height",
+          "value": "3.61 m"
+        },
+        {
+          "key": "Pin Forward Reach",
+          "value": "0.42 m"
+        },
+        {
+          "key": "Reach at Ground",
+          "value": "1.47 m"
+        },
+        {
+          "key": "Reach at full height",
+          "value": "1.28 m"
+        },
+        {
+          "key": "Reach at full Height bkt Dumped",
+          "value": "0.89 m"
+        },
+        {
+          "key": "Below ground level DIG Depth",
+          "value": "0.1 m"
+        },
+        {
+          "key": "Roll back at Ground",
+          "value": "490 degree"
+        },
+        {
+          "key": "Dump Angle",
+          "value": "450 degree"
+        },
+        {
+          "key": "Bucket Break-out Force",
+          "value": "8793 kgf"
+        },
+        {
+          "key": "Loader Arm Break-out Force",
+          "value": "5642 kgf"
+        },
+        {
+          "key": "Pay Load",
+          "value": "2000 kgf"
+        }
+      ]
+    },
+    {
+      "name": "Tyres",
+      "fields": [
+        {
+          "key": "Front",
+          "value": "2WD: 9.00X16 – I6PR, 4WD: 12.5/80X18 -12PR"
+        },
+        {
+          "key": "Rear",
+          "value": "2WD&4WD :16.9X28 -12PR(STD INDUSTRIAL TYRE) : 14.00X25-20PR(HEAVY DUTY TYRE)"
+        }
+      ]
+    },
+    {
+      "name": "Speed",
+      "fields": [
+        {
+          "key": "Forward",
+          "value": "Max 40 Km/Hr"
+        },
+        {
+          "key": "Reverse",
+          "value": "Max 22 Km/Hr"
+        }
+      ]
+    },
+    {
+      "name": "Hydraulics",
+      "fields": [
+        {
+          "key": "SMART technology hydraulics",
+          "value": "3335 psi (230 bar)"
+        },
+        {
+          "key": "Pump flow",
+          "value": "145 LPM@ 2200RPM"
+        }
+      ]
+    },
+    {
+      "name": "Weight",
+      "fields": [
+        {
+          "key": "8200 Kgs",
+          "value": "Standard GP bucket option"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/usw1wdiof7erj61bw4jx"
+  ],
+  "specPdfKey": null
+}

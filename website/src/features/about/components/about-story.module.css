@@ -1,0 +1,69 @@
+.story [data-story="panel"] { position: relative; overflow: hidden; }
+.story [data-story="panel"]::after {
+  content: '';
+  position: absolute;
+  top: 20px; right: 20px;
+  width: 28px; height: 28px;
+  border-top: 1px solid var(--shiva-gold);
+  border-right: 1px solid var(--shiva-gold);
+  pointer-events: none;
+}
+.story [data-story="stat"]::before {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 2px;
+  background: var(--shiva-gold);
+  transform-origin: bottom;
+}
+.story [data-story="service"] { position: relative; }
+.serviceAnchor { scroll-margin-top: calc(var(--site-header-height, 76px) + 24px); }
+.serviceAnchor:focus { outline: none; }
+.serviceAnchor:is(:focus, :target) > a {
+  box-shadow: inset 0 0 0 2px var(--shiva-gold);
+}
+.index {
+  position: absolute;
+  top: 22px; right: 22px;
+  font-size: 12px;
+  letter-spacing: .12em;
+  font-variant-numeric: tabular-nums;
+  color: var(--shiva-gold-deep);
+  pointer-events: none;
+}
+.story [data-story="service"]:is(:hover, :focus-within) .index { color: var(--shiva-gold); }
+@media (prefers-reduced-motion: no-preference) {
+  .story [data-seen] {
+    animation: ink-rise .65s cubic-bezier(.16, 1, .3, 1) var(--story-delay, 0ms) backwards;
+  }
+  .story [data-story="heading"][data-seen] { animation-name: heading-echo; }
+  .story [data-story="panel"][data-seen] { animation-name: open-panel; }
+  .story [data-story="panel"]:nth-child(even) { --panel-x: 30px; --inset: 0 0 0 18%; }
+  .story [data-story="panel"][data-seen] h3,
+  .story [data-story="panel"][data-seen] p { animation: ink-rise .55s ease-out calc(var(--story-delay) + 100ms) backwards; }
+  .story [data-story="stat"][data-seen]::before { animation: measure-up .7s ease-out var(--story-delay) backwards; }
+  .story [data-story="check"][data-seen] > span:last-child { animation: measure-across .75s ease-out var(--story-delay) backwards; }
+  .story [data-story="photo"][data-seen] { animation-name: survey-photo; animation-duration: .9s; }
+  .story [data-story="service"][data-seen] { animation-name: file-card; transform-origin: bottom left; }
+  .story [data-story="service"][data-seen] .index { animation: ink-rise .4s ease-out calc(var(--story-delay) + 180ms) backwards; }
+  .story [data-story][data-seen]:focus-within { animation: none; }
+}
+@keyframes ink-rise { from { opacity: .2; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes heading-echo {
+  from { opacity: .35; transform: translateX(-22px); text-shadow: -12px 0 rgb(179 147 83 / 24%); }
+  to { opacity: 1; transform: none; text-shadow: 0 0 transparent; }
+}
+@keyframes open-panel {
+  from { opacity: .4; transform: translateX(var(--panel-x, -30px)); clip-path: inset(var(--inset, 0 18% 0 0) round 24px); }
+  to { opacity: 1; transform: none; clip-path: inset(0 round 24px); }
+}
+@keyframes measure-up { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+@keyframes measure-across { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes survey-photo {
+  from { clip-path: inset(10% 12% 10% 12% round 34px); }
+  to { clip-path: inset(0 round 24px); }
+}
+@keyframes file-card {
+  from { opacity: .2; transform: translateY(24px) rotate(-2deg); }
+  to { opacity: 1; transform: none; }
+}

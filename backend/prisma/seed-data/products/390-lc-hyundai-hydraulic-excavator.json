@@ -1,0 +1,71 @@
+{
+  "title": "390 LC HYUNDAI Hydraulic Excavator",
+  "categoryPath": [
+    {
+      "title": "Excavator"
+    },
+    {
+      "title": "HYUNDAI Hydraulic Excavator"
+    }
+  ],
+  "descriptionIntro": "The R390 LC-9 Hyundai Hydraulic Excavator deliver the highest standard of performance in the toughest environments. Its AUTOMATIC ENGINE OVERHEAT PREVENTION feature monitors coolant temperature and automatically lowers engine speed if it overheats which prevents premature failure of the machine. This excavator widely used for digging, lifting and loading application – including scrap handling, confined roadways, construction projects, mass excavations, heavy-duty mining and more.",
+  "specSections": [
+    {
+      "name": "Specifications",
+      "fields": [
+        {
+          "key": "Equipment — UNIT",
+          "value": "R390LC-9"
+        },
+        {
+          "key": "Engine Model",
+          "value": "Hyundai D6AC-C"
+        },
+        {
+          "key": "Gross Power (HP) — HP @ rpm",
+          "value": "276 @ 1900"
+        },
+        {
+          "key": "Operating Weight — Kgs",
+          "value": "38995"
+        },
+        {
+          "key": "Bucket Range — cu.m",
+          "value": "1.44- 2.1"
+        },
+        {
+          "key": "Swing speed — rpm",
+          "value": "9.7"
+        },
+        {
+          "key": "Travel speed, high/ low — km/hr",
+          "value": "5.0/ 3.1"
+        },
+        {
+          "key": "Max. digging reach on ground — mm",
+          "value": "10780"
+        },
+        {
+          "key": "Max. digging Depth — mm",
+          "value": "7220"
+        },
+        {
+          "key": "Tail swing radius — mm",
+          "value": "3415"
+        },
+        {
+          "key": "Bucket digging force — kgf.",
+          "value": "25420"
+        },
+        {
+          "key": "Arm crowd force — kgf.",
+          "value": "18980"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/zncwsnezmi1ttr3xpndg"
+  ],
+  "specPdfKey": "shiva-catalog/dke0eoufjzazbv56i8ng"
+}

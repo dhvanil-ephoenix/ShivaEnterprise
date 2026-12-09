@@ -1,0 +1,98 @@
+{
+  "title": "Worldtrac 90 RX 2W 4W Sonalika Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "WORLD TRAC Series"
+    }
+  ],
+  "descriptionIntro": "Sonalika Worldtrac 90 is the flagship tractors from Sonalika which comes with AC cabin providing absolute comfort and protection from noise and dirt. It has power steering, oil immersed brakes, deluxe seat, digital instrument cluster for operator comfort. Sonalika Worldtrac 90 gives high torque and greater fuel efficiency. It has lifting capacity of 2500 kg which can operate even the heaviest implements with ease. This Tractor has 12 forward and 12 reverse gears which gives various speed options for multiple applications.",
+  "specSections": [
+    {
+      "name": "Engine",
+      "fields": [
+        {
+          "key": "HP Category",
+          "value": "90 HP Category"
+        },
+        {
+          "key": "PTO HP",
+          "value": ""
+        },
+        {
+          "key": "No. of Cylinders",
+          "value": "4"
+        },
+        {
+          "key": "Rated rpm",
+          "value": "2200"
+        },
+        {
+          "key": "Aircleaner",
+          "value": "Dry Type with Pre Cleaner"
+        }
+      ]
+    },
+    {
+      "name": "Transmission",
+      "fields": [
+        {
+          "key": "Clutch",
+          "value": "Double Clutch"
+        },
+        {
+          "key": "Transmission type",
+          "value": "Synchromesh"
+        },
+        {
+          "key": "No. of Gears",
+          "value": "12F+12R"
+        },
+        {
+          "key": "PTO",
+          "value": "540 @ 1904 & 540E @ 1644"
+        }
+      ]
+    },
+    {
+      "name": "Hydraulics",
+      "fields": [
+        {
+          "key": "Lift Capacity",
+          "value": "2500 Kg"
+        },
+        {
+          "key": "Brakes",
+          "value": "OIB"
+        },
+        {
+          "key": "Steering",
+          "value": "Mechanical (Optnl: PS)"
+        },
+        {
+          "key": "Fuel tank Capacity",
+          "value": "55 Ltr"
+        },
+        {
+          "key": "Front tyres",
+          "value": "9.0×16"
+        },
+        {
+          "key": "Styling",
+          "value": "Wide mesh front grill with hadlamps inside the bonnet"
+        },
+        {
+          "key": "Rear tyres",
+          "value": "18.4×30"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/grczwbsjkwscijn2ygnt",
+    "shiva-catalog/nbofazcyplzkmkevfdg3"
+  ],
+  "specPdfKey": null
+}

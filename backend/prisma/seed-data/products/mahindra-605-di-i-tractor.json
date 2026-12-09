@@ -1,0 +1,67 @@
+{
+  "title": "MAHINDRA 605 DI-I Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "MAHINDRA Tractor"
+    }
+  ],
+  "descriptionIntro": "Mahindra Arjun Novo 605 Di-I is equipped with 4-cylinder 57 HP engine at rated RPM 2100. Mahindra 605 Di-I is advanced tractor which can handle 40 farming applications which include puddling, harvesting, reaping and haulage amongst others. It come with synchromesh gearbox – 15 Forward and 3 reverse speeds. This tractor’s lifting capacity is 2200 kg which makes it suitable for numerous farming and haulage operations. Its seating arrangement is comfortable for long farming work.",
+  "specSections": [
+    {
+      "name": "Specifications",
+      "fields": [
+        {
+          "key": "Engine",
+          "value": "4 Cyl, 3192 cc @ 2100 rpm"
+        },
+        {
+          "key": "Gear (transmission)",
+          "value": "Synchromesh 8 Fwd + 8 Rev"
+        },
+        {
+          "key": "Clutch",
+          "value": "Dual"
+        },
+        {
+          "key": "Brakes",
+          "value": "Oil brakes"
+        },
+        {
+          "key": "Tyre (front)",
+          "value": "7.5-16"
+        },
+        {
+          "key": "Tyre (Rear)",
+          "value": "16.9-28"
+        },
+        {
+          "key": "Length x width x height in mm",
+          "value": "NA"
+        },
+        {
+          "key": "Wheelbase",
+          "value": "2120 mm"
+        },
+        {
+          "key": "Steering",
+          "value": "Power steering"
+        },
+        {
+          "key": "Fuel tank capacity",
+          "value": "65 liters"
+        },
+        {
+          "key": "Extra Features",
+          "value": "1487 kg lifting capacity at hitch"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/e7dhszhvbzlmxtj6e6ab"
+  ],
+  "specPdfKey": null
+}

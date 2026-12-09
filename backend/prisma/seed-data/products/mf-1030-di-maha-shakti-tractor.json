@@ -1,0 +1,124 @@
+{
+  "title": "MF 1030 DI Maha Shakti Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "MASSEY FERGUSON TRACTOR"
+    }
+  ],
+  "descriptionIntro": "Massey Ferguson MF 1030 DI Mahashakti is a n iconic tractor designed to deliver pure power, this tractor is designed for tough field operations & hard soil operations. It comes equipped with host of features like direction control valve, sliding mesh transmission with 6 forward and 2 reverse, manual steering, single clutch, 12V, 75AH.It is a 30hp category tractor powered by 2270cc with 3-cylinder diesel engine that makes the power of 2000 rpm.",
+  "specSections": [
+    {
+      "name": "Specifications",
+      "fields": [
+        {
+          "key": "HP Range",
+          "value": "30"
+        },
+        {
+          "key": "Make",
+          "value": "SIMPSONS S318.1 TIII A"
+        },
+        {
+          "key": "Cylinders",
+          "value": "3"
+        },
+        {
+          "key": "Cubic Capacity",
+          "value": "2270"
+        },
+        {
+          "key": "Fuel injection pump",
+          "value": "Inline"
+        },
+        {
+          "key": "Clutch Type",
+          "value": "Single"
+        },
+        {
+          "key": "Transmission Type",
+          "value": "Sliding mesh"
+        },
+        {
+          "key": "Number of speeds",
+          "value": "6 Forward + 2 Reverse"
+        },
+        {
+          "key": "Tyre Dimensions",
+          "value": "6.00 x 16 Front, 12.4 x 28 Rear"
+        },
+        {
+          "key": "Forward speed @ rated RPM",
+          "value": "23.8 kmph"
+        },
+        {
+          "key": "Minimum turning circle radius with brakes",
+          "value": "2800"
+        },
+        {
+          "key": "PTO Type",
+          "value": "Live, single-speed PTO"
+        },
+        {
+          "key": "PTO Speed",
+          "value": "540 RPM @ 1500 ERPM"
+        },
+        {
+          "key": "Lifting capacity",
+          "value": "1100 kgf"
+        },
+        {
+          "key": "Three-point linkage and controls",
+          "value": "Draft, position and response control. Links fitted with Cat 1 and Cat 2 balls"
+        },
+        {
+          "key": "Brake Type",
+          "value": "Dry disc brakes"
+        },
+        {
+          "key": "Steering Type",
+          "value": "Manual steering"
+        },
+        {
+          "key": "Electricals",
+          "value": "12 V 75 Ah Battery, 12 V 36 A Alternator"
+        },
+        {
+          "key": "Overall length",
+          "value": "3320"
+        },
+        {
+          "key": "Overall width",
+          "value": "1675"
+        },
+        {
+          "key": "Overall height",
+          "value": "2185"
+        },
+        {
+          "key": "Wheelbase",
+          "value": "1835"
+        },
+        {
+          "key": "Ground clearance",
+          "value": "340"
+        },
+        {
+          "key": "The total weight",
+          "value": "1720"
+        },
+        {
+          "key": "Fuel tank capacity",
+          "value": "47"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/mqrss1mxegiqks7jro8y",
+    "shiva-catalog/mmnq0xhujjj83h6qofky"
+  ],
+  "specPdfKey": null
+}

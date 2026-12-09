@@ -1,0 +1,87 @@
+{
+  "title": "Potato Harvester AGRISTAR Implements",
+  "categoryPath": [
+    {
+      "title": "Implement"
+    },
+    {
+      "title": "AGRISTAR implements"
+    }
+  ],
+  "descriptionIntro": "Shiva Enterprise Exports various AGRISTAR Implements which includes Power Harrow, Mouldboard Plough, Potato Harvester, Disc Plough and AgriStar Powervator from India at Best Price.\n\nPotato Harvester AGRISTAR Implements is Single equipment for digging, picking, cleaning, and grading of potatoes.",
+  "specSections": [
+    {
+      "name": "Specifications",
+      "fields": [
+        {
+          "key": "Number of Rows",
+          "value": "Single Row"
+        },
+        {
+          "key": "hp Required",
+          "value": "35-50 hp"
+        },
+        {
+          "key": "Productivity",
+          "value": "2.5 (acres/day)"
+        },
+        {
+          "key": "Operating Speed",
+          "value": "2 – 3 (kmph @ 1500 ERPM)"
+        },
+        {
+          "key": "Potato Coverage",
+          "value": "90% (> 30mm size)"
+        },
+        {
+          "key": "Potato Damage",
+          "value": "3%"
+        },
+        {
+          "key": "Drop Height",
+          "value": "<300 mm"
+        },
+        {
+          "key": "Manual Labor Requirement- Excluding Tractor Driver",
+          "value": "<=4"
+        },
+        {
+          "key": "Flexibility to Accommodate Ridges – Centre to Cent",
+          "value": "24, 26, 28, 30 inches"
+        },
+        {
+          "key": "Turning Circle Diameter Along with Tractor",
+          "value": "<9 m"
+        },
+        {
+          "key": "Collection Tank Capacity",
+          "value": "150 kg"
+        },
+        {
+          "key": "Dimensions",
+          "value": "3.5 x 2.5 X 1.8 ( l x w x h) m"
+        },
+        {
+          "key": "Potato Cleaning Capability",
+          "value": "70-80% by weight"
+        },
+        {
+          "key": "Number of Cleaning Stages",
+          "value": "3"
+        },
+        {
+          "key": "Weight of Harvester",
+          "value": "900 kg"
+        },
+        {
+          "key": "Hydraulic System",
+          "value": "90 liters tank & 50 lpm flow"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/ql84hsdvvebsl8nb1ysg"
+  ],
+  "specPdfKey": null
+}

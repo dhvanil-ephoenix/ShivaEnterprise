@@ -1,0 +1,180 @@
+{
+  "title": "Kubota Tractor – B2741",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "KUBOTA Tractor"
+    }
+  ],
+  "descriptionIntro": "Kubota B2741 is versatile and durable and is commonly used in crops like horticulture and orchards (grapes), wheat, rice, sugarcane, and others. It has a lift capacity of 750 kg which is suitable for a variety of implements such as sprayers, cultivator, rotavator, plough, planter, and others.",
+  "specSections": [
+    {
+      "name": "Engine",
+      "fields": [
+        {
+          "key": "No. Of Cylinder",
+          "value": "3"
+        },
+        {
+          "key": "HP Category",
+          "value": "27 HP"
+        },
+        {
+          "key": "Capacity CC",
+          "value": "1261 CC"
+        },
+        {
+          "key": "Engine Rated RPM",
+          "value": "24.4@2600 rpm"
+        },
+        {
+          "key": "Cooling",
+          "value": "Liquid cooled"
+        },
+        {
+          "key": "Air Filter",
+          "value": "Dry Type"
+        },
+        {
+          "key": "PTO HP",
+          "value": "19.17"
+        }
+      ]
+    },
+    {
+      "name": "Transmission",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Constant Mesh"
+        },
+        {
+          "key": "Clutch",
+          "value": "Dry single plate"
+        },
+        {
+          "key": "Gear Box",
+          "value": "9 Forward + 3 Reverse"
+        },
+        {
+          "key": "Forward Speed",
+          "value": "19.8 kmph"
+        }
+      ]
+    },
+    {
+      "name": "Brakes",
+      "fields": [
+        {
+          "key": "Brakes",
+          "value": "Oil Immersed Brakes"
+        }
+      ]
+    },
+    {
+      "name": "Steering",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Power Steering"
+        }
+      ]
+    },
+    {
+      "name": "Power Take Off",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Multi Speed Pto"
+        },
+        {
+          "key": "RPM",
+          "value": "540, 750"
+        }
+      ]
+    },
+    {
+      "name": "Fuel Tank",
+      "fields": [
+        {
+          "key": "Capacity",
+          "value": "23 litre"
+        }
+      ]
+    },
+    {
+      "name": "Dimensions And Weight Of Tractor",
+      "fields": [
+        {
+          "key": "Total Weight",
+          "value": "650 KG"
+        },
+        {
+          "key": "Wheel Base",
+          "value": "1560 MM"
+        },
+        {
+          "key": "Overall Length",
+          "value": "2410 MM"
+        },
+        {
+          "key": "Overall Width",
+          "value": "1015, 1105 MM"
+        },
+        {
+          "key": "Ground Clearance",
+          "value": "325 MM"
+        },
+        {
+          "key": "Turning Radius With Brakes",
+          "value": "2100 MM"
+        }
+      ]
+    },
+    {
+      "name": "Hydraulics",
+      "fields": [
+        {
+          "key": "Lifting Capacity",
+          "value": "Position Control and Super draft Control"
+        },
+        {
+          "key": "3 point Linkage",
+          "value": "Category 1 & IN"
+        }
+      ]
+    },
+    {
+      "name": "Wheels And Tyres",
+      "fields": [
+        {
+          "key": "Wheel drive",
+          "value": "4 WD"
+        },
+        {
+          "key": "Front",
+          "value": "7.00 x 12"
+        },
+        {
+          "key": "Rear",
+          "value": "8.30 x 20"
+        }
+      ]
+    },
+    {
+      "name": "Others Information",
+      "fields": [
+        {
+          "key": "Accessories",
+          "value": "Tool, Toplink, Canopy, Hook, Bumpher, Drawbar"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/gfdnecrznwn2xovnuudu"
+  ],
+  "specPdfKey": null
+}

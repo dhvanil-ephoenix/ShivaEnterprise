@@ -1,0 +1,124 @@
+{
+  "title": "MF 5245 Planetary Plus Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "MASSEY FERGUSON TRACTOR"
+    }
+  ],
+  "descriptionIntro": "Massey Ferguson 5245 di planetary plus tractor comes with 3 powerful cylinders and Dry type Dual Clutch. Its key features are Partial Constant mesh Transmission, Oil immersed Brakes, and Mechanical steering (optional Power Steering). Massey Ferguson 5245 DI Planetary Plus is equipped with planetary drive system which is provides high torque to the rear tyres which is powerful for any heavy equipment.Massey Ferguson 5245 DI Planetary Plus is especially suitable for farming because of robust design with draft, position and response control lever.",
+  "specSections": [
+    {
+      "name": "Specifications",
+      "fields": [
+        {
+          "key": "HP",
+          "value": "50"
+        },
+        {
+          "key": "Make",
+          "value": "SIMPSONS SJ327 TIII A"
+        },
+        {
+          "key": "Cylinder",
+          "value": "3"
+        },
+        {
+          "key": "Cubic Capacity (CC)",
+          "value": "2700"
+        },
+        {
+          "key": "Fuel Injection Pump",
+          "value": "Inline"
+        },
+        {
+          "key": "Clutch Type",
+          "value": "Dual Dry"
+        },
+        {
+          "key": "Transmission Type",
+          "value": "Constant Mesh"
+        },
+        {
+          "key": "Gear Box",
+          "value": "8 forward and 2 reverse"
+        },
+        {
+          "key": "Tyre",
+          "value": "8.3 x 24 front and 14.9 x 28 rear"
+        },
+        {
+          "key": "Max Speed",
+          "value": "34.8 kmph"
+        },
+        {
+          "key": "Turning Radius",
+          "value": "NA"
+        },
+        {
+          "key": "PTO Type",
+          "value": "GSPTO"
+        },
+        {
+          "key": "PTO Speed",
+          "value": "540 RPM @ 1500 ERPM"
+        },
+        {
+          "key": "Lift Capacity",
+          "value": "1700 kgs"
+        },
+        {
+          "key": "Three-point linkage and controls",
+          "value": "Draft, position and response control. Links fitted with Cat 1 and Cat 2 balls (Combi Ball)"
+        },
+        {
+          "key": "Brake Type",
+          "value": "Oil immersed brake"
+        },
+        {
+          "key": "Steering Type",
+          "value": "Power steering"
+        },
+        {
+          "key": "Electricals",
+          "value": "12 V 75 Ah Battery, 12 V 36 A Alternator"
+        },
+        {
+          "key": "Overall length (mm)",
+          "value": "3365"
+        },
+        {
+          "key": "Overall width (mm)",
+          "value": "1735"
+        },
+        {
+          "key": "Overall height (mm)",
+          "value": "1565"
+        },
+        {
+          "key": "Wheel base (mm)",
+          "value": "1970"
+        },
+        {
+          "key": "Ground clearance (mm)",
+          "value": "380"
+        },
+        {
+          "key": "Total weight (kg)",
+          "value": "2450"
+        },
+        {
+          "key": "Fuel tank capacity (L)",
+          "value": "47"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/ukhsxkf6g9ah3iehbgrh",
+    "shiva-catalog/dod2uxsd7j03o83gkx3s"
+  ],
+  "specPdfKey": null
+}

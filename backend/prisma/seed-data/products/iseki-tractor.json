@@ -1,0 +1,67 @@
+{
+  "title": "ISEKI Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "ISEKI Tractor"
+    }
+  ],
+  "descriptionIntro": "ISEKI 95 is multi-purpose tractor with 4 Cylinder. This tractor is equipped with evolutional AT Shift as standard. It offers easy and comfortable operation thus engine runs smoothly and quietly. The air-conditioned cabin is mounted on vibration-damping rubber blocks, keeping the cabin noise level around 76db. This tractor’s unique design, Wide-opening doors provide easy access to the operator’s seat. ISEKI 95 Tractor is designed for wide range of agricultural requirements. It is the best tractor for high productivity.",
+  "specSections": [
+    {
+      "name": "Specifications",
+      "fields": [
+        {
+          "key": "Model",
+          "value": "T9540-PVR/T9540-PVCY"
+        },
+        {
+          "key": "Size — L — （mm） — 3875(4315）",
+          "value": ""
+        },
+        {
+          "key": "W — （mm） — 1965",
+          "value": ""
+        },
+        {
+          "key": "H — （mm） — 2870",
+          "value": "2620"
+        },
+        {
+          "key": "Wheelbase — （mm） — 2250",
+          "value": ""
+        },
+        {
+          "key": "Weight — （kg） — 3090",
+          "value": "3290"
+        },
+        {
+          "key": "Engine — Model — / — 1104D-44T(Perkins)",
+          "value": ""
+        },
+        {
+          "key": "Power — （kw/r/pm） — 69.8/2200",
+          "value": ""
+        },
+        {
+          "key": "Type — / — 4wd",
+          "value": ""
+        },
+        {
+          "key": "Walking — HST — / — Without clutch",
+          "value": ""
+        },
+        {
+          "key": "Gear — F12/R12",
+          "value": ""
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/rv0x0kqpyarvlpzpfzpr"
+  ],
+  "specPdfKey": null
+}

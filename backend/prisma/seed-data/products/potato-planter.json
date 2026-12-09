@@ -1,0 +1,111 @@
+{
+  "title": "Potato Planter",
+  "categoryPath": [
+    {
+      "title": "Implement"
+    },
+    {
+      "title": "Potato Planter"
+    }
+  ],
+  "descriptionIntro": "A Potato Planter is a farm implement for sowing seed potatoes. This Potato Planter comes with High planting speed good accuracy. Shiva Enterprise Exports various brand Potato Planter from India at Best Price.",
+  "specSections": [
+    {
+      "name": "Technical Specifications*",
+      "fields": [
+        {
+          "key": "Number of Rows",
+          "value": "Unit: pcs, OPD 2: 2, OPD 3: 3, OPD 4: 4"
+        },
+        {
+          "key": "Total Width (L)",
+          "value": "Unit: mm, OPD 2: 2000, OPD 3: 2390, OPD 4: 3200; Unit: ft.in., OPD 2: 6’7″, OPD 3: 7’11”, OPD 4: 10’6″"
+        },
+        {
+          "key": "Total Lenght With Moldboard Ridging Body (L)",
+          "value": "Unit: mm, OPD 2: 1750, OPD 3: 1750, OPD 4: 1750; Unit: ft.in, OPD 2: 5’9″, OPD 3: 5’9″, OPD 4: 5’9″"
+        },
+        {
+          "key": "Total Lenght With Moldboard Spring Ridging Body (L)",
+          "value": "Unit: mm, OPD 2: 1750, OPD 3: 1750, OPD 4: 1750; Unit: ft.in, OPD 2: 5’9″, OPD 3: 5’9″, OPD 4: 5’9″"
+        },
+        {
+          "key": "Total Lenght With Disc Ridging Body (L)",
+          "value": "Unit: mm, OPD 2: 1750, OPD 3: 1750, OPD 4: 1750; Unit: ft.in., OPD 2: 5’9″, OPD 3: 5’9″, OPD 4: 5’9″"
+        },
+        {
+          "key": "Total Length With Shaping Board (L)",
+          "value": "Unit: mm, OPD 2: 2350, OPD 3: 2350, OPD 4: 2350; Unit: ft.in., OPD 2: 7’5″, OPD 3: 7’5″, OPD 4: 7’5″"
+        },
+        {
+          "key": "Total Height (H)",
+          "value": "Unit: mm, OPD 2: 1670, OPD 3: 1670, OPD 4: 1670; Unit: ft.in., OPD 2: 5’6″, OPD 3: 5’6″, OPD 4: 5’6″"
+        },
+        {
+          "key": "Working Depth",
+          "value": "Unit: mm, OPD 2: 160-170, OPD 3: 160-170, OPD 4: 160-170; Unit: ft.in., OPD 2: 6″-7″, OPD 3: 6″-7″, OPD 4: 6″-7″"
+        },
+        {
+          "key": "Space Between Rows (D)",
+          "value": "Unit: mm, OPD 2: 650-750, OPD 3: 650-750, OPD 4: 700-750; Unit: ft.in., OPD 2: 25″-30″, OPD 3: 25″-30″, OPD 4: 27″-30″"
+        },
+        {
+          "key": "Working Width",
+          "value": "Unit: mm, OPD 2: 1300-1500, OPD 3: 1950-2250, OPD 4: 2800-3000; Unit: ft.in., OPD 2: 4’3″-4’11”, OPD 3: 6’5″-7’5″, OPD 4: 9’2″-9’10”"
+        },
+        {
+          "key": "Distance Between Seed",
+          "value": "Unit: mm, OPD 2: 150-450, OPD 3: 150-450, OPD 4: 150-450; Unit: ft.in., OPD 2: 6″-18″, OPD 3: 6″-18″, OPD 4: 6″-18″"
+        },
+        {
+          "key": "Fertilizer Hopper",
+          "value": "OPD 2: Optional"
+        },
+        {
+          "key": "Seed Hopper Capacity",
+          "value": "Unit: kg, OPD 2: 425, OPD 3: 650, OPD 4: 850; Unit: Ibs, OPD 2: 936, OPD 3: 1433, OPD 4: 1873"
+        },
+        {
+          "key": "Working Capacity",
+          "value": "Unit: ha/hour, OPD 2: 0,4, OPD 3: 0,7, OPD 4: 0,9"
+        },
+        {
+          "key": "Working Speed",
+          "value": "Unit: km/hour, OPD 2: 7-May"
+        },
+        {
+          "key": "Powered By",
+          "value": "OPD 2: Wheels"
+        },
+        {
+          "key": "Tyre Size",
+          "value": "OPD 2: 6.00×16, OPD 3: 6.00×16, OPD 4: 10.00x80x12"
+        },
+        {
+          "key": "Required Power",
+          "value": "Unit: hp, OPD 2: from 50, OPD 3: from 75, OPD 4: from 90"
+        },
+        {
+          "key": "Weight With Moldboard Ridging Body",
+          "value": "Unit: kg, OPD 2: 523, OPD 3: 680, OPD 4: 1050; Unit: Ibs, OPD 2: 1153, OPD 3: 1510, OPD 4: 2314"
+        },
+        {
+          "key": "Weight With Moldboard Spring Ridging Body",
+          "value": "Unit: kg, OPD 2: 630, OPD 3: 820, OPD 4: 1215; Unit: Ibs, OPD 2: 1388, OPD 3: 1810, OPD 4: 2678"
+        },
+        {
+          "key": "Weight With Disc Ridging Body",
+          "value": "Unit: kg, OPD 2: 540, OPD 3: 700, OPD 4: 1080; Unit: Ibs, OPD 2: 1190, OPD 3: 1543, OPD 4: 2381"
+        },
+        {
+          "key": "Weight With Shaping Board",
+          "value": "Unit: kg, OPD 2: 645, OPD 3: 925, OPD 4: 1205; Unit: Ibs, OPD 2: 1422, OPD 3: 2039, OPD 4: 2657"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/lfzqhcepak02bnvgonzj"
+  ],
+  "specPdfKey": null
+}

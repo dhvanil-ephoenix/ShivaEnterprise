@@ -1,0 +1,184 @@
+{
+  "title": "Kubota Tractor – L4508",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "KUBOTA Tractor"
+    }
+  ],
+  "descriptionIntro": "Kubota L4508 4X4 has not solely reduced human effort however is increasing the entire agriculture yields.Transmission of this tractor made of iron. Its long-lasting transmission is bound to stay operator on the task longer with reduced maintenance. Kubota L4508 4X4 is a lightweight multi-purpose tractor.",
+  "specSections": [
+    {
+      "name": "Engine",
+      "fields": [
+        {
+          "key": "No. Of Cylinder",
+          "value": "4"
+        },
+        {
+          "key": "HP Category",
+          "value": "45 HP"
+        },
+        {
+          "key": "Capacity CC",
+          "value": "2197 CC"
+        },
+        {
+          "key": "Engine Rated RPM",
+          "value": "2600"
+        },
+        {
+          "key": "Cooling",
+          "value": "Water Cooled Diesel"
+        },
+        {
+          "key": "Air Filter",
+          "value": "Dry Air Cleaner"
+        },
+        {
+          "key": "Fuel Pump",
+          "value": "Inline Pump"
+        }
+      ]
+    },
+    {
+      "name": "Transmission",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Constant Mesh"
+        },
+        {
+          "key": "Clutch",
+          "value": "Dry type Single"
+        },
+        {
+          "key": "Gear Box",
+          "value": "8 Forward + 4 Reverse"
+        },
+        {
+          "key": "Forward Speed",
+          "value": "28.5 kmph"
+        },
+        {
+          "key": "Reverse Speed",
+          "value": "10.20 kmph"
+        }
+      ]
+    },
+    {
+      "name": "Brakes",
+      "fields": [
+        {
+          "key": "Brakes",
+          "value": "Oil Immersed Brakes"
+        }
+      ]
+    },
+    {
+      "name": "Steering",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Hydraulic Power Steering"
+        }
+      ]
+    },
+    {
+      "name": "Power Take Off",
+      "fields": [
+        {
+          "key": "Type",
+          "value": "Multi Speed PTO"
+        },
+        {
+          "key": "RPM",
+          "value": "540 / 750"
+        }
+      ]
+    },
+    {
+      "name": "Fuel Tank",
+      "fields": [
+        {
+          "key": "Capacity",
+          "value": "42 litre"
+        }
+      ]
+    },
+    {
+      "name": "Dimensions And Weight Of Tractor",
+      "fields": [
+        {
+          "key": "Total Weight",
+          "value": "1415 KG"
+        },
+        {
+          "key": "Wheel Base",
+          "value": "1845 MM"
+        },
+        {
+          "key": "Overall Length",
+          "value": "3120 MM"
+        },
+        {
+          "key": "Overall Width",
+          "value": "1570 MM"
+        },
+        {
+          "key": "Ground Clearance",
+          "value": "385 MM"
+        }
+      ]
+    },
+    {
+      "name": "Hydraulics",
+      "fields": [
+        {
+          "key": "Lifting Capacity",
+          "value": "1300"
+        },
+        {
+          "key": "3 point Linkage",
+          "value": "Category I & II"
+        }
+      ]
+    },
+    {
+      "name": "Wheels And Tyres",
+      "fields": [
+        {
+          "key": "Wheel drive",
+          "value": "4 WD"
+        },
+        {
+          "key": "Front",
+          "value": "8.00 x 18"
+        },
+        {
+          "key": "Rear",
+          "value": "13.6 x 28 / 12.4 x 28"
+        }
+      ]
+    },
+    {
+      "name": "Others Information",
+      "fields": [
+        {
+          "key": "Accessories",
+          "value": "Tool, Toplink, Canopy, Hook, Bumpher, Drawbar"
+        },
+        {
+          "key": "Additional Features",
+          "value": "High fuel efficiency"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/ymjy2lidrkh1fwsx0hvx"
+  ],
+  "specPdfKey": null
+}

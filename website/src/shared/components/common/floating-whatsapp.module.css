@@ -1,0 +1,25 @@
+.button {
+  position: fixed;
+  right: calc(var(--floating-whatsapp-gap) + env(safe-area-inset-right));
+  bottom: calc(var(--floating-whatsapp-gap) + env(safe-area-inset-bottom));
+  z-index: 60;
+  display: grid;
+  width: var(--floating-whatsapp-size);
+  height: var(--floating-whatsapp-size);
+  place-items: center;
+  border: 1px solid rgb(255 255 255 / 35%);
+  border-radius: 50%;
+  background: #087b47;
+  color: #fff;
+  box-shadow: 0 4px 16px rgb(4 45 25 / 26%);
+  transition: background-color 160ms ease;
+}
+.button:hover { background: #056239; }
+.button:focus-visible { outline: 3px solid var(--shiva-control-focus); outline-offset: 3px; }
+
+@media (max-width: 600px), (pointer: coarse) and (max-width: 959px) and (max-height: 520px) {
+  .button { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .button { transition: none; }
+}

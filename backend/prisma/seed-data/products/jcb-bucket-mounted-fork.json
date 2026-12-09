@@ -1,0 +1,40 @@
+{
+  "title": "JCB Bucket Mounted Fork",
+  "categoryPath": [
+    {
+      "title": "Implement"
+    },
+    {
+      "title": "JCB implements"
+    }
+  ],
+  "descriptionIntro": "JCB Bucket Mounted Fork is suitable for Palletized goods at Construction Sites or in Plants. It has Working load capacity of 1016 kg.Its Self-leveling mechanism keeps the forks horizontal. Fork Gap is adjustable to handle different size of Loads. JCB Bucket Mounted Fork Suitable for 3DX Super.",
+  "specSections": [
+    {
+      "name": "Specifications",
+      "fields": [
+        {
+          "key": "LIFT CAPACITY",
+          "value": "1016 KGS"
+        },
+        {
+          "key": "FORK LENGTH",
+          "value": "1071 MM"
+        },
+        {
+          "key": "WEIGHT",
+          "value": "326 KGS"
+        },
+        {
+          "key": "WIDTH",
+          "value": "1500 MM (TOP MEMBER)"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/doetsplbwphvpq7qgk4e",
+    "shiva-catalog/gdcsfr2du2yhihc3e2gb"
+  ],
+  "specPdfKey": null
+}

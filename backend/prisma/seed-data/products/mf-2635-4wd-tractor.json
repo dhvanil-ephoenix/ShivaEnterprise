@@ -1,0 +1,128 @@
+{
+  "title": "MF 2635 4WD Tractor",
+  "categoryPath": [
+    {
+      "title": "Tractor"
+    },
+    {
+      "title": "MASSEY FERGUSON TRACTOR"
+    }
+  ],
+  "descriptionIntro": "Massey Ferguson 2635 4WD is equipped with a 4-cylinder powerful engine which generates 75 HP. It has a strong robust design to withstand the rigors of farming and commercial activities. It has a lift capacity of 2145 kg which is suitable for a variety of implements such as loader, dozer, cultivator, rotavator, plough, harrow, planter, and others. Massey Ferguson 2635 4WD comes with foldable ROPs which protects the operator in case of accidents. It is the flagship Massey Ferguson model in India and comes in modern design with sloping angles.",
+  "specSections": [
+    {
+      "name": "Specifications",
+      "fields": [
+        {
+          "key": "hp Range",
+          "value": "75"
+        },
+        {
+          "key": "Make",
+          "value": "SIMPSONS TSJ 436E TIIIA"
+        },
+        {
+          "key": "Cylinders",
+          "value": "4"
+        },
+        {
+          "key": "Cubic Capacity (cc)",
+          "value": "3600"
+        },
+        {
+          "key": "Fuel injection pump",
+          "value": "–"
+        },
+        {
+          "key": "Clutch Type",
+          "value": "Split Torque Clutch"
+        },
+        {
+          "key": "Transmission Type",
+          "value": "Partial Syncromesh"
+        },
+        {
+          "key": "Number of speeds",
+          "value": "12 Forward + 4 Reverse"
+        },
+        {
+          "key": "Tyre Dimensions",
+          "value": "12.4 x 24 Front, 18.4 x 30 Rear"
+        },
+        {
+          "key": "Forward speed @ rated RPM",
+          "value": "2.2 to 33.6 kmph"
+        },
+        {
+          "key": "Minimum turning circle radius with brakes (mm)",
+          "value": "–"
+        },
+        {
+          "key": "PTO Type",
+          "value": "IPTO"
+        },
+        {
+          "key": "PTO Speed",
+          "value": "540 @ 1789"
+        },
+        {
+          "key": "Lifting capacity (Lower links at horizontal position)",
+          "value": "2145 kgf"
+        },
+        {
+          "key": "Three point linkage and controls",
+          "value": "CAT II, Top link sensing"
+        },
+        {
+          "key": "Brake Type",
+          "value": "Oil Immersed Brakes"
+        },
+        {
+          "key": "Steering Type",
+          "value": "Power Steering"
+        },
+        {
+          "key": "Electricals",
+          "value": "12 V 80 Ah Battery"
+        },
+        {
+          "key": "Overall length (mm)",
+          "value": "3876"
+        },
+        {
+          "key": "Overall width (mm)",
+          "value": "2093"
+        },
+        {
+          "key": "Overall height (mm)",
+          "value": "1088"
+        },
+        {
+          "key": "Wheel base (mm)",
+          "value": "2245"
+        },
+        {
+          "key": "Ground clearance (mm)",
+          "value": "320"
+        },
+        {
+          "key": "Total weight (kg)",
+          "value": "3410"
+        },
+        {
+          "key": "Fuel tank capacity (L)",
+          "value": "85"
+        },
+        {
+          "key": "Additional features",
+          "value": "Foldable ROPS, Extra heavy duty swinging Drawbar, Doble spool valve, Telescopic stabilizer, Seat with belt, Front and rear weights"
+        }
+      ]
+    }
+  ],
+  "imageKeys": [
+    "shiva-catalog/vtdjreuyo95mikggvrvy",
+    "shiva-catalog/aplmh9iglziiz0aiy17t"
+  ],
+  "specPdfKey": null
+}
